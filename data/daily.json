@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 17:14:41 +08:00",
-  "date": "2026-12-02",
-  "weekday": "周三",
+  "generated_at": "2026-12-03 02:24:02 +08:00",
+  "date": "2026-12-03",
+  "weekday": "周四",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "舞台上演员不能无视剧本随便演，华丽地退场才是完成使命。",
-      "from": "《绝园的暴风雨》"
+      "text": "选择权要牢牢掌握在自己的手里。",
+      "from": "铃兰三月兔 · 《蛋仔派对》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "多 动 症 4.0（宋老虎番外篇）",
-      "author": "岩罗Crv",
-      "view": 1751869,
-      "like": 72686,
-      "cat": "鬼畜剧场",
-      "link": "https://www.bilibili.com/video/BV1dhyrzME9J",
-      "cover": "http://i0.hdslb.com/bfs/archive/7d5825b4807d52ee11e0f13562d8690c1ff35fa5.jpg"
+      "title": "《我乘着风飞过来》素不相识的网友一人一句",
+      "author": "别叫我虚哥up",
+      "view": 759887,
+      "like": 102305,
+      "cat": "翻唱",
+      "link": "https://www.bilibili.com/video/BV1Mr1ezGEva",
+      "cover": "http://i2.hdslb.com/bfs/archive/6af0e747f99856408b166fbdaf1aaa70f074a9d1.jpg"
     },
     {
-      "title": "莫菲丝的入职测试！【明日方舟】",
-      "author": "-碱式碳酸咸鱼-",
-      "view": 320981,
-      "like": 14734,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1sr1rzWECc",
-      "cover": "http://i1.hdslb.com/bfs/archive/ab5076d8e6b224286a43c96cea5b63b85b39e223.jpg"
+      "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "author": "需要一个亿",
+      "view": 924696,
+      "like": 76326,
+      "cat": "美食记录",
+      "link": "https://www.bilibili.com/video/BV1FR1azREJk",
+      "cover": "http://i0.hdslb.com/bfs/archive/32052b35dfddbcdf102f9f41515776bd9e3bf5d5.jpg"
     },
     {
-      "title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
-      "author": "毕的二阶导",
-      "view": 1284619,
-      "like": 72883,
-      "cat": "科学科普",
-      "link": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
-      "cover": "http://i2.hdslb.com/bfs/archive/bbb4ce122010766936fb7658a58810d204bc6c8b.jpg"
+      "title": "DMSO为什么总是除不掉?",
+      "author": "马橘英",
+      "view": 924133,
+      "like": 36056,
+      "cat": "科工机械",
+      "link": "https://www.bilibili.com/video/BV1es1RzCEHr",
+      "cover": "http://i1.hdslb.com/bfs/archive/8e86cebddc87e5b58255dbb87211fb50f6f2d130.jpg"
     },
     {
-      "title": "两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！",
-      "author": "月新不多",
-      "view": 1182596,
-      "like": 39346,
+      "title": "今天吃梵高的蛋炒饭~~",
+      "author": "MrSaucy",
+      "view": 1135915,
+      "like": 60630,
+      "cat": "美食制作",
+      "link": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
+      "cover": "http://i0.hdslb.com/bfs/archive/1bdee85ccea0eaec1099cca6278ec2199752c28b.jpg"
+    },
+    {
+      "title": "如果去纽约旅游但不去任何景点！还好不好玩？",
+      "author": "-LKs-",
+      "view": 756537,
+      "like": 36346,
+      "cat": "短片",
+      "link": "https://www.bilibili.com/video/BV19g1vzHEMb",
+      "cover": "http://i2.hdslb.com/bfs/archive/5febaa3b907e61d51163d7450f3e059a7ea7c548.jpg"
+    },
+    {
+      "title": "朋友挽昼卡池十连五金，这是真吓哭了",
+      "author": "-金州扣篮王-",
+      "view": 392903,
+      "like": 21419,
       "cat": "电子竞技",
-      "link": "https://www.bilibili.com/video/BV1m21Vz7ELY",
-      "cover": "http://i2.hdslb.com/bfs/archive/c6766cd42a7ebb3940cc03a77f717944c0d16a3a.jpg"
-    },
-    {
-      "title": "「have a nice dream」",
-      "author": "聒噪的山海君",
-      "view": 83086,
-      "like": 8687,
-      "cat": "电子竞技",
-      "link": "https://www.bilibili.com/video/BV1SS16zcEac",
-      "cover": "http://i0.hdslb.com/bfs/archive/5a873fe030e131fd60859d66cb2c098c7f67ab37.jpg"
-    },
-    {
-      "title": "「小白」华为Mate X8体验：这屏幕太舒服了",
-      "author": "小白测评",
-      "view": 1876498,
-      "like": 15555,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1SF1szEEmJ",
-      "cover": "http://i0.hdslb.com/bfs/archive/61f8df82b41b3982ebc7c3e046502fa8ddabaec2.jpg"
-    },
-    {
-      "title": "【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注",
-      "author": "央视新闻",
-      "view": 665404,
-      "like": 26009,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1co1ezwEWP",
-      "cover": "http://i2.hdslb.com/bfs/archive/839e9b34649c943f68ef746ace8bb98ac749ab1a.jpg"
-    },
-    {
-      "title": "此心已尽，此路无悔，此局皆好！",
-      "author": "晓艳教英语",
-      "view": 453688,
-      "like": 63383,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1uT1QzbEmM",
-      "cover": "http://i1.hdslb.com/bfs/archive/ba1ad968eeee226bb838a6bf8724d252174deb00.jpg"
-    },
-    {
-      "title": "考研政治一页纸（27考研真题分析）",
-      "author": "澄潇宇",
-      "view": 180365,
-      "like": 12159,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1vU1vzxEQj",
-      "cover": "http://i0.hdslb.com/bfs/archive/3189d45845cbad68b753d74f8bb428544ce6d463.jpg"
-    },
-    {
-      "title": "他看不见我们...",
-      "author": "守拙君",
-      "view": 1996010,
-      "like": 82226,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1GA1QzwELm",
-      "cover": "http://i2.hdslb.com/bfs/archive/c1362a551ed65b7eb74233dac822963a0ac0fdb3.jpg"
-    },
-    {
-      "title": "【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄",
-      "author": "萧然Q",
-      "view": 272952,
-      "like": 6857,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1yk1rz9Ew7",
-      "cover": "http://i2.hdslb.com/bfs/archive/1f06749afadd3716d8d1401e0b302a60df33d3a2.jpg"
+      "link": "https://www.bilibili.com/video/BV1Vx1Cz5EtR",
+      "cover": "http://i1.hdslb.com/bfs/archive/189d6ec03d2082e81062c3bb9a325e2e1fca3f3b.jpg"
     },
     {
       "title": "请出示证件！你面对的可能不是人类！",
       "author": "与山0v0",
-      "view": 209513,
-      "like": 21903,
+      "view": 644299,
+      "like": 46831,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
       "cover": "http://i2.hdslb.com/bfs/archive/e19f5c4d53cb7ab4156155611bd35b219a1b4367.jpg"
     },
     {
-      "title": "倘若我不用墨写字呢？",
-      "author": "千屿安-",
-      "view": 2621396,
-      "like": 111188,
-      "cat": "手工",
-      "link": "https://www.bilibili.com/video/BV1o71Xz6Epo",
-      "cover": "http://i0.hdslb.com/bfs/archive/1e7aeadda6710b290fc2bfec2d3829e2c934795a.jpg"
-    },
-    {
       "title": "《明日方舟》EP - 午夜钟敲十三下",
       "author": "明日方舟",
-      "view": 267315,
-      "like": 27791,
+      "view": 484781,
+      "like": 41280,
       "cat": "手机游戏",
       "link": "https://www.bilibili.com/video/BV16f1izBEZq",
       "cover": "http://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg"
     },
     {
-      "title": "⚡逆 天 擎 天 柱⚡",
-      "author": "瑄羽猫",
-      "view": 2060377,
-      "like": 161711,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
-      "cover": "http://i0.hdslb.com/bfs/archive/1024a91a269f2f4ed2d6655d05a7cdf2e0aacc49.jpg"
-    },
-    {
-      "title": "灭霸吐槽老师，结果全校都听见了【AI整活放映厅】",
-      "author": "头条号1960765322160",
-      "view": 669706,
-      "like": 58065,
+      "title": "探索女coser的家 作弊道具到底能有多离谱！",
+      "author": "野生鱼白",
+      "view": 303486,
+      "like": 14630,
       "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1R31vzDEAY",
-      "cover": "http://i0.hdslb.com/bfs/archive/c779a889f6b46170389cfd094b9ef8bdfcee0c46.jpg"
+      "link": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
+      "cover": "http://i2.hdslb.com/bfs/archive/6570b6d45cdc3817e3baf379825d496acb8c20d0.jpg"
     },
     {
-      "title": "当领域展开变成跨维度会怎么样？",
-      "author": "梳余-SlYc",
-      "view": 1080440,
-      "like": 39095,
+      "title": "民主党还没正式登台，美国政府停摆危机再度来临？",
+      "author": "麻薯波比呀",
+      "view": 467227,
+      "like": 34798,
+      "cat": "社科·法律·心理",
+      "link": "https://www.bilibili.com/video/BV1KF1CzwE1x",
+      "cover": "http://i2.hdslb.com/bfs/archive/09cd53e5b882e32123e70dd70b1c974dc39865ae.jpg"
+    },
+    {
+      "title": "多 动 症 4.0（宋老虎番外篇）",
+      "author": "岩罗Crv",
+      "view": 2616164,
+      "like": 112583,
+      "cat": "鬼畜剧场",
+      "link": "https://www.bilibili.com/video/BV1dhyrzME9J",
+      "cover": "http://i0.hdslb.com/bfs/archive/7d5825b4807d52ee11e0f13562d8690c1ff35fa5.jpg"
+    },
+    {
+      "title": "此心已尽，此路无悔，此局皆好！",
+      "author": "晓艳教英语",
+      "view": 736305,
+      "like": 108276,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+      "cover": "http://i1.hdslb.com/bfs/archive/ba1ad968eeee226bb838a6bf8724d252174deb00.jpg"
+    },
+    {
+      "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+      "author": "超绝可爱无邪酱",
+      "view": 116530,
+      "like": 29582,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1Bz1Yz9EgC",
-      "cover": "http://i2.hdslb.com/bfs/archive/00cf885ace578cd8334a0f82a4e569ca411f49fb.jpg"
+      "link": "https://www.bilibili.com/video/BV1u91kzKEBj",
+      "cover": "http://i0.hdslb.com/bfs/archive/b2825a8d6c9c8e641674028bc341f41a752ccfc1.jpg"
+    },
+    {
+      "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
+      "author": "喵工智能KONG",
+      "view": 355139,
+      "like": 17931,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1ZM1zzuErW",
+      "cover": "http://i2.hdslb.com/bfs/archive/cbbb6568d7bdd6f06867870d8aab3f04fd84e0f5.jpg"
+    },
+    {
+      "title": "大肥鱼适合做女朋友吗？（4）",
+      "author": "学姐圆",
+      "view": 347317,
+      "like": 35380,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV15e1BzeEoj",
+      "cover": "http://i2.hdslb.com/bfs/archive/bec17164261795808c3dcf78b078bfbf76371e79.jpg"
     },
     {
       "title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
       "author": "双叶吸咖喱",
-      "view": 361156,
-      "like": 45159,
+      "view": 614559,
+      "like": 73062,
       "cat": "日常",
       "link": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
       "cover": "http://i2.hdslb.com/bfs/archive/f2b399aa0dda0d76f31f30a5ba1f695e0fe1e5ca.jpg"
     },
     {
-      "title": "【印 度 王 子】你现在开心了吧！",
-      "author": "Lucky鱼乐",
-      "view": 590279,
-      "like": 22375,
-      "cat": "鬼畜剧场",
-      "link": "https://www.bilibili.com/video/BV1Eo1RzQESi",
-      "cover": "http://i0.hdslb.com/bfs/archive/c214dd76bd05961538da145118c8db653db0933c.jpg"
+      "title": "大肥鱼：“今天吃橘子、玉米和布丁！”",
+      "author": "Yukyra",
+      "view": 380963,
+      "like": 47894,
+      "cat": "喵星人",
+      "link": "https://www.bilibili.com/video/BV1KB1rztE4P",
+      "cover": "http://i1.hdslb.com/bfs/archive/ef5fc12592ce16c2fa2e9b9698953f710e36b9fb.jpg"
     },
     {
-      "title": "李白：62年酸爽人生，留下近1000首诗词，里面居然隐藏了3条对职场人的建议？",
-      "author": "戴建业老师",
-      "view": 701128,
-      "like": 56230,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV12CyUzVEBP",
-      "cover": "http://i1.hdslb.com/bfs/archive/88e5e34de9e14b41a164809af98af159cbb746bf.jpg"
+      "title": "⚡逆 天 擎 天 柱⚡",
+      "author": "瑄羽猫",
+      "view": 2535776,
+      "like": 196235,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
+      "cover": "http://i0.hdslb.com/bfs/archive/1024a91a269f2f4ed2d6655d05a7cdf2e0aacc49.jpg"
+    },
+    {
+      "title": "【魔塞剧场】一个防爆男人的落寞",
+      "author": "魔人来袭",
+      "view": 584968,
+      "like": 31648,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1zE1ozxEQ4",
+      "cover": "http://i1.hdslb.com/bfs/archive/c120e134d00b418d98cfd9d4fd9c05dcf08f2483.jpg"
+    },
+    {
+      "title": "做给AI看的视频",
+      "author": "一只大哈鱼",
+      "view": 316544,
+      "like": 12634,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1771CzSEso",
+      "cover": "http://i1.hdslb.com/bfs/archive/5fd6555ddda544cf00ccecc348cda10c119dd024.jpg"
     }
   ],
   "weibo": [
