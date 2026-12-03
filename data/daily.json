@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 02:24:02 +08:00",
+  "generated_at": "2026-12-03 12:04:40 +08:00",
   "date": "2026-12-03",
   "weekday": "周四",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "选择权要牢牢掌握在自己的手里。",
-      "from": "铃兰三月兔 · 《蛋仔派对》"
+      "text": "May the force be with you.",
+      "from": "《星球大战》"
     },
     "angles": [
       {
@@ -435,10 +435,37 @@
   },
   "bilibili": [
     {
+      "title": "《不完全燃烧》首曝PV | 原爆点",
+      "author": "不完全燃烧",
+      "view": 1177670,
+      "like": 64237,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+      "cover": "http://i0.hdslb.com/bfs/archive/25e71b192c413d81ea9067d4815880b073fdbcf3.jpg"
+    },
+    {
+      "title": "试水伊莫的最佳实机——伊莫S2赛季「鸣海拾音」实机演示",
+      "author": "伊莫",
+      "view": 344916,
+      "like": 14290,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1tPkBzVEYa",
+      "cover": "http://i0.hdslb.com/bfs/archive/f58d176c067b237c01fe08dedeb4d7ac412f6d2b.jpg"
+    },
+    {
+      "title": "循环歌单|【AIZO】|“【会议战争の小曲】”",
+      "author": "蛋某人音乐",
+      "view": 699587,
+      "like": 41950,
+      "cat": "乐评盘点",
+      "link": "https://www.bilibili.com/video/BV1zJ1ez4Egt",
+      "cover": "http://i0.hdslb.com/bfs/archive/512d76f885ccab312c50ed839cd154aa4eaf3182.jpg"
+    },
+    {
       "title": "《我乘着风飞过来》素不相识的网友一人一句",
       "author": "别叫我虚哥up",
-      "view": 759887,
-      "like": 102305,
+      "view": 1219933,
+      "like": 159412,
       "cat": "翻唱",
       "link": "https://www.bilibili.com/video/BV1Mr1ezGEva",
       "cover": "http://i2.hdslb.com/bfs/archive/6af0e747f99856408b166fbdaf1aaa70f074a9d1.jpg"
@@ -446,375 +473,348 @@
     {
       "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
       "author": "需要一个亿",
-      "view": 924696,
-      "like": 76326,
+      "view": 1563331,
+      "like": 132842,
       "cat": "美食记录",
       "link": "https://www.bilibili.com/video/BV1FR1azREJk",
       "cover": "http://i0.hdslb.com/bfs/archive/32052b35dfddbcdf102f9f41515776bd9e3bf5d5.jpg"
     },
     {
-      "title": "DMSO为什么总是除不掉?",
-      "author": "马橘英",
-      "view": 924133,
-      "like": 36056,
-      "cat": "科工机械",
-      "link": "https://www.bilibili.com/video/BV1es1RzCEHr",
-      "cover": "http://i1.hdslb.com/bfs/archive/8e86cebddc87e5b58255dbb87211fb50f6f2d130.jpg"
-    },
-    {
       "title": "今天吃梵高的蛋炒饭~~",
       "author": "MrSaucy",
-      "view": 1135915,
-      "like": 60630,
+      "view": 1715473,
+      "like": 90316,
       "cat": "美食制作",
       "link": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
       "cover": "http://i0.hdslb.com/bfs/archive/1bdee85ccea0eaec1099cca6278ec2199752c28b.jpg"
     },
     {
-      "title": "如果去纽约旅游但不去任何景点！还好不好玩？",
-      "author": "-LKs-",
-      "view": 756537,
-      "like": 36346,
-      "cat": "短片",
-      "link": "https://www.bilibili.com/video/BV19g1vzHEMb",
-      "cover": "http://i2.hdslb.com/bfs/archive/5febaa3b907e61d51163d7450f3e059a7ea7c548.jpg"
+      "title": "女儿被爸爸打扮成了那个年代的“非主流”",
+      "author": "饭饭麻麻菜菜",
+      "view": 1104403,
+      "like": 64595,
+      "cat": "亲子",
+      "link": "https://www.bilibili.com/video/BV1XP1kzzE8q",
+      "cover": "http://i2.hdslb.com/bfs/archive/35f19fe67b744620265f639b9b631c2ed7a7029f.jpg"
     },
     {
-      "title": "朋友挽昼卡池十连五金，这是真吓哭了",
-      "author": "-金州扣篮王-",
-      "view": 392903,
-      "like": 21419,
-      "cat": "电子竞技",
-      "link": "https://www.bilibili.com/video/BV1Vx1Cz5EtR",
-      "cover": "http://i1.hdslb.com/bfs/archive/189d6ec03d2082e81062c3bb9a325e2e1fca3f3b.jpg"
+      "title": "电脑界古筝计划，启动！",
+      "author": "韩宇修机",
+      "view": 797596,
+      "like": 47224,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV15c1QzYE3t",
+      "cover": "http://i1.hdslb.com/bfs/archive/bbcf5131ae1fdc8e497b2cbb1a6c7b186123e63a.jpg"
     },
     {
-      "title": "请出示证件！你面对的可能不是人类！",
-      "author": "与山0v0",
-      "view": 644299,
-      "like": 46831,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
-      "cover": "http://i2.hdslb.com/bfs/archive/e19f5c4d53cb7ab4156155611bd35b219a1b4367.jpg"
+      "title": "DMSO为什么总是除不掉?",
+      "author": "马橘英",
+      "view": 1354771,
+      "like": 49580,
+      "cat": "科工机械",
+      "link": "https://www.bilibili.com/video/BV1es1RzCEHr",
+      "cover": "http://i1.hdslb.com/bfs/archive/8e86cebddc87e5b58255dbb87211fb50f6f2d130.jpg"
     },
     {
-      "title": "《明日方舟》EP - 午夜钟敲十三下",
-      "author": "明日方舟",
-      "view": 484781,
-      "like": 41280,
+      "title": "【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！",
+      "author": "人好嘴甜凯尔希",
+      "view": 459336,
+      "like": 19759,
       "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV16f1izBEZq",
-      "cover": "http://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg"
+      "link": "https://www.bilibili.com/video/BV1tBkezYELo",
+      "cover": "http://i1.hdslb.com/bfs/archive/f9219b6bb8b0238533219d07c11ec62fa35a9952.jpg"
     },
     {
       "title": "探索女coser的家 作弊道具到底能有多离谱！",
       "author": "野生鱼白",
-      "view": 303486,
-      "like": 14630,
+      "view": 575816,
+      "like": 21737,
       "cat": "搞笑",
       "link": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
       "cover": "http://i2.hdslb.com/bfs/archive/6570b6d45cdc3817e3baf379825d496acb8c20d0.jpg"
     },
     {
-      "title": "民主党还没正式登台，美国政府停摆危机再度来临？",
-      "author": "麻薯波比呀",
-      "view": 467227,
-      "like": 34798,
+      "title": "李白：62年酸爽人生，留下近1000首诗词，里面居然隐藏了3条对职场人的建议？",
+      "author": "戴建业老师",
+      "view": 989661,
+      "like": 61111,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV12CyUzVEBP",
+      "cover": "http://i1.hdslb.com/bfs/archive/88e5e34de9e14b41a164809af98af159cbb746bf.jpg"
+    },
+    {
+      "title": "我…不是故意要骂你的…",
+      "author": "旅行zei",
+      "view": 225966,
+      "like": 19180,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1971zzAEb8",
+      "cover": "http://i0.hdslb.com/bfs/archive/5cdaa8d210b87bfed353381324e2546ab7ed2fe1.jpg"
+    },
+    {
+      "title": "如何把4个逻辑谬误塞进一句话里？",
+      "author": "WY的灯塔",
+      "view": 237704,
+      "like": 22044,
       "cat": "社科·法律·心理",
-      "link": "https://www.bilibili.com/video/BV1KF1CzwE1x",
-      "cover": "http://i2.hdslb.com/bfs/archive/09cd53e5b882e32123e70dd70b1c974dc39865ae.jpg"
+      "link": "https://www.bilibili.com/video/BV1gQ1kzqE2S",
+      "cover": "http://i1.hdslb.com/bfs/archive/96e803df1fc189a430b7f650065c5967be22b8e3.jpg"
     },
     {
-      "title": "多 动 症 4.0（宋老虎番外篇）",
-      "author": "岩罗Crv",
-      "view": 2616164,
-      "like": 112583,
-      "cat": "鬼畜剧场",
-      "link": "https://www.bilibili.com/video/BV1dhyrzME9J",
-      "cover": "http://i0.hdslb.com/bfs/archive/7d5825b4807d52ee11e0f13562d8690c1ff35fa5.jpg"
-    },
-    {
-      "title": "此心已尽，此路无悔，此局皆好！",
-      "author": "晓艳教英语",
-      "view": 736305,
-      "like": 108276,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1uT1QzbEmM",
-      "cover": "http://i1.hdslb.com/bfs/archive/ba1ad968eeee226bb838a6bf8724d252174deb00.jpg"
-    },
-    {
-      "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
-      "author": "超绝可爱无邪酱",
-      "view": 116530,
-      "like": 29582,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1u91kzKEBj",
-      "cover": "http://i0.hdslb.com/bfs/archive/b2825a8d6c9c8e641674028bc341f41a752ccfc1.jpg"
-    },
-    {
-      "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
-      "author": "喵工智能KONG",
-      "view": 355139,
-      "like": 17931,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1ZM1zzuErW",
-      "cover": "http://i2.hdslb.com/bfs/archive/cbbb6568d7bdd6f06867870d8aab3f04fd84e0f5.jpg"
+      "title": "朋友挽昼卡池十连五金，这是真吓哭了",
+      "author": "-金州扣篮王-",
+      "view": 579277,
+      "like": 33473,
+      "cat": "电子竞技",
+      "link": "https://www.bilibili.com/video/BV1Vx1Cz5EtR",
+      "cover": "http://i1.hdslb.com/bfs/archive/189d6ec03d2082e81062c3bb9a325e2e1fca3f3b.jpg"
     },
     {
       "title": "大肥鱼适合做女朋友吗？（4）",
       "author": "学姐圆",
-      "view": 347317,
-      "like": 35380,
+      "view": 578103,
+      "like": 48732,
       "cat": "MAD·AMV",
       "link": "https://www.bilibili.com/video/BV15e1BzeEoj",
       "cover": "http://i2.hdslb.com/bfs/archive/bec17164261795808c3dcf78b078bfbf76371e79.jpg"
     },
     {
-      "title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
-      "author": "双叶吸咖喱",
-      "view": 614559,
-      "like": 73062,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
-      "cover": "http://i2.hdslb.com/bfs/archive/f2b399aa0dda0d76f31f30a5ba1f695e0fe1e5ca.jpg"
+      "title": "KDA女团❌凑企鹅女团✅",
+      "author": "真栗",
+      "view": 857070,
+      "like": 92581,
+      "cat": "仿妆cos",
+      "link": "https://www.bilibili.com/video/BV1MZkvzzESB",
+      "cover": "http://i2.hdslb.com/bfs/archive/e67dc79c65de39dd1d50b5e6bf161a0c903a38ce.jpg"
     },
     {
-      "title": "大肥鱼：“今天吃橘子、玉米和布丁！”",
-      "author": "Yukyra",
-      "view": 380963,
-      "like": 47894,
-      "cat": "喵星人",
-      "link": "https://www.bilibili.com/video/BV1KB1rztE4P",
-      "cover": "http://i1.hdslb.com/bfs/archive/ef5fc12592ce16c2fa2e9b9698953f710e36b9fb.jpg"
-    },
-    {
-      "title": "⚡逆 天 擎 天 柱⚡",
-      "author": "瑄羽猫",
-      "view": 2535776,
-      "like": 196235,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
-      "cover": "http://i0.hdslb.com/bfs/archive/1024a91a269f2f4ed2d6655d05a7cdf2e0aacc49.jpg"
-    },
-    {
-      "title": "【魔塞剧场】一个防爆男人的落寞",
-      "author": "魔人来袭",
-      "view": 584968,
-      "like": 31648,
+      "title": "破防了！GTA6有多少人形神兽？【GTA6】神人解析",
+      "author": "利维坦mY",
+      "view": 399147,
+      "like": 23508,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1zE1ozxEQ4",
-      "cover": "http://i1.hdslb.com/bfs/archive/c120e134d00b418d98cfd9d4fd9c05dcf08f2483.jpg"
+      "link": "https://www.bilibili.com/video/BV1xc1CzhE62",
+      "cover": "http://i1.hdslb.com/bfs/archive/65fe806302cc24f2950ea3160fe96f5b27b7d997.jpg"
     },
     {
-      "title": "做给AI看的视频",
-      "author": "一只大哈鱼",
-      "view": 316544,
-      "like": 12634,
+      "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+      "author": "超绝可爱无邪酱",
+      "view": 211627,
+      "like": 35434,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1u91kzKEBj",
+      "cover": "http://i0.hdslb.com/bfs/archive/b2825a8d6c9c8e641674028bc341f41a752ccfc1.jpg"
+    },
+    {
+      "title": "代驾生涯迎来解气的一集",
+      "author": "粤知一二",
+      "view": 554173,
+      "like": 51083,
       "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1771CzSEso",
-      "cover": "http://i1.hdslb.com/bfs/archive/5fd6555ddda544cf00ccecc348cda10c119dd024.jpg"
+      "link": "https://www.bilibili.com/video/BV1tM1BznECX",
+      "cover": "http://i0.hdslb.com/bfs/archive/6bdb9bf9e01ef2ddb98a9a2be35ba5a298d156fb.jpg"
     }
   ],
   "weibo": [
     {
-      "title": "VOGUE主编去优衣库叠穿",
-      "hot_value": 1132636,
-      "link": "https://s.weibo.com/weibo?q=VOGUE%E4%B8%BB%E7%BC%96%E5%8E%BB%E4%BC%98%E8%A1%A3%E5%BA%93%E5%8F%A0%E7%A9%BF"
+      "title": "男子买彩票中千万大奖瞒妻子12年",
+      "hot_value": 2068627,
+      "link": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E4%B9%B0%E5%BD%A9%E7%A5%A8%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB%E5%AD%9012%E5%B9%B4"
     },
     {
-      "title": "张雪峰妈妈和女儿现状",
-      "hot_value": 808802,
-      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A6%88%E5%A6%88%E5%92%8C%E5%A5%B3%E5%84%BF%E7%8E%B0%E7%8A%B6"
+      "title": "iOS输入法 文字恐怖谷",
+      "hot_value": 977506,
+      "link": "https://s.weibo.com/weibo?q=iOS%E8%BE%93%E5%85%A5%E6%B3%95%20%E6%96%87%E5%AD%97%E6%81%90%E6%80%96%E8%B0%B7"
     },
     {
-      "title": "中国人的三餐四季正在被世界看见",
-      "hot_value": 678467,
-      "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3%E6%AD%A3%E5%9C%A8%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81"
+      "title": "我国成功发射空间试验器组合体",
+      "hot_value": 786867,
+      "link": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E7%A9%BA%E9%97%B4%E8%AF%95%E9%AA%8C%E5%99%A8%E7%BB%84%E5%90%88%E4%BD%93"
     },
     {
-      "title": "白小纯青稚夏决官方高清互动来了",
-      "hot_value": 668399,
-      "link": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E5%A4%8F%E5%86%B3%E5%AE%98%E6%96%B9%E9%AB%98%E6%B8%85%E4%BA%92%E5%8A%A8%E6%9D%A5%E4%BA%86"
+      "title": "曝王子璇写序和三万块隔了一年",
+      "hot_value": 785730,
+      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D%E7%8E%8B%E5%AD%90%E7%92%87%E5%86%99%E5%BA%8F%E5%92%8C%E4%B8%89%E4%B8%87%E5%9D%97%E9%9A%94%E4%BA%86%E4%B8%80%E5%B9%B4"
     },
     {
-      "title": "曝央视跨年晚会阵容",
-      "hot_value": 368790,
-      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E9%98%B5%E5%AE%B9"
+      "title": "尼泊尔泥石流3915人遇难",
+      "hot_value": 769707,
+      "link": "https://s.weibo.com/weibo?q=%E5%B0%BC%E6%B3%8A%E5%B0%94%E6%B3%A5%E7%9F%B3%E6%B5%813915%E4%BA%BA%E9%81%87%E9%9A%BE"
     },
     {
-      "title": "王一博新歌翻译",
-      "hot_value": 362978,
-      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E7%BF%BB%E8%AF%91"
+      "title": "小伙给女友送排骨花6万配送费",
+      "hot_value": 729690,
+      "link": "https://s.weibo.com/weibo?q=%E5%B0%8F%E4%BC%99%E7%BB%99%E5%A5%B3%E5%8F%8B%E9%80%81%E6%8E%92%E9%AA%A8%E8%8A%B16%E4%B8%87%E9%85%8D%E9%80%81%E8%B4%B9"
     },
     {
-      "title": "巴菲特去世",
-      "hot_value": 358606,
-      "link": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96"
+      "title": "许飞厉娜告密门时间线",
+      "hot_value": 327372,
+      "link": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF"
     },
     {
-      "title": "初中仅3名新生成绩将稳居年级前三",
-      "hot_value": 355245,
-      "link": "https://s.weibo.com/weibo?q=%E5%88%9D%E4%B8%AD%E4%BB%853%E5%90%8D%E6%96%B0%E7%94%9F%E6%88%90%E7%BB%A9%E5%B0%86%E7%A8%B3%E5%B1%85%E5%B9%B4%E7%BA%A7%E5%89%8D%E4%B8%89"
+      "title": "黄仁勋拿辞职开玩笑",
+      "hot_value": 325861,
+      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E6%8B%BF%E8%BE%9E%E8%81%8C%E5%BC%80%E7%8E%A9%E7%AC%91"
     },
     {
-      "title": "哈尔滨洗浴中心已报警",
-      "hot_value": 345896,
-      "link": "https://s.weibo.com/weibo?q=%E5%93%88%E5%B0%94%E6%BB%A8%E6%B4%97%E6%B5%B4%E4%B8%AD%E5%BF%83%E5%B7%B2%E6%8A%A5%E8%AD%A6"
+      "title": "中国篮球协会声明",
+      "hot_value": 303239,
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%AF%AE%E7%90%83%E5%8D%8F%E4%BC%9A%E5%A3%B0%E6%98%8E"
     },
     {
-      "title": "曝DRG要改名",
-      "hot_value": 338824,
-      "link": "https://s.weibo.com/weibo?q=%E6%9B%9DDRG%E8%A6%81%E6%94%B9%E5%90%8D"
+      "title": "巴菲特",
+      "hot_value": 302256,
+      "link": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9"
     },
     {
-      "title": "王力宏天价离婚费",
-      "hot_value": 337588,
-      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E5%A4%A9%E4%BB%B7%E7%A6%BB%E5%A9%9A%E8%B4%B9"
+      "title": "一句前夫哥玩笑被罚500",
+      "hot_value": 291251,
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%8F%A5%E5%89%8D%E5%A4%AB%E5%93%A5%E7%8E%A9%E7%AC%91%E8%A2%AB%E7%BD%9A500"
     },
     {
-      "title": "杨博文 数学43分",
-      "hot_value": 330443,
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%8D%9A%E6%96%87%20%E6%95%B0%E5%AD%A643%E5%88%86"
+      "title": "谢娜全平台删除争议AI图",
+      "hot_value": 283777,
+      "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE"
     },
     {
-      "title": "苹果新旗舰销量近华为10倍",
-      "hot_value": 321390,
-      "link": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E6%96%B0%E6%97%97%E8%88%B0%E9%94%80%E9%87%8F%E8%BF%91%E5%8D%8E%E4%B8%BA10%E5%80%8D"
+      "title": "王力宏李靓蕾五年生了三个孩子",
+      "hot_value": 278077,
+      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E4%BA%94%E5%B9%B4%E7%94%9F%E4%BA%86%E4%B8%89%E4%B8%AA%E5%AD%A9%E5%AD%90"
     },
     {
-      "title": "房东房租3千涨2万被拒当街泼粪围车",
-      "hot_value": 319146,
-      "link": "https://s.weibo.com/weibo?q=%E6%88%BF%E4%B8%9C%E6%88%BF%E7%A7%9F3%E5%8D%83%E6%B6%A82%E4%B8%87%E8%A2%AB%E6%8B%92%E5%BD%93%E8%A1%97%E6%B3%BC%E7%B2%AA%E5%9B%B4%E8%BD%A6"
+      "title": "伊能静说东北人是真疼孩子",
+      "hot_value": 276444,
+      "link": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%E8%AF%B4%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%98%AF%E7%9C%9F%E7%96%BC%E5%AD%A9%E5%AD%90"
     },
     {
-      "title": "日本推人男子或自毁式报复母亲",
-      "hot_value": 295483,
-      "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E7%94%B7%E5%AD%90%E6%88%96%E8%87%AA%E6%AF%81%E5%BC%8F%E6%8A%A5%E5%A4%8D%E6%AF%8D%E4%BA%B2"
+      "title": "建议不要一直穿同一双鞋",
+      "hot_value": 267982,
+      "link": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B"
     },
     {
-      "title": "王力宏三个孩子均未入读常规学校",
-      "hot_value": 274763,
-      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E4%B8%89%E4%B8%AA%E5%AD%A9%E5%AD%90%E5%9D%87%E6%9C%AA%E5%85%A5%E8%AF%BB%E5%B8%B8%E8%A7%84%E5%AD%A6%E6%A0%A1"
+      "title": "郑渊洁视频证许飞分文未取",
+      "hot_value": 263974,
+      "link": "https://s.weibo.com/weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E8%A7%86%E9%A2%91%E8%AF%81%E8%AE%B8%E9%A3%9E%E5%88%86%E6%96%87%E6%9C%AA%E5%8F%96"
     },
     {
-      "title": "嚼槟榔20年被割左脸",
-      "hot_value": 246628,
-      "link": "https://s.weibo.com/weibo?q=%E5%9A%BC%E6%A7%9F%E6%A6%9420%E5%B9%B4%E8%A2%AB%E5%89%B2%E5%B7%A6%E8%84%B8"
+      "title": "谢娜AI图当事博主回应",
+      "hot_value": 263923,
+      "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9CAI%E5%9B%BE%E5%BD%93%E4%BA%8B%E5%8D%9A%E4%B8%BB%E5%9B%9E%E5%BA%94"
     },
     {
-      "title": "青稚训练赛甩狙操作",
-      "hot_value": 244521,
-      "link": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%AE%AD%E7%BB%83%E8%B5%9B%E7%94%A9%E7%8B%99%E6%93%8D%E4%BD%9C"
+      "title": "五月天大电影",
+      "hot_value": 262682,
+      "link": "https://s.weibo.com/weibo?q=%E4%BA%94%E6%9C%88%E5%A4%A9%E5%A4%A7%E7%94%B5%E5%BD%B1"
     },
     {
-      "title": "王一博新歌LETGO歌词尺度",
-      "hot_value": 212431,
-      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8CLETGO%E6%AD%8C%E8%AF%8D%E5%B0%BA%E5%BA%A6"
+      "title": "DeepSeek交出国产芯片最需要的命脉",
+      "hot_value": 262175,
+      "link": "https://s.weibo.com/weibo?q=DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89"
     },
     {
-      "title": "曝腾讯拟砍半英伟达预算转向本地",
-      "hot_value": 212365,
-      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%85%BE%E8%AE%AF%E6%8B%9F%E7%A0%8D%E5%8D%8A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A2%84%E7%AE%97%E8%BD%AC%E5%90%91%E6%9C%AC%E5%9C%B0"
+      "title": "朝中社发布金正恩夜游海河现场画面",
+      "hot_value": 261932,
+      "link": "https://s.weibo.com/weibo?q=%E6%9C%9D%E4%B8%AD%E7%A4%BE%E5%8F%91%E5%B8%83%E9%87%91%E6%AD%A3%E6%81%A9%E5%A4%9C%E6%B8%B8%E6%B5%B7%E6%B2%B3%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2"
     },
     {
-      "title": "央视网评97岁老人被三送养老院",
-      "hot_value": 212180,
-      "link": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E7%BD%91%E8%AF%8497%E5%B2%81%E8%80%81%E4%BA%BA%E8%A2%AB%E4%B8%89%E9%80%81%E5%85%BB%E8%80%81%E9%99%A2"
+      "title": "山西管牛奶叫法把东北人整不会了",
+      "hot_value": 261244,
+      "link": "https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E7%AE%A1%E7%89%9B%E5%A5%B6%E5%8F%AB%E6%B3%95%E6%8A%8A%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%95%B4%E4%B8%8D%E4%BC%9A%E4%BA%86"
     },
     {
-      "title": "空军参加航展战机已全部抵达",
-      "hot_value": 212097,
-      "link": "https://s.weibo.com/weibo?q=%E7%A9%BA%E5%86%9B%E5%8F%82%E5%8A%A0%E8%88%AA%E5%B1%95%E6%88%98%E6%9C%BA%E5%B7%B2%E5%85%A8%E9%83%A8%E6%8A%B5%E8%BE%BE"
+      "title": "于正晒白鹿朝玉阶定妆照",
+      "hot_value": 260378,
+      "link": "https://s.weibo.com/weibo?q=%E4%BA%8E%E6%AD%A3%E6%99%92%E7%99%BD%E9%B9%BF%E6%9C%9D%E7%8E%89%E9%98%B6%E5%AE%9A%E5%A6%86%E7%85%A7"
     },
     {
-      "title": "杉杉来了分明就是恐怖片",
-      "hot_value": 211799,
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E5%88%86%E6%98%8E%E5%B0%B1%E6%98%AF%E6%81%90%E6%80%96%E7%89%87"
+      "title": "王安宇影视剧综艺双宣",
+      "hot_value": 260002,
+      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E5%BD%B1%E8%A7%86%E5%89%A7%E7%BB%BC%E8%89%BA%E5%8F%8C%E5%AE%A3"
     },
     {
-      "title": "日本90岁拉面仙人拌面养活自己",
-      "hot_value": 211754,
-      "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC90%E5%B2%81%E6%8B%89%E9%9D%A2%E4%BB%99%E4%BA%BA%E6%8B%8C%E9%9D%A2%E5%85%BB%E6%B4%BB%E8%87%AA%E5%B7%B1"
+      "title": "黄金",
+      "hot_value": 259160,
+      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91"
     },
     {
-      "title": "杨博文 数学成绩",
-      "hot_value": 211479,
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%8D%9A%E6%96%87%20%E6%95%B0%E5%AD%A6%E6%88%90%E7%BB%A9"
+      "title": "郭晶晶晚宴名牌写霍郭晶晶",
+      "hot_value": 258703,
+      "link": "https://s.weibo.com/weibo?q=%E9%83%AD%E6%99%B6%E6%99%B6%E6%99%9A%E5%AE%B4%E5%90%8D%E7%89%8C%E5%86%99%E9%9C%8D%E9%83%AD%E6%99%B6%E6%99%B6"
     },
     {
-      "title": "黄仁勋公布5页声明",
-      "hot_value": 211375,
-      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%85%AC%E5%B8%835%E9%A1%B5%E5%A3%B0%E6%98%8E"
+      "title": "suk是不是在高级串",
+      "hot_value": 257154,
+      "link": "https://s.weibo.com/weibo?q=suk%E6%98%AF%E4%B8%8D%E6%98%AF%E5%9C%A8%E9%AB%98%E7%BA%A7%E4%B8%B2"
     },
     {
-      "title": "哈尔滨洗浴中心",
-      "hot_value": 211138,
-      "link": "https://s.weibo.com/weibo?q=%E5%93%88%E5%B0%94%E6%BB%A8%E6%B4%97%E6%B5%B4%E4%B8%AD%E5%BF%83"
+      "title": "iPhone20外观设计爆料",
+      "hot_value": 251917,
+      "link": "https://s.weibo.com/weibo?q=iPhone20%E5%A4%96%E8%A7%82%E8%AE%BE%E8%AE%A1%E7%88%86%E6%96%99"
     },
     {
-      "title": "iPad买了就忘了它多老",
-      "hot_value": 211125,
-      "link": "https://s.weibo.com/weibo?q=iPad%E4%B9%B0%E4%BA%86%E5%B0%B1%E5%BF%98%E4%BA%86%E5%AE%83%E5%A4%9A%E8%80%81"
+      "title": "胡先煦王安宇观众不代表",
+      "hot_value": 251679,
+      "link": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E8%A7%82%E4%BC%97%E4%B8%8D%E4%BB%A3%E8%A1%A8"
     },
     {
-      "title": "杨洋拍亲密戏被造谣性骚扰",
-      "hot_value": 203416,
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%B4%8B%E6%8B%8D%E4%BA%B2%E5%AF%86%E6%88%8F%E8%A2%AB%E9%80%A0%E8%B0%A3%E6%80%A7%E9%AA%9A%E6%89%B0"
+      "title": "老外吃回锅肉后人生都不一样了",
+      "hot_value": 233198,
+      "link": "https://s.weibo.com/weibo?q=%E8%80%81%E5%A4%96%E5%90%83%E5%9B%9E%E9%94%85%E8%82%89%E5%90%8E%E4%BA%BA%E7%94%9F%E9%83%BD%E4%B8%8D%E4%B8%80%E6%A0%B7%E4%BA%86"
     },
     {
-      "title": "大美回应谭开心道歉",
-      "hot_value": 195322,
-      "link": "https://s.weibo.com/weibo?q=%E5%A4%A7%E7%BE%8E%E5%9B%9E%E5%BA%94%E8%B0%AD%E5%BC%80%E5%BF%83%E9%81%93%E6%AD%89"
+      "title": "张雪峰女儿已持股7家公司",
+      "hot_value": 232943,
+      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A5%B3%E5%84%BF%E5%B7%B2%E6%8C%81%E8%82%A17%E5%AE%B6%E5%85%AC%E5%8F%B8"
     },
     {
-      "title": "井迪自曝做医美的原因",
-      "hot_value": 193407,
-      "link": "https://s.weibo.com/weibo?q=%E4%BA%95%E8%BF%AA%E8%87%AA%E6%9B%9D%E5%81%9A%E5%8C%BB%E7%BE%8E%E7%9A%84%E5%8E%9F%E5%9B%A0"
+      "title": "21岁男子失联后遇难遗体已找到",
+      "hot_value": 232932,
+      "link": "https://s.weibo.com/weibo?q=21%E5%B2%81%E7%94%B7%E5%AD%90%E5%A4%B1%E8%81%94%E5%90%8E%E9%81%87%E9%9A%BE%E9%81%97%E4%BD%93%E5%B7%B2%E6%89%BE%E5%88%B0"
     },
     {
-      "title": "Gucci男模95vs25",
-      "hot_value": 193113,
-      "link": "https://s.weibo.com/weibo?q=Gucci%E7%94%B7%E6%A8%A195vs25"
+      "title": "Suk说早上6点都有人来接机了",
+      "hot_value": 232931,
+      "link": "https://s.weibo.com/weibo?q=Suk%E8%AF%B4%E6%97%A9%E4%B8%8A6%E7%82%B9%E9%83%BD%E6%9C%89%E4%BA%BA%E6%9D%A5%E6%8E%A5%E6%9C%BA%E4%BA%86"
     },
     {
-      "title": "巴菲特曾发誓终生不再吃日本料理",
-      "hot_value": 187192,
-      "link": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E5%8F%91%E8%AA%93%E7%BB%88%E7%94%9F%E4%B8%8D%E5%86%8D%E5%90%83%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86"
+      "title": "香港男子因前台不会英语发火",
+      "hot_value": 222700,
+      "link": "https://s.weibo.com/weibo?q=%E9%A6%99%E6%B8%AF%E7%94%B7%E5%AD%90%E5%9B%A0%E5%89%8D%E5%8F%B0%E4%B8%8D%E4%BC%9A%E8%8B%B1%E8%AF%AD%E5%8F%91%E7%81%AB"
     },
     {
-      "title": "巴菲特去世 一个时代结束",
-      "hot_value": 183541,
-      "link": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%20%E4%B8%80%E4%B8%AA%E6%97%B6%E4%BB%A3%E7%BB%93%E6%9D%9F"
+      "title": "医生回应李一桐想去掉口角囊袋",
+      "hot_value": 212146,
+      "link": "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E6%9D%8E%E4%B8%80%E6%A1%90%E6%83%B3%E5%8E%BB%E6%8E%89%E5%8F%A3%E8%A7%92%E5%9B%8A%E8%A2%8B"
     },
     {
-      "title": "国乒留洋延续樊振东效应",
-      "hot_value": 183482,
-      "link": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E7%95%99%E6%B4%8B%E5%BB%B6%E7%BB%AD%E6%A8%8A%E6%8C%AF%E4%B8%9C%E6%95%88%E5%BA%94"
+      "title": "赵丽颖新刊开售反响",
+      "hot_value": 202947,
+      "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E6%96%B0%E5%88%8A%E5%BC%80%E5%94%AE%E5%8F%8D%E5%93%8D"
     },
     {
-      "title": "厉娜业内口碑",
-      "hot_value": 183445,
-      "link": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E4%B8%9A%E5%86%85%E5%8F%A3%E7%A2%91"
+      "title": "苹果客服回应输入法恐怖谷",
+      "hot_value": 202868,
+      "link": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94%E8%BE%93%E5%85%A5%E6%B3%95%E6%81%90%E6%80%96%E8%B0%B7"
     },
     {
-      "title": "等风热吻你亲密戏是否构成性骚扰",
-      "hot_value": 179127,
-      "link": "https://s.weibo.com/weibo?q=%E7%AD%89%E9%A3%8E%E7%83%AD%E5%90%BB%E4%BD%A0%E4%BA%B2%E5%AF%86%E6%88%8F%E6%98%AF%E5%90%A6%E6%9E%84%E6%88%90%E6%80%A7%E9%AA%9A%E6%89%B0"
+      "title": "大侦探",
+      "hot_value": 202209,
+      "link": "https://s.weibo.com/weibo?q=%E5%A4%A7%E4%BE%A6%E6%8E%A2"
     },
     {
-      "title": "AG 教练",
-      "hot_value": 178158,
-      "link": "https://s.weibo.com/weibo?q=AG%20%E6%95%99%E7%BB%83"
+      "title": "刘冲优衣库叠穿被嘲像行李超重",
+      "hot_value": 186313,
+      "link": "https://s.weibo.com/weibo?q=%E5%88%98%E5%86%B2%E4%BC%98%E8%A1%A3%E5%BA%93%E5%8F%A0%E7%A9%BF%E8%A2%AB%E5%98%B2%E5%83%8F%E8%A1%8C%E6%9D%8E%E8%B6%85%E9%87%8D"
     },
     {
-      "title": "田曦薇陈昊宇身高反了",
-      "hot_value": 167743,
-      "link": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E9%99%88%E6%98%8A%E5%AE%87%E8%BA%AB%E9%AB%98%E5%8F%8D%E4%BA%86"
+      "title": "Suk出门一趟回来PEL已变天",
+      "hot_value": 176377,
+      "link": "https://s.weibo.com/weibo?q=Suk%E5%87%BA%E9%97%A8%E4%B8%80%E8%B6%9F%E5%9B%9E%E6%9D%A5PEL%E5%B7%B2%E5%8F%98%E5%A4%A9"
     },
     {
-      "title": "一个人怎么能捅这么大篓子",
-      "hot_value": 161457,
-      "link": "https://s.weibo.com/weibo?q=%E4%B8%80%E4%B8%AA%E4%BA%BA%E6%80%8E%E4%B9%88%E8%83%BD%E6%8D%85%E8%BF%99%E4%B9%88%E5%A4%A7%E7%AF%93%E5%AD%90"
+      "title": "赵丽颖环球人物增刊",
+      "hot_value": 176130,
+      "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%8E%AF%E7%90%83%E4%BA%BA%E7%89%A9%E5%A2%9E%E5%88%8A"
     }
   ],
   "xhs_hot": [
