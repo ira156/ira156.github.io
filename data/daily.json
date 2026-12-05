@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 12:38:08 +08:00",
+  "generated_at": "2026-12-05 21:35:36 +08:00",
   "date": "2026-12-05",
   "weekday": "周六",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "她分享了这首歌，我就懂了。",
-      "from": "也不过是想过那simplelife · 《网易云Letting Go评论区》"
+      "text": "黑色世界唯有东方的曙光。",
+      "from": "Google Translate · 《Bilibili》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "嵌 套 机 枪",
-      "author": "童话小责",
-      "view": 1200446,
-      "like": 30398,
+      "title": "《仙剑奇侠传四：重制》——浮生万象",
+      "author": "UPsoftware",
+      "view": 699494,
+      "like": 12908,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV147kWzTEkh",
-      "cover": "http://i2.hdslb.com/bfs/archive/5fc3453e127652fac75ceccbb9c6b8f6738e5873.jpg"
+      "link": "https://www.bilibili.com/video/BV1w3kszwEP1",
+      "cover": "http://i2.hdslb.com/bfs/archive/d3036c2f3aff174cb90e385c8f231237679cf3a9.jpg"
     },
     {
-      "title": "《原神》7.3版本PV：「她所眷爱的世界」",
-      "author": "原神",
-      "view": 2744075,
-      "like": 199190,
-      "cat": "MV",
-      "link": "https://www.bilibili.com/video/BV1eTkxzQEo7",
-      "cover": "http://i0.hdslb.com/bfs/archive/a5c087d747aca5de5a059408d50d00aceee0dc5e.jpg"
+      "title": "我确实拿这卡没办法【水无月菌】",
+      "author": "水无月菌",
+      "view": 280617,
+      "like": 45317,
+      "cat": "桌游棋牌",
+      "link": "https://www.bilibili.com/video/BV156kYzVEqB",
+      "cover": "http://i1.hdslb.com/bfs/archive/5c3181a2e1f2e2e0648e6775395d4cff502810df.jpg"
     },
     {
-      "title": "黑夜版100人躲猫猫！奖金10万元！",
-      "author": "飓多多StormCrew",
-      "view": 1113728,
-      "like": 64343,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1UikpzNEa7",
-      "cover": "http://i0.hdslb.com/bfs/archive/d14c8245801e1d588d7db25d6d2524ad5e6627e8.jpg"
+      "title": "阿文，此情定当海枯石烂！",
+      "author": "808本人",
+      "view": 675323,
+      "like": 49036,
+      "cat": "汽车生活",
+      "link": "https://www.bilibili.com/video/BV1BDkrzBE54",
+      "cover": "http://i2.hdslb.com/bfs/archive/decc5433a9a83440fddf9c2550d7f08dcbbe3bb6.jpg"
     },
     {
       "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
       "author": "哔哩哔哩国创",
-      "view": 1250861,
-      "like": 51356,
+      "view": 3881120,
+      "like": 104178,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1Wgk4zzEPZ",
       "cover": "http://i0.hdslb.com/bfs/archive/57b97f1f09f96339e58c16cc91795f3f29bfe0c9.jpg"
     },
     {
+      "title": "mj蜘蛛侠电影院，票价很值，爱人单元剧",
+      "author": "巨型三别塔",
+      "view": 995728,
+      "like": 53933,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1TgkkzREdx",
+      "cover": "http://i1.hdslb.com/bfs/archive/4eff31cabc8e91a4d18e52091bb6954412be6d2f.jpg"
+    },
+    {
+      "title": "你的宠物可能早已经被替换了！小心伪生物！",
+      "author": "与山0v0",
+      "view": 464187,
+      "like": 34719,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV188kazcENK",
+      "cover": "http://i1.hdslb.com/bfs/archive/8e91fe994f82aba98daada3ced9507f606d2d9de.jpg"
+    },
+    {
+      "title": "广东烧鹅“发射成功”",
+      "author": "央视新闻",
+      "view": 2263465,
+      "like": 173810,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1Pz1DzUEe2",
+      "cover": "http://i1.hdslb.com/bfs/archive/41ef525395329e9bc6373abe717cdf72c09af4b6.jpg"
+    },
+    {
+      "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
+      "author": "哔哩哔哩纪录片",
+      "view": 1909129,
+      "like": 7184,
+      "cat": "社会·美食·旅行",
+      "link": "https://www.bilibili.com/video/BV1awkHzzE9Y",
+      "cover": "http://i2.hdslb.com/bfs/archive/e8e52da95b9c5ff1fe1726e533e3b786a6b7bafb.jpg"
+    },
+    {
+      "title": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
+      "author": "浅尝一口粥",
+      "view": 493556,
+      "like": 37622,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1Sjkxz1EGt",
+      "cover": "http://i2.hdslb.com/bfs/archive/7b3e901a8adaba0ddd8816b078c9c4b4395c385e.jpg"
+    },
+    {
       "title": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
       "author": "BLUE屿蓝",
-      "view": 275583,
-      "like": 35068,
+      "view": 891529,
+      "like": 100576,
       "cat": "MAD·AMV",
       "link": "https://www.bilibili.com/video/BV1hjkxz1E4x",
       "cover": "http://i0.hdslb.com/bfs/archive/79253433120e75a9ef8d5bd5c8d97ba34cc0375d.jpg"
     },
     {
-      "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
-      "author": "星玖交响管乐团",
-      "view": 1781825,
-      "like": 110958,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
-      "cover": "http://i2.hdslb.com/bfs/archive/af455041cd4e2bf8bb62fb2cf958c8c960d4ce9a.jpg"
+      "title": "喂刚刚你有在偷看罢！2027年1月新番导视【泛式】",
+      "author": "泛式",
+      "view": 227399,
+      "like": 29886,
+      "cat": "动漫杂谈",
+      "link": "https://www.bilibili.com/video/BV1VykYz6ETq",
+      "cover": "http://i1.hdslb.com/bfs/archive/9c77dd354b3f233460ae383584d7fad7aeb93000.jpg"
     },
     {
-      "title": "肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
-      "author": "双叶吸咖喱",
-      "view": 586385,
-      "like": 36561,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1qckxzdEdz",
-      "cover": "http://i2.hdslb.com/bfs/archive/073b0f7cdb666ab05c4816282f1cf4fa2876c7da.jpg"
-    },
-    {
-      "title": "不小心考上了研究生，接下来怎么办？｜麦浪热点局EP01【视频播客】",
-      "author": "闪电侠-flash",
-      "view": 360352,
-      "like": 9792,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1fUkCz2EZq",
-      "cover": "http://i1.hdslb.com/bfs/archive/00facc7a20a245c8e677995bb0bf16ffdda2a4f7.jpg"
-    },
-    {
-      "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
-      "author": "土豆味小哲",
-      "view": 216540,
-      "like": 61317,
+      "title": "嵌 套 机 枪",
+      "author": "童话小责",
+      "view": 2444242,
+      "like": 61697,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1gYkpzME33",
-      "cover": "http://i1.hdslb.com/bfs/archive/bf206508460dea54520b6cf3432d466bdc50ba24.jpg"
+      "link": "https://www.bilibili.com/video/BV147kWzTEkh",
+      "cover": "http://i2.hdslb.com/bfs/archive/5fc3453e127652fac75ceccbb9c6b8f6738e5873.jpg"
     },
     {
-      "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
-      "author": "哔哩哔哩国创",
-      "view": 3910649,
-      "like": 109851,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1zukCz5EBX",
-      "cover": "http://i0.hdslb.com/bfs/archive/763c4f9e29cec9a2de4ffe5e2e2730674ba2fd46.png"
+      "title": "「神圣的誓约」——《少女前线2：追放》莉丝贝特角色PV公开",
+      "author": "少女前线2-追放制作组",
+      "view": 132699,
+      "like": 9856,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV177kpzEEGN",
+      "cover": "http://i0.hdslb.com/bfs/archive/650099b22539f1abc18129531febb7327d3d9eeb.jpg"
+    },
+    {
+      "title": "第一次来俄罗斯，被陌生人邀请去家里住？",
+      "author": "拉宏桑",
+      "view": 933930,
+      "like": 85543,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1TCkszuECs",
+      "cover": "http://i0.hdslb.com/bfs/archive/67bb16f9f5bf84fda1335ea8e387e9b818c268c7.jpg"
+    },
+    {
+      "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
+      "author": "超绝可爱无邪酱",
+      "view": 176724,
+      "like": 54153,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1t7kWzTEGk",
+      "cover": "http://i1.hdslb.com/bfs/archive/6fd5a9434399466640739d312a856a91a2aeddda.jpg"
     },
     {
       "title": "一年一次，墨西哥人为什么在墓地过节？",
       "author": "影视飓风",
-      "view": 956746,
-      "like": 80903,
+      "view": 1887378,
+      "like": 125031,
       "cat": "数码",
       "link": "https://www.bilibili.com/video/BV1bLkWzBEx3",
       "cover": "http://i1.hdslb.com/bfs/archive/07cffaebebdb816645fbfdfa44402ec75e78afc9.jpg"
     },
     {
-      "title": "北方人做末日游戏belike：",
-      "author": "进击的金厂长",
-      "view": 689619,
-      "like": 44028,
+      "title": "🧧《我们四官宣了》！",
+      "author": "三十六贱笑",
+      "view": 1081401,
+      "like": 61366,
       "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1vPkxz9EsP",
-      "cover": "http://i2.hdslb.com/bfs/archive/c24e64ccd44a7e8e13100fd22ee29ca38c2d2eaa.jpg"
+      "link": "https://www.bilibili.com/video/BV1Xak4zWE84",
+      "cover": "http://i2.hdslb.com/bfs/archive/a1d847d0381face01f3d3841dc99bf3fcbe720a5.jpg"
     },
     {
-      "title": "全球怎么同时陷入国债危机了？",
-      "author": "小Lin说",
-      "view": 911680,
-      "like": 44895,
-      "cat": "财经商业",
-      "link": "https://www.bilibili.com/video/BV1SVkHzwEPF",
-      "cover": "http://i0.hdslb.com/bfs/archive/e336cf64aa2a5140ad60c47b261d46574563059d.jpg"
-    },
-    {
-      "title": "《神界》狱告",
-      "author": "拉瑞安工作室",
-      "view": 571967,
-      "like": 35030,
+      "title": "第八集 | 🐧德穆兰：“根本就没有这种性转！”🐧",
+      "author": "徐Toso",
+      "view": 1061804,
+      "like": 86264,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1zcktzeED2",
-      "cover": "http://i2.hdslb.com/bfs/archive/6c296b50e707460e6acf79a5bee4e3ea71604f10.jpg"
-    },
-    {
-      "title": "【mj】DC班拓展包：扎啤死劫",
-      "author": "雨落枫台丶",
-      "view": 412018,
-      "like": 33138,
-      "cat": "VOCALOID·UTAU",
-      "link": "https://www.bilibili.com/video/BV1tfk2zqE8T",
-      "cover": "http://i0.hdslb.com/bfs/archive/6baeb28ed549241c6c01147cc4b88004efeaf634.jpg"
-    },
-    {
-      "title": "【婚礼TV】不是！你真的懂结婚吗？？？",
-      "author": "大乾乾是顾乾宇",
-      "view": 1239043,
-      "like": 105925,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1nbkWzfEZ9",
-      "cover": "http://i2.hdslb.com/bfs/archive/8b53d5c05440adf6ec84eab8a540e6e6796787d1.jpg"
-    },
-    {
-      "title": "《鸣潮》特别影像记录 | 联邦旧事",
-      "author": "鸣潮",
-      "view": 1308493,
-      "like": 63876,
-      "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV1t5kHzhEGx",
-      "cover": "http://i1.hdslb.com/bfs/archive/5512fd98ea39286eb161ec634a91df5d474ce8d5.jpg"
-    },
-    {
-      "title": "277W粉丝出行区UP主，柴西爱车首曝！",
-      "author": "Upspeed盛嘉成",
-      "view": 561048,
-      "like": 37380,
-      "cat": "赛车",
-      "link": "https://www.bilibili.com/video/BV1kkknzpEWP",
-      "cover": "http://i2.hdslb.com/bfs/archive/92e1bf2b7f10034ad6f1dd5e9bceebb0650ec27e.jpg"
+      "link": "https://www.bilibili.com/video/BV1KykszBEoc",
+      "cover": "http://i1.hdslb.com/bfs/archive/ae9b544ab3504fe35e0c167c74297dbf828b5523.jpg"
     },
     {
       "title": "上线就送十连抽",
       "author": "老番茄",
-      "view": 93689,
-      "like": 12568,
+      "view": 572863,
+      "like": 64653,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1gLkWzzETx",
       "cover": "http://i0.hdslb.com/bfs/archive/62d6247bb0ba5a9603ad637866aeef6e594dd4e6.jpg"
     },
     {
-      "title": "香港蔡天凤碎尸案：从案发到宣判，来龙去脉全解析",
-      "author": "X调查",
-      "view": 419793,
-      "like": 24863,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1RukxznE3s",
-      "cover": "http://i1.hdslb.com/bfs/archive/31342359ba5341f79dfb85a432a71957bdcc9f29.jpg"
+      "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
+      "author": "星玖交响管乐团",
+      "view": 2765570,
+      "like": 194668,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
+      "cover": "http://i2.hdslb.com/bfs/archive/af455041cd4e2bf8bb62fb2cf958c8c960d4ce9a.jpg"
     }
   ],
   "weibo": [
