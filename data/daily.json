@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 12:10:56 +08:00",
+  "generated_at": "2026-12-06 21:47:50 +08:00",
   "date": "2026-12-06",
   "weekday": "周日",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "不知几人真得鹿，毕竟终日梦为鱼。",
-      "from": "黄庭坚 · 《杂诗七首其一》"
+      "text": "不听老人言，磕到甲沟炎。",
+      "from": "《网络》"
     },
     "angles": [
       {
@@ -435,10 +435,127 @@
   },
   "bilibili": [
     {
+      "title": "网络热传生物鉴定 第66期",
+      "author": "无穷小亮的科普日常",
+      "view": 763182,
+      "like": 94782,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV1sF1rzWERJ",
+      "cover": "http://i1.hdslb.com/bfs/archive/e35f8ab8919b122ee07846759a6e11ac055cbe52.jpg"
+    },
+    {
+      "title": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
+      "author": "大牙考研",
+      "view": 202685,
+      "like": 20103,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV1vHCMzGE8P",
+      "cover": "http://i1.hdslb.com/bfs/archive/db72d40c2b3917b6f8bd5ea42e174379819982c8.jpg"
+    },
+    {
+      "title": "《仙剑奇侠传四：重制》——浮生万象",
+      "author": "UPsoftware",
+      "view": 1941637,
+      "like": 27667,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1w3kszwEP1",
+      "cover": "http://i2.hdslb.com/bfs/archive/d3036c2f3aff174cb90e385c8f231237679cf3a9.jpg"
+    },
+    {
+      "title": "【独家】牧神记 第112集 陷阱",
+      "author": "哔哩哔哩国创",
+      "view": 1882140,
+      "like": 25347,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV1B3kazVEEx",
+      "cover": "http://i0.hdslb.com/bfs/archive/2105db4dff67fa6b920ed9d57d39d7d0628eac98.png"
+    },
+    {
+      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
+      "author": "亿点点不一样",
+      "view": 1079099,
+      "like": 65820,
+      "cat": "科学科普",
+      "link": "https://www.bilibili.com/video/BV12FCMz4EsD",
+      "cover": "http://i1.hdslb.com/bfs/archive/7142aaf91b76a807bea1359295b3a22cd831eeb7.jpg"
+    },
+    {
+      "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+      "author": "小思孩子啊",
+      "view": 1104872,
+      "like": 79739,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1nkCwzeE8W",
+      "cover": "http://i0.hdslb.com/bfs/archive/8cb426fbd32659f942953ae9e9efea364f7390e2.jpg"
+    },
+    {
+      "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
+      "author": "王高兴A",
+      "view": 3938078,
+      "like": 61249,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1YF1QzPEQv",
+      "cover": "http://i2.hdslb.com/bfs/archive/f0f4a0c447e9b36b2a1df6b58a1153606438c721.jpg"
+    },
+    {
+      "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
+      "author": "一只小查拉",
+      "view": 984214,
+      "like": 59337,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1uNkhzbEDv",
+      "cover": "http://i0.hdslb.com/bfs/archive/53e439fc24111e04d16167940ed7964a14e51c5b.jpg"
+    },
+    {
+      "title": "苦力怕追逐战",
+      "author": "b站mc苦力怕",
+      "view": 441508,
+      "like": 30159,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1cskhz1En4",
+      "cover": "http://i0.hdslb.com/bfs/archive/611b649d4a305ac2c193e7fd7039e6c79589a142.jpg"
+    },
+    {
+      "title": "【独家】《灵笼:落子无悔》前瞻PV",
+      "author": "灵笼",
+      "view": 1739086,
+      "like": 95057,
+      "cat": "资讯",
+      "link": "https://www.bilibili.com/video/BV11k1CzaEBZ",
+      "cover": "http://i1.hdslb.com/bfs/archive/671bc140d8a97a8b47784bf4e52151672a16c589.png"
+    },
+    {
+      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+      "author": "有山先生",
+      "view": 1618520,
+      "like": 119593,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1ezkhzKECA",
+      "cover": "http://i1.hdslb.com/bfs/archive/9f097084a5af3086616599ca4d3f17a237b4c06d.jpg"
+    },
+    {
+      "title": "【TF家族练习生】【TF家族练习生】《成长档案NO.1108-归去来信》陈思罕生日纪录片",
+      "author": "TF家族",
+      "view": 90749,
+      "like": 6581,
+      "cat": "明星综合",
+      "link": "https://www.bilibili.com/video/BV1TxC3zMEnt",
+      "cover": "http://i0.hdslb.com/bfs/archive/c99bad3d91fb8aec3e04c95fd9fdd5775df52a87.jpg"
+    },
+    {
+      "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+      "author": "富贵平安yyy",
+      "view": 1867853,
+      "like": 96792,
+      "cat": "软件应用",
+      "link": "https://www.bilibili.com/video/BV1hMkWzVEXW",
+      "cover": "http://i0.hdslb.com/bfs/archive/f8b71be38a93c60d45d1c89e082f2db5e5997311.jpg"
+    },
+    {
       "title": "《白银之城》公测前瞻特别节目回顾",
       "author": "白银之城",
-      "view": 900516,
-      "like": 23270,
+      "view": 2172821,
+      "like": 29748,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1A1kpzFEUC",
       "cover": "http://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
@@ -446,173 +563,56 @@
     {
       "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
       "author": "XS王棕棕",
-      "view": 963018,
-      "like": 125322,
+      "view": 1682627,
+      "like": 214481,
       "cat": "绘画",
       "link": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
       "cover": "http://i2.hdslb.com/bfs/archive/3cb330c0636561503f63d6948ddf158441775c94.jpg"
     },
     {
+      "title": "第一次看《明侦》reaction S2-《恐怖童谣-下》编剧很巧妙的把俩部作品串到一起，上大分上大分(点赞过万啦)",
+      "author": "渴X的鱼_反应视频_",
+      "view": 248746,
+      "like": 5673,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1iJCMzCE7M",
+      "cover": "http://i2.hdslb.com/bfs/archive/29f60cb780d21d2c280af811b3aafcad3961a4d1.jpg"
+    },
+    {
+      "title": "杭州赘婿：天天伺候老婆，住豪宅、领月薪、吃喝不愁，他快乐吗？",
+      "author": "严肃的虾米",
+      "view": 858145,
+      "like": 17286,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1Q2kYzMEud",
+      "cover": "http://i0.hdslb.com/bfs/archive/b21ebcc6340e5a4200fa86f51bf47bc69875c97a.jpg"
+    },
+    {
+      "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
+      "author": "白银之城",
+      "view": 1319320,
+      "like": 25528,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1VdCwzREEU",
+      "cover": "http://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg"
+    },
+    {
+      "title": "印尼“刘”浪记｜01｜漂洋过海，海岛慢生活从冲浪开始",
+      "author": "方芳的快乐生活",
+      "view": 179652,
+      "like": 27451,
+      "cat": "美食侦探",
+      "link": "https://www.bilibili.com/video/BV1PnCNzjEHE",
+      "cover": "http://i1.hdslb.com/bfs/archive/d5b4670bb70af1941f25e325eb5122201d6feb00.jpg"
+    },
+    {
       "title": "《G T A : 上 海》",
       "author": "册那队长",
-      "view": 1401913,
-      "like": 55021,
+      "view": 2794858,
+      "like": 127246,
       "cat": "小剧场",
       "link": "https://www.bilibili.com/video/BV1VwkYzuEnY",
       "cover": "http://i2.hdslb.com/bfs/archive/25677b101af698ae108358ed1778ab8e321ea749.jpg"
-    },
-    {
-      "title": "【AI娘在大学】5~8集合集篇",
-      "author": "互联网即现实",
-      "view": 907489,
-      "like": 56103,
-      "cat": "MMD·3D",
-      "link": "https://www.bilibili.com/video/BV1yokhzXEdz",
-      "cover": "http://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg"
-    },
-    {
-      "title": "【难绷世界】2：专心“架狙”的骷髅",
-      "author": "恒憬",
-      "view": 880121,
-      "like": 68638,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1Nrkaz9ETQ",
-      "cover": "http://i0.hdslb.com/bfs/archive/045fc93f2501e64fa475aa4b67dab53c87e31829.jpg"
-    },
-    {
-      "title": "怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。",
-      "author": "有苏可卿",
-      "view": 1968570,
-      "like": 149463,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1Trksz6E3D",
-      "cover": "http://i1.hdslb.com/bfs/archive/d2f253a0c5694e7a66cbeaed8e867357758ded78.jpg"
-    },
-    {
-      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-      "author": "有山先生",
-      "view": 695958,
-      "like": 60831,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1ezkhzKECA",
-      "cover": "http://i1.hdslb.com/bfs/archive/9f097084a5af3086616599ca4d3f17a237b4c06d.jpg"
-    },
-    {
-      "title": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
-      "author": "浅尝一口粥",
-      "view": 1423865,
-      "like": 91693,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1Sjkxz1EGt",
-      "cover": "http://i2.hdslb.com/bfs/archive/7b3e901a8adaba0ddd8816b078c9c4b4395c385e.jpg"
-    },
-    {
-      "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
-      "author": "哔哩哔哩纪录片",
-      "view": 2192761,
-      "like": 8014,
-      "cat": "社会·美食·旅行",
-      "link": "https://www.bilibili.com/video/BV1awkHzzE9Y",
-      "cover": "http://i2.hdslb.com/bfs/archive/e8e52da95b9c5ff1fe1726e533e3b786a6b7bafb.jpg"
-    },
-    {
-      "title": "天空怎么突然变红了？！我要去囤物资了…",
-      "author": "热爱干饭饭",
-      "view": 1355167,
-      "like": 105119,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1NKkszeEsW",
-      "cover": "http://i0.hdslb.com/bfs/archive/b530ac27c1ca72028138c2fe5316cbb84ed8cf27.jpg"
-    },
-    {
-      "title": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
-      "author": "TRAP_CHICK",
-      "view": 281122,
-      "like": 47308,
-      "cat": "VOCALOID·UTAU",
-      "link": "https://www.bilibili.com/video/BV1gukYzeEaa",
-      "cover": "http://i2.hdslb.com/bfs/archive/32e1b6a48f97ccb862ca16878442d626878a324f.jpg"
-    },
-    {
-      "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
-      "author": "富贵平安yyy",
-      "view": 1070765,
-      "like": 54605,
-      "cat": "软件应用",
-      "link": "https://www.bilibili.com/video/BV1hMkWzVEXW",
-      "cover": "http://i0.hdslb.com/bfs/archive/f8b71be38a93c60d45d1c89e082f2db5e5997311.jpg"
-    },
-    {
-      "title": "“当你背起母亲那一刻，就已经是你的成人礼了”",
-      "author": "比比老师",
-      "view": 474991,
-      "like": 38568,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1NjkkzDE62",
-      "cover": "http://i2.hdslb.com/bfs/archive/2a1984c8cea4da11ef0c666613ba3a3592d923ee.jpg"
-    },
-    {
-      "title": "【独家】《灵笼:落子无悔》前瞻PV",
-      "author": "灵笼",
-      "view": 1127416,
-      "like": 64670,
-      "cat": "资讯",
-      "link": "https://www.bilibili.com/video/BV11k1CzaEBZ",
-      "cover": "http://i1.hdslb.com/bfs/archive/671bc140d8a97a8b47784bf4e52151672a16c589.png"
-    },
-    {
-      "title": "新三国up锐评神探狄仁杰30：滴血雄鹰，谁的童年阴影来了？",
-      "author": "吃蛋挞的折棒",
-      "view": 114047,
-      "like": 9676,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV14hCPzSEm1",
-      "cover": "http://i2.hdslb.com/bfs/archive/f715ac19304fe25369f8114a7afbb0ee85a15ce7.jpg"
-    },
-    {
-      "title": "直播回顾 | 年度前瞻·破界发布会",
-      "author": "燕云十六声官方",
-      "view": 1453235,
-      "like": 35802,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1saktzVEHi",
-      "cover": "http://i1.hdslb.com/bfs/archive/405450b6e465937964c9c7b2c6e9b3190bb6a572.jpg"
-    },
-    {
-      "title": "《临阵突破》",
-      "author": "伤心欲茄222",
-      "view": 1148208,
-      "like": 118917,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1qSk8zzE4U",
-      "cover": "http://i2.hdslb.com/bfs/archive/2c9820c8cadaa3bf8d148b9dc92557be2f0788f1.jpg"
-    },
-    {
-      "title": "上线就送十连抽",
-      "author": "老番茄",
-      "view": 1120296,
-      "like": 113579,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1gLkWzzETx",
-      "cover": "http://i0.hdslb.com/bfs/archive/62d6247bb0ba5a9603ad637866aeef6e594dd4e6.jpg"
-    },
-    {
-      "title": "我闪",
-      "author": "ishowspeedsui",
-      "view": 2463783,
-      "like": 193215,
-      "cat": "竞技体育",
-      "link": "https://www.bilibili.com/video/BV1takazfERb",
-      "cover": "http://i2.hdslb.com/bfs/archive/34f7c5889c21e9935f5f9e523806062a732b883b.jpg"
-    },
-    {
-      "title": "我确实拿这卡没办法【水无月菌】",
-      "author": "水无月菌",
-      "view": 980167,
-      "like": 113139,
-      "cat": "桌游棋牌",
-      "link": "https://www.bilibili.com/video/BV156kYzVEqB",
-      "cover": "http://i1.hdslb.com/bfs/archive/5c3181a2e1f2e2e0648e6775395d4cff502810df.jpg"
     }
   ],
   "weibo": [
