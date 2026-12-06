@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06 21:47:50 +08:00",
-  "date": "2026-12-06",
-  "weekday": "周日",
+  "generated_at": "2026-12-07 03:25:49 +08:00",
+  "date": "2026-12-07",
+  "weekday": "周一",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "不听老人言，磕到甲沟炎。",
-      "from": "《网络》"
+      "text": "我没有任何理由为了那些人让自己的人生付之一炬！",
+      "from": "《三月的狮子》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
+      "title": "白墙的反光有 20000 尼特，而最亮的屏幕只有……",
+      "author": "老奇好好奇",
+      "view": 888066,
+      "like": 14321,
+      "cat": "科学科普",
+      "link": "https://www.bilibili.com/video/BV1rpCAzTECz",
+      "cover": "http://i0.hdslb.com/bfs/archive/2c6bd890548d39a8f3be3d404e91002a8d38b104.jpg"
+    },
+    {
+      "title": "男人减速带之深度清洁解压专场",
+      "author": "机械瑞克",
+      "view": 1432676,
+      "like": 47697,
+      "cat": "手工",
+      "link": "https://www.bilibili.com/video/BV1CkknzpE4t",
+      "cover": "http://i1.hdslb.com/bfs/archive/34df695abc2143274d96596a0f22599aef99dbd2.jpg"
+    },
+    {
       "title": "网络热传生物鉴定 第66期",
       "author": "无穷小亮的科普日常",
-      "view": 763182,
-      "like": 94782,
+      "view": 1357258,
+      "like": 147782,
       "cat": "出行",
       "link": "https://www.bilibili.com/video/BV1sF1rzWERJ",
       "cover": "http://i1.hdslb.com/bfs/archive/e35f8ab8919b122ee07846759a6e11ac055cbe52.jpg"
     },
     {
-      "title": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
-      "author": "大牙考研",
-      "view": 202685,
-      "like": 20103,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1vHCMzGE8P",
-      "cover": "http://i1.hdslb.com/bfs/archive/db72d40c2b3917b6f8bd5ea42e174379819982c8.jpg"
-    },
-    {
-      "title": "《仙剑奇侠传四：重制》——浮生万象",
-      "author": "UPsoftware",
-      "view": 1941637,
-      "like": 27667,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1w3kszwEP1",
-      "cover": "http://i2.hdslb.com/bfs/archive/d3036c2f3aff174cb90e385c8f231237679cf3a9.jpg"
-    },
-    {
       "title": "【独家】牧神记 第112集 陷阱",
       "author": "哔哩哔哩国创",
-      "view": 1882140,
-      "like": 25347,
+      "view": 2153040,
+      "like": 29073,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1B3kazVEEx",
       "cover": "http://i0.hdslb.com/bfs/archive/2105db4dff67fa6b920ed9d57d39d7d0628eac98.png"
     },
     {
-      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
-      "author": "亿点点不一样",
-      "view": 1079099,
-      "like": 65820,
-      "cat": "科学科普",
-      "link": "https://www.bilibili.com/video/BV12FCMz4EsD",
-      "cover": "http://i1.hdslb.com/bfs/archive/7142aaf91b76a807bea1359295b3a22cd831eeb7.jpg"
-    },
-    {
-      "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
-      "author": "小思孩子啊",
-      "view": 1104872,
-      "like": 79739,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1nkCwzeE8W",
-      "cover": "http://i0.hdslb.com/bfs/archive/8cb426fbd32659f942953ae9e9efea364f7390e2.jpg"
-    },
-    {
-      "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
-      "author": "王高兴A",
-      "view": 3938078,
-      "like": 61249,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1YF1QzPEQv",
-      "cover": "http://i2.hdslb.com/bfs/archive/f0f4a0c447e9b36b2a1df6b58a1153606438c721.jpg"
-    },
-    {
-      "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
-      "author": "一只小查拉",
-      "view": 984214,
-      "like": 59337,
-      "cat": "网络游戏",
-      "link": "https://www.bilibili.com/video/BV1uNkhzbEDv",
-      "cover": "http://i0.hdslb.com/bfs/archive/53e439fc24111e04d16167940ed7964a14e51c5b.jpg"
-    },
-    {
-      "title": "苦力怕追逐战",
-      "author": "b站mc苦力怕",
-      "view": 441508,
-      "like": 30159,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1cskhz1En4",
-      "cover": "http://i0.hdslb.com/bfs/archive/611b649d4a305ac2c193e7fd7039e6c79589a142.jpg"
-    },
-    {
-      "title": "【独家】《灵笼:落子无悔》前瞻PV",
-      "author": "灵笼",
-      "view": 1739086,
-      "like": 95057,
-      "cat": "资讯",
-      "link": "https://www.bilibili.com/video/BV11k1CzaEBZ",
-      "cover": "http://i1.hdslb.com/bfs/archive/671bc140d8a97a8b47784bf4e52151672a16c589.png"
-    },
-    {
-      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-      "author": "有山先生",
-      "view": 1618520,
-      "like": 119593,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1ezkhzKECA",
-      "cover": "http://i1.hdslb.com/bfs/archive/9f097084a5af3086616599ca4d3f17a237b4c06d.jpg"
-    },
-    {
-      "title": "【TF家族练习生】【TF家族练习生】《成长档案NO.1108-归去来信》陈思罕生日纪录片",
-      "author": "TF家族",
-      "view": 90749,
-      "like": 6581,
-      "cat": "明星综合",
-      "link": "https://www.bilibili.com/video/BV1TxC3zMEnt",
-      "cover": "http://i0.hdslb.com/bfs/archive/c99bad3d91fb8aec3e04c95fd9fdd5775df52a87.jpg"
+      "title": "今天体验：被外派回老家受苦的你",
+      "author": "赛博司命-",
+      "view": 739885,
+      "like": 53747,
+      "cat": "同人·手书",
+      "link": "https://www.bilibili.com/video/BV1mSkhztEXD",
+      "cover": "http://i2.hdslb.com/bfs/archive/1798e21b2be45c6b7bbad4bc68e0fa0d414885fb.jpg"
     },
     {
       "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
       "author": "富贵平安yyy",
-      "view": 1867853,
-      "like": 96792,
+      "view": 2160012,
+      "like": 109679,
       "cat": "软件应用",
       "link": "https://www.bilibili.com/video/BV1hMkWzVEXW",
       "cover": "http://i0.hdslb.com/bfs/archive/f8b71be38a93c60d45d1c89e082f2db5e5997311.jpg"
     },
     {
-      "title": "《白银之城》公测前瞻特别节目回顾",
-      "author": "白银之城",
-      "view": 2172821,
-      "like": 29748,
+      "title": "黄河为什么总改道？",
+      "author": "好奇小番茄",
+      "view": 978782,
+      "like": 37493,
+      "cat": "科学科普",
+      "link": "https://www.bilibili.com/video/BV1FNk8z6EGz",
+      "cover": "http://i1.hdslb.com/bfs/archive/c6ba8cb33a5e764544ac46dd3ba4386f8d724071.jpg"
+    },
+    {
+      "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+      "author": "小思孩子啊",
+      "view": 1645749,
+      "like": 118830,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1nkCwzeE8W",
+      "cover": "http://i0.hdslb.com/bfs/archive/8cb426fbd32659f942953ae9e9efea364f7390e2.jpg"
+    },
+    {
+      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
+      "author": "亿点点不一样",
+      "view": 1493039,
+      "like": 82016,
+      "cat": "科学科普",
+      "link": "https://www.bilibili.com/video/BV12FCMz4EsD",
+      "cover": "http://i1.hdslb.com/bfs/archive/7142aaf91b76a807bea1359295b3a22cd831eeb7.jpg"
+    },
+    {
+      "title": "【独家】《灵笼:落子无悔》前瞻PV",
+      "author": "灵笼",
+      "view": 1943818,
+      "like": 104881,
+      "cat": "资讯",
+      "link": "https://www.bilibili.com/video/BV11k1CzaEBZ",
+      "cover": "http://i1.hdslb.com/bfs/archive/671bc140d8a97a8b47784bf4e52151672a16c589.png"
+    },
+    {
+      "title": "【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】",
+      "author": "迷影社",
+      "view": 342170,
+      "like": 7833,
+      "cat": "海外剧",
+      "link": "https://www.bilibili.com/video/BV1cm18zQEHL",
+      "cover": "http://i0.hdslb.com/bfs/archive/a4704bb7851e4e11e35ded7edb74eb8ebae62be3.jpg"
+    },
+    {
+      "title": "多 动 症 王 子 2.0",
+      "author": "這麽熊",
+      "view": 507470,
+      "like": 43547,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1ZYCNzTEVn",
+      "cover": "http://i1.hdslb.com/bfs/archive/bf78c4cd354cd4264fe77bf571078f4b6a823e5a.jpg"
+    },
+    {
+      "title": "人民的40K——奸奇篇",
+      "author": "空气Tair",
+      "view": 512391,
+      "like": 28162,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1bWCwz2ENy",
+      "cover": "http://i2.hdslb.com/bfs/archive/32c1cae4d1991ba748b02d7fd65bfb584f103516.jpg"
+    },
+    {
+      "title": "新工作室搬迁首单！手搓全球限量版黄金 5090，结尾炸了！",
+      "author": "修电脑的张哥",
+      "view": 549848,
+      "like": 19348,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1VyCTzBEsH",
+      "cover": "http://i1.hdslb.com/bfs/archive/0dd54e238b38ea4fa2f60160f3c154983e217cea.jpg"
+    },
+    {
+      "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
+      "author": "一只小查拉",
+      "view": 1267601,
+      "like": 77795,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1uNkhzbEDv",
+      "cover": "http://i0.hdslb.com/bfs/archive/53e439fc24111e04d16167940ed7964a14e51c5b.jpg"
+    },
+    {
+      "title": "《G T A : 上 海》",
+      "author": "册那队长",
+      "view": 3122277,
+      "like": 142862,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1VwkYzuEnY",
+      "cover": "http://i2.hdslb.com/bfs/archive/25677b101af698ae108358ed1778ab8e321ea749.jpg"
+    },
+    {
+      "title": "最废命的行业 捕蟹人！月薪10万美金 却没人敢干《恶海捕蟹记》",
+      "author": "沫子瞪片",
+      "view": 321623,
+      "like": 37335,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1XbCMzqEp5",
+      "cover": "http://i0.hdslb.com/bfs/archive/a448aba848b99d0cb4d0ff27d953589c71e45279.jpg"
+    },
+    {
+      "title": "美 式 执 法",
+      "author": "徐大虾咯",
+      "view": 597831,
+      "like": 32189,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1A1kpzFEUC",
-      "cover": "http://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
+      "link": "https://www.bilibili.com/video/BV1XDCuz3EkG",
+      "cover": "http://i2.hdslb.com/bfs/archive/37955ae6ea6e8cf989c0b717b4654a7575434a4a.jpg"
     },
     {
       "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
       "author": "XS王棕棕",
-      "view": 1682627,
-      "like": 214481,
+      "view": 1814510,
+      "like": 235050,
       "cat": "绘画",
       "link": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
       "cover": "http://i2.hdslb.com/bfs/archive/3cb330c0636561503f63d6948ddf158441775c94.jpg"
     },
     {
-      "title": "第一次看《明侦》reaction S2-《恐怖童谣-下》编剧很巧妙的把俩部作品串到一起，上大分上大分(点赞过万啦)",
-      "author": "渴X的鱼_反应视频_",
-      "view": 248746,
-      "like": 5673,
+      "title": "根本没有这样的考古...",
+      "author": "人类观察所",
+      "view": 5620324,
+      "like": 81947,
       "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV1iJCMzCE7M",
-      "cover": "http://i2.hdslb.com/bfs/archive/29f60cb780d21d2c280af811b3aafcad3961a4d1.jpg"
-    },
-    {
-      "title": "杭州赘婿：天天伺候老婆，住豪宅、领月薪、吃喝不愁，他快乐吗？",
-      "author": "严肃的虾米",
-      "view": 858145,
-      "like": 17286,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1Q2kYzMEud",
-      "cover": "http://i0.hdslb.com/bfs/archive/b21ebcc6340e5a4200fa86f51bf47bc69875c97a.jpg"
-    },
-    {
-      "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
-      "author": "白银之城",
-      "view": 1319320,
-      "like": 25528,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1VdCwzREEU",
-      "cover": "http://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg"
-    },
-    {
-      "title": "印尼“刘”浪记｜01｜漂洋过海，海岛慢生活从冲浪开始",
-      "author": "方芳的快乐生活",
-      "view": 179652,
-      "like": 27451,
-      "cat": "美食侦探",
-      "link": "https://www.bilibili.com/video/BV1PnCNzjEHE",
-      "cover": "http://i1.hdslb.com/bfs/archive/d5b4670bb70af1941f25e325eb5122201d6feb00.jpg"
-    },
-    {
-      "title": "《G T A : 上 海》",
-      "author": "册那队长",
-      "view": 2794858,
-      "like": 127246,
-      "cat": "小剧场",
-      "link": "https://www.bilibili.com/video/BV1VwkYzuEnY",
-      "cover": "http://i2.hdslb.com/bfs/archive/25677b101af698ae108358ed1778ab8e321ea749.jpg"
+      "link": "https://www.bilibili.com/video/BV1iRknz5EHr",
+      "cover": "http://i2.hdslb.com/bfs/archive/a81a0e46f25cf4a88c0716b790ea87c7be1bf071.jpg"
     }
   ],
   "weibo": [
