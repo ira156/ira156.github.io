@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 06:30:13 +08:00",
+  "generated_at": "2026-12-09 15:49:27 +08:00",
   "date": "2026-12-09",
   "weekday": "周三",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "高中的万众内卷景观本身内含一种溃不成军的沉默与孤独。",
-      "from": "Iking · 《随笔》"
+      "text": "花在女人身上的钱不能省，就算省了也不能让她知道。",
+      "from": "《Internet》"
     },
     "angles": [
       {
@@ -435,386 +435,386 @@
   },
   "bilibili": [
     {
-      "title": "《无限大》游戏内容介绍",
-      "author": "无限大",
-      "view": 5889523,
-      "like": 218198,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1QWkXzdEAe",
-      "cover": "http://i1.hdslb.com/bfs/archive/4d011c19282e3634ef04489f5f75f4fab41e5bdf.jpg"
+      "title": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
+      "author": "电影流浪地球",
+      "view": 771521,
+      "like": 62308,
+      "cat": "预告·资讯",
+      "link": "https://www.bilibili.com/video/BV16XChzJEDN",
+      "cover": "http://i1.hdslb.com/bfs/archive/0d1468c982c8f05ebeddbb94866a949a41a4723b.jpg"
     },
     {
-      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
-      "author": "至冬zhidong",
-      "view": 556760,
-      "like": 91815,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1YvkSzDENs",
-      "cover": "http://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg"
-    },
-    {
-      "title": "行吧",
-      "author": "俊俊和朗朗",
-      "view": 506755,
-      "like": 45093,
-      "cat": "喵星人",
-      "link": "https://www.bilibili.com/video/BV1TACczGEoD",
-      "cover": "http://i0.hdslb.com/bfs/archive/a3f13d2f0da9cc64cd98a8c17cd3c1fe9b5fd400.jpg"
-    },
-    {
-      "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
-      "author": "哔哩哔哩纪录片",
-      "view": 548169,
-      "like": 2047,
-      "cat": "科学·探索·自然",
-      "link": "https://www.bilibili.com/video/BV1x3CAzyEcH",
-      "cover": "http://i1.hdslb.com/bfs/archive/248ed5efdf37ee0c09b76e6909029e713326e012.jpg"
-    },
-    {
-      "title": "《癫佬外传2》季终【AI全民制作人】",
-      "author": "阿猫阿狗AIGC",
-      "view": 726718,
-      "like": 18342,
-      "cat": "小剧场",
-      "link": "https://www.bilibili.com/video/BV1n8kdzEEZk",
-      "cover": "http://i2.hdslb.com/bfs/archive/36417b0e4f6a97027b6bda5fe2f510d5e1f7b52c.jpg"
-    },
-    {
-      "title": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
-      "author": "宁兴ag",
-      "view": 788304,
-      "like": 61099,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1WGkSziEtC",
-      "cover": "http://i0.hdslb.com/bfs/archive/0c7ee8bf5da161c3973f1cc629bf3526a4c315e6.jpg"
-    },
-    {
-      "title": "用一台电脑开网吧！32人一机大挑战！",
-      "author": "极客湾Geekerwan",
-      "view": 941033,
-      "like": 61234,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1rXkfzFE9K",
-      "cover": "http://i2.hdslb.com/bfs/archive/e79e1e0f6886818d444873c325ba590b53a1096d.jpg"
-    },
-    {
-      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
-      "author": "小小佐仓千代",
-      "view": 252271,
-      "like": 27190,
-      "cat": "乐评盘点",
-      "link": "https://www.bilibili.com/video/BV1XRCFzmEkj",
-      "cover": "http://i2.hdslb.com/bfs/archive/c98290a701823c5a830241588a0d64b5b361ce18.jpg"
-    },
-    {
-      "title": "麻了英国想公投入欧",
-      "author": "燕三嘤嘤嘤",
-      "view": 1375700,
-      "like": 86077,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1JMkRzyEjW",
-      "cover": "http://i1.hdslb.com/bfs/archive/ef0ac170aaf684262495cddfbe6a4a57f9ecc2a3.jpg"
-    },
-    {
-      "title": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
-      "author": "波士顿圆脸",
-      "view": 376301,
-      "like": 26265,
-      "cat": "社科·法律·心理",
-      "link": "https://www.bilibili.com/video/BV1CaCFzYEbj",
-      "cover": "http://i1.hdslb.com/bfs/archive/508935ab87de28f8f5e7e4749f461f33e935a1c0.jpg"
-    },
-    {
-      "title": "《归环》「再日谈测试」招募实机PV",
-      "author": "归环",
-      "view": 3250354,
-      "like": 93081,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
-      "cover": "http://i1.hdslb.com/bfs/archive/bbb6363801db01c0c25170bf3669a7e40b73fed6.jpg"
-    },
-    {
-      "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
-      "author": "网易阴阳师手游",
-      "view": 1377617,
-      "like": 121215,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV11hkDzGEZG",
-      "cover": "http://i2.hdslb.com/bfs/archive/3920b75c15329c8ea41cd86108816ca8a1dcd189.jpg"
-    },
-    {
-      "title": "《原神》特别公益行动纪录短片-「信」",
+      "title": "《原神》达妮卡角色PV——「冰锋海」",
       "author": "原神",
-      "view": 442688,
-      "like": 107712,
-      "cat": "MV",
-      "link": "https://www.bilibili.com/video/BV1vjkXzhEKC",
-      "cover": "http://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg"
+      "view": 678668,
+      "like": 87361,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV1sgCczqEZx",
+      "cover": "http://i1.hdslb.com/bfs/archive/032eebf9bfb5b051de1522b6e1c4a7299988ccbb.jpg"
     },
     {
-      "title": "两个多月调查，终于取得证据",
+      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+      "author": "古卷残灯",
+      "view": 885163,
+      "like": 68590,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV15ikQzZET6",
+      "cover": "http://i1.hdslb.com/bfs/archive/a320f0d362484d59229c336e000bdbd4ae1c38cd.jpg"
+    },
+    {
+      "title": "全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁",
       "author": "渔猎齐哥",
-      "view": 1322929,
-      "like": 136297,
-      "cat": "科学科普",
-      "link": "https://www.bilibili.com/video/BV1TUkQzSErX",
-      "cover": "http://i2.hdslb.com/bfs/archive/ef14c7f2471c4ddf4f5595bc4bd62bf77dcc7a99.jpg"
-    },
-    {
-      "title": "开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】",
-      "author": "DarkCarrot",
-      "view": 384882,
-      "like": 32726,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1NuCczMEnh",
-      "cover": "http://i1.hdslb.com/bfs/archive/cf7d0f69fd0f931794f271e6ac5e61317c5b591a.jpg"
-    },
-    {
-      "title": "全南罐车调查过程，从广东到江西从10月到12月，涉及多个点位",
-      "author": "渔猎齐哥",
-      "view": 348822,
-      "like": 54689,
+      "view": 1119375,
+      "like": 134364,
       "cat": "科学科普",
       "link": "https://www.bilibili.com/video/BV1SqkfzgELV",
       "cover": "http://i0.hdslb.com/bfs/archive/a7444efc3d341839ea081f0cba9b45ba8d1aebe2.jpg"
     },
     {
-      "title": "香菇滑鸡焖饭！巨好吃，滑嫩q弹～又简单(〃'▽'〃)",
-      "author": "丽丽教做菜-",
-      "view": 1107296,
-      "like": 79627,
-      "cat": "美食制作",
-      "link": "https://www.bilibili.com/video/BV1jxkSzoEf1",
-      "cover": "http://i0.hdslb.com/bfs/archive/d8dc58ff703735358bc4b7b17e03de6d702e5930.jpg"
+      "title": "行吧",
+      "author": "俊俊和朗朗",
+      "view": 2263657,
+      "like": 140461,
+      "cat": "喵星人",
+      "link": "https://www.bilibili.com/video/BV1TACczGEoD",
+      "cover": "http://i0.hdslb.com/bfs/archive/a3f13d2f0da9cc64cd98a8c17cd3c1fe9b5fd400.jpg"
     },
     {
-      "title": "【独家稿件】航展上的国际法冷知识",
-      "author": "小Q不是导盲犬",
-      "view": 596145,
-      "like": 32975,
-      "cat": "社科·法律·心理",
-      "link": "https://www.bilibili.com/video/BV1pWk9zyEp9",
-      "cover": "http://i1.hdslb.com/bfs/archive/82e3e741294d8f24709e0650ce8fd6838eebc8c5.jpg"
+      "title": "全新剧情《分歧点》宣传片正式上线！",
+      "author": "网易第五人格手游",
+      "view": 1145610,
+      "like": 13080,
+      "cat": "MV",
+      "link": "https://www.bilibili.com/video/BV1j9kazyEYW",
+      "cover": "http://i2.hdslb.com/bfs/archive/6154ce672d75b8341faeb79691dcc6219e0c5750.jpg"
     },
     {
-      "title": "“原来十几年前的动画，就说过纯爱是无敌的！”",
-      "author": "向明燃剪",
-      "view": 689322,
-      "like": 71516,
+      "title": "\"顶级的扮猪吃老虎\"",
+      "author": "小喇叭剪辑",
+      "view": 2214812,
+      "like": 191157,
       "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1EKkXzME6W",
-      "cover": "http://i0.hdslb.com/bfs/archive/93f684ad1b93480e0ef3dd3cc7470f5c951b5547.jpg"
+      "link": "https://www.bilibili.com/video/BV1KikCzdEk1",
+      "cover": "http://i0.hdslb.com/bfs/archive/ebcbd501b2fc4cbd3337484e7c73f0ad5c84b37c.jpg"
     },
     {
-      "title": "【阿哈巨献】史上最御VS现代最御，所以是振宇赢了！",
-      "author": "卷心的青菜",
-      "view": 777511,
-      "like": 66447,
-      "cat": "同人·手书",
-      "link": "https://www.bilibili.com/video/BV1LtkSzxEiE",
-      "cover": "http://i1.hdslb.com/bfs/archive/edf9c08c3eb46d624eec61da7efaae363f9087ff.jpg"
+      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+      "author": "至冬zhidong",
+      "view": 926293,
+      "like": 157424,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1YvkSzDENs",
+      "cover": "http://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg"
+    },
+    {
+      "title": "《归环》「再日谈测试」招募实机PV",
+      "author": "归环",
+      "view": 4845486,
+      "like": 107420,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+      "cover": "http://i1.hdslb.com/bfs/archive/bbb6363801db01c0c25170bf3669a7e40b73fed6.jpg"
+    },
+    {
+      "title": "《无限大》游戏内容介绍",
+      "author": "无限大",
+      "view": 7083607,
+      "like": 240780,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+      "cover": "http://i1.hdslb.com/bfs/archive/4d011c19282e3634ef04489f5f75f4fab41e5bdf.jpg"
+    },
+    {
+      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
+      "author": "小小佐仓千代",
+      "view": 643385,
+      "like": 63320,
+      "cat": "乐评盘点",
+      "link": "https://www.bilibili.com/video/BV1XRCFzmEkj",
+      "cover": "http://i2.hdslb.com/bfs/archive/c98290a701823c5a830241588a0d64b5b361ce18.jpg"
+    },
+    {
+      "title": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
+      "author": "宁兴ag",
+      "view": 1756400,
+      "like": 123084,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1WGkSziEtC",
+      "cover": "http://i0.hdslb.com/bfs/archive/0c7ee8bf5da161c3973f1cc629bf3526a4c315e6.jpg"
+    },
+    {
+      "title": "《原神》特别公益行动纪录短片-「信」",
+      "author": "原神",
+      "view": 724689,
+      "like": 140674,
+      "cat": "MV",
+      "link": "https://www.bilibili.com/video/BV1vjkXzhEKC",
+      "cover": "http://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg"
+    },
+    {
+      "title": "《癫佬外传2》季终【AI全民制作人】",
+      "author": "阿猫阿狗AIGC",
+      "view": 1602962,
+      "like": 40469,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1n8kdzEEZk",
+      "cover": "http://i2.hdslb.com/bfs/archive/36417b0e4f6a97027b6bda5fe2f510d5e1f7b52c.jpg"
+    },
+    {
+      "title": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+      "author": "波士顿圆脸",
+      "view": 1065520,
+      "like": 55001,
+      "cat": "社科·法律·心理",
+      "link": "https://www.bilibili.com/video/BV1CaCFzYEbj",
+      "cover": "http://i1.hdslb.com/bfs/archive/508935ab87de28f8f5e7e4749f461f33e935a1c0.jpg"
+    },
+    {
+      "title": "什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态",
+      "author": "良田田田",
+      "view": 283533,
+      "like": 35467,
+      "cat": "时尚潮流",
+      "link": "https://www.bilibili.com/video/BV1NNkfzPEdi",
+      "cover": "http://i1.hdslb.com/bfs/archive/e9e0789dcb5effa693ccaf48d18687e4520ce1e8.jpg"
+    },
+    {
+      "title": "大猩猩讲数学",
+      "author": "小哈-_-_-",
+      "view": 560257,
+      "like": 48143,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1ekkHzGEW5",
+      "cover": "http://i2.hdslb.com/bfs/archive/01c4c27c665182b5bf1550857049fc3873adcf66.jpg"
+    },
+    {
+      "title": "用一台电脑开网吧！32人一机大挑战！",
+      "author": "极客湾Geekerwan",
+      "view": 1471083,
+      "like": 81603,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1rXkfzFE9K",
+      "cover": "http://i2.hdslb.com/bfs/archive/e79e1e0f6886818d444873c325ba590b53a1096d.jpg"
+    },
+    {
+      "title": "玉米投手为什么能投出黄油?【动画】",
+      "author": "青默ya",
+      "view": 1539534,
+      "like": 70391,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1WXkfzcEH8",
+      "cover": "http://i1.hdslb.com/bfs/archive/801688999fdafc6b83092e31f3db6824d1f3320c.jpg"
+    },
+    {
+      "title": "27肖四新思想分析题讲解",
+      "author": "大牙考研",
+      "view": 178938,
+      "like": 9874,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV1GXCazuEgT",
+      "cover": "http://i0.hdslb.com/bfs/archive/c5dd80e1aa897c743014903ba73594bba43693a9.jpg"
     }
   ],
   "weibo": [
     {
-      "title": "梁杰财遇害案震动中美舆论",
-      "hot_value": 1729846,
-      "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E6%A1%88%E9%9C%87%E5%8A%A8%E4%B8%AD%E7%BE%8E%E8%88%86%E8%AE%BA"
+      "title": "顺丰被曝明知骗局仍配合发货",
+      "hot_value": 1186401,
+      "link": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7"
     },
     {
-      "title": "原来眼睛生病了世界是这个样子",
-      "hot_value": 1026975,
-      "link": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E7%9C%BC%E7%9D%9B%E7%94%9F%E7%97%85%E4%BA%86%E4%B8%96%E7%95%8C%E6%98%AF%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90"
+      "title": "国防部回应解放军2027年攻台",
+      "hot_value": 862616,
+      "link": "https://s.weibo.com/weibo?q=%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E8%A7%A3%E6%94%BE%E5%86%9B2027%E5%B9%B4%E6%94%BB%E5%8F%B0"
     },
     {
-      "title": "2026中国经济高频词",
-      "hot_value": 948728,
-      "link": "https://s.weibo.com/weibo?q=2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%AB%98%E9%A2%91%E8%AF%8D"
+      "title": "中国航展观众齐唱歌唱祖国",
+      "hot_value": 703658,
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E8%A7%82%E4%BC%97%E9%BD%90%E5%94%B1%E6%AD%8C%E5%94%B1%E7%A5%96%E5%9B%BD"
     },
     {
-      "title": "曝湖南卫视跨年演唱会嘉宾",
-      "hot_value": 928109,
-      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%98%89%E5%AE%BE"
+      "title": "字节内部全员信",
+      "hot_value": 392532,
+      "link": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1"
     },
     {
-      "title": "多位韩裔演员为梁杰财发声捐款",
-      "hot_value": 882505,
-      "link": "https://s.weibo.com/weibo?q=%E5%A4%9A%E4%BD%8D%E9%9F%A9%E8%A3%94%E6%BC%94%E5%91%98%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%E6%8D%90%E6%AC%BE"
+      "title": "苏醒回应被后会友期换掉",
+      "hot_value": 389349,
+      "link": "https://s.weibo.com/weibo?q=%E8%8B%8F%E9%86%92%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%8D%A2%E6%8E%89"
     },
     {
-      "title": "吴彦祖再为梁杰财发声",
-      "hot_value": 822291,
-      "link": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%BD%A6%E7%A5%96%E5%86%8D%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0"
+      "title": "流浪地球3新角色",
+      "hot_value": 385362,
+      "link": "https://s.weibo.com/weibo?q=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E6%96%B0%E8%A7%92%E8%89%B2"
     },
     {
-      "title": "孩子被喂布洛芬2年确诊肾病综合征",
-      "hot_value": 728293,
-      "link": "https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E8%A2%AB%E5%96%82%E5%B8%83%E6%B4%9B%E8%8A%AC2%E5%B9%B4%E7%A1%AE%E8%AF%8A%E8%82%BE%E7%97%85%E7%BB%BC%E5%90%88%E5%BE%81"
+      "title": "大众理想小米三足鼎立",
+      "hot_value": 378975,
+      "link": "https://s.weibo.com/weibo?q=%E5%A4%A7%E4%BC%97%E7%90%86%E6%83%B3%E5%B0%8F%E7%B1%B3%E4%B8%89%E8%B6%B3%E9%BC%8E%E7%AB%8B"
     },
     {
-      "title": "小罗伯特唐尼后天将来华宣传复联5",
-      "hot_value": 654448,
-      "link": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%E5%90%8E%E5%A4%A9%E5%B0%86%E6%9D%A5%E5%8D%8E%E5%AE%A3%E4%BC%A0%E5%A4%8D%E8%81%945"
+      "title": "王子璇当了6天领队留下1100块钱",
+      "hot_value": 376807,
+      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AD%90%E7%92%87%E5%BD%93%E4%BA%866%E5%A4%A9%E9%A2%86%E9%98%9F%E7%95%99%E4%B8%8B1100%E5%9D%97%E9%92%B1"
     },
     {
-      "title": "TheShy没有拉扯iG",
-      "hot_value": 465299,
-      "link": "https://s.weibo.com/weibo?q=TheShy%E6%B2%A1%E6%9C%89%E6%8B%89%E6%89%AFiG"
+      "title": "为什么能力越强的人越会使用AI",
+      "hot_value": 372719,
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E5%8A%9B%E8%B6%8A%E5%BC%BA%E7%9A%84%E4%BA%BA%E8%B6%8A%E4%BC%9A%E4%BD%BF%E7%94%A8AI"
     },
     {
-      "title": "现在吊水扎针都发展到这个程度了",
-      "hot_value": 460984,
-      "link": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%90%8A%E6%B0%B4%E6%89%8E%E9%92%88%E9%83%BD%E5%8F%91%E5%B1%95%E5%88%B0%E8%BF%99%E4%B8%AA%E7%A8%8B%E5%BA%A6%E4%BA%86"
+      "title": "农村自建房已经进化到这种程度了吗",
+      "hot_value": 364699,
+      "link": "https://s.weibo.com/weibo?q=%E5%86%9C%E6%9D%91%E8%87%AA%E5%BB%BA%E6%88%BF%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E8%BF%99%E7%A7%8D%E7%A8%8B%E5%BA%A6%E4%BA%86%E5%90%97"
     },
     {
-      "title": "梁杰财",
-      "hot_value": 456416,
-      "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2"
+      "title": "许飞 厉娜",
+      "hot_value": 357685,
+      "link": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%20%E5%8E%89%E5%A8%9C"
     },
     {
-      "title": "人民日报谈赵丽颖等人担任体制内职务",
-      "hot_value": 445981,
-      "link": "https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%B0%88%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AD%89%E4%BA%BA%E6%8B%85%E4%BB%BB%E4%BD%93%E5%88%B6%E5%86%85%E8%81%8C%E5%8A%A1"
+      "title": "钢铁侠演员外网被大规模声讨",
+      "hot_value": 352560,
+      "link": "https://s.weibo.com/weibo?q=%E9%92%A2%E9%93%81%E4%BE%A0%E6%BC%94%E5%91%98%E5%A4%96%E7%BD%91%E8%A2%AB%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%A3%B0%E8%AE%A8"
     },
     {
-      "title": "小罗伯特唐尼 无视刘思慕",
-      "hot_value": 441540,
-      "link": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%20%E6%97%A0%E8%A7%86%E5%88%98%E6%80%9D%E6%85%95"
+      "title": "谢娜十年没联系张卫健",
+      "hot_value": 348333,
+      "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%8D%81%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5"
     },
     {
-      "title": "麻枝准去世",
-      "hot_value": 432528,
-      "link": "https://s.weibo.com/weibo?q=%E9%BA%BB%E6%9E%9D%E5%87%86%E5%8E%BB%E4%B8%96"
+      "title": "曝400多万红果粉丝顶流罢工",
+      "hot_value": 342151,
+      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D400%E5%A4%9A%E4%B8%87%E7%BA%A2%E6%9E%9C%E7%B2%89%E4%B8%9D%E9%A1%B6%E6%B5%81%E7%BD%A2%E5%B7%A5"
     },
     {
-      "title": "纽约地铁亚裔男子遭围殴无人相助",
-      "hot_value": 429747,
-      "link": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E4%BA%9A%E8%A3%94%E7%94%B7%E5%AD%90%E9%81%AD%E5%9B%B4%E6%AE%B4%E6%97%A0%E4%BA%BA%E7%9B%B8%E5%8A%A9"
+      "title": "特朗普称梁杰财遇害案不需要调查",
+      "hot_value": 339995,
+      "link": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E6%A1%88%E4%B8%8D%E9%9C%80%E8%A6%81%E8%B0%83%E6%9F%A5"
     },
     {
-      "title": "杨紫琼为梁杰财捐款",
-      "hot_value": 418452,
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E7%90%BC%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE"
+      "title": "原来谷爱凌一直是黑色头发啊",
+      "hot_value": 331805,
+      "link": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%80%E7%9B%B4%E6%98%AF%E9%BB%91%E8%89%B2%E5%A4%B4%E5%8F%91%E5%95%8A"
     },
     {
-      "title": "张佳宁产后首条动态",
-      "hot_value": 417797,
-      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BD%B3%E5%AE%81%E4%BA%A7%E5%90%8E%E9%A6%96%E6%9D%A1%E5%8A%A8%E6%80%81"
+      "title": "宁艺卓ins为梁杰财发声",
+      "hot_value": 328855,
+      "link": "https://s.weibo.com/weibo?q=%E5%AE%81%E8%89%BA%E5%8D%93ins%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0"
     },
     {
-      "title": "王楚然逗黄景瑜",
-      "hot_value": 286711,
-      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%80%97%E9%BB%84%E6%99%AF%E7%91%9C"
+      "title": "九成美与若若的判决结果",
+      "hot_value": 323980,
+      "link": "https://s.weibo.com/weibo?q=%E4%B9%9D%E6%88%90%E7%BE%8E%E4%B8%8E%E8%8B%A5%E8%8B%A5%E7%9A%84%E5%88%A4%E5%86%B3%E7%BB%93%E6%9E%9C"
     },
     {
-      "title": "卢伟冰称小米18定价4999做不到",
-      "hot_value": 263746,
-      "link": "https://s.weibo.com/weibo?q=%E5%8D%A2%E4%BC%9F%E5%86%B0%E7%A7%B0%E5%B0%8F%E7%B1%B318%E5%AE%9A%E4%BB%B74999%E5%81%9A%E4%B8%8D%E5%88%B0"
+      "title": "前联想副总裁手搓网页为梁杰财发声",
+      "hot_value": 323708,
+      "link": "https://s.weibo.com/weibo?q=%E5%89%8D%E8%81%94%E6%83%B3%E5%89%AF%E6%80%BB%E8%A3%81%E6%89%8B%E6%90%93%E7%BD%91%E9%A1%B5%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0"
     },
     {
-      "title": "成都警方通报持刀伤人案致2死4伤",
-      "hot_value": 263041,
-      "link": "https://s.weibo.com/weibo?q=%E6%88%90%E9%83%BD%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B42%E6%AD%BB4%E4%BC%A4"
+      "title": "林诗栋全年WTT单打0冠",
+      "hot_value": 323247,
+      "link": "https://s.weibo.com/weibo?q=%E6%9E%97%E8%AF%97%E6%A0%8B%E5%85%A8%E5%B9%B4WTT%E5%8D%95%E6%89%930%E5%86%A0"
     },
     {
-      "title": "谷爱凌ins转发了自己的时尚帖",
-      "hot_value": 261579,
-      "link": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8Cins%E8%BD%AC%E5%8F%91%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E6%97%B6%E5%B0%9A%E5%B8%96"
+      "title": "9岁男孩被老人溺爱患肾衰晚期",
+      "hot_value": 322680,
+      "link": "https://s.weibo.com/weibo?q=9%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E8%80%81%E4%BA%BA%E6%BA%BA%E7%88%B1%E6%82%A3%E8%82%BE%E8%A1%B0%E6%99%9A%E6%9C%9F"
     },
     {
-      "title": "任时完晒与薛仁雅合照",
-      "hot_value": 260188,
-      "link": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%97%B6%E5%AE%8C%E6%99%92%E4%B8%8E%E8%96%9B%E4%BB%81%E9%9B%85%E5%90%88%E7%85%A7"
+      "title": "屋顶上的韩国人亲历者将悼念梁杰财",
+      "hot_value": 322573,
+      "link": "https://s.weibo.com/weibo?q=%E5%B1%8B%E9%A1%B6%E4%B8%8A%E7%9A%84%E9%9F%A9%E5%9B%BD%E4%BA%BA%E4%BA%B2%E5%8E%86%E8%80%85%E5%B0%86%E6%82%BC%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2"
     },
     {
-      "title": "3个硬汉的5天4夜",
-      "hot_value": 259253,
-      "link": "https://s.weibo.com/weibo?q=3%E4%B8%AA%E7%A1%AC%E6%B1%89%E7%9A%845%E5%A4%A94%E5%A4%9C"
+      "title": "曝虞书欣秉灯游男主各家都在争",
+      "hot_value": 321856,
+      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%A7%89%E7%81%AF%E6%B8%B8%E7%94%B7%E4%B8%BB%E5%90%84%E5%AE%B6%E9%83%BD%E5%9C%A8%E4%BA%89"
     },
     {
-      "title": "纽约地铁又一名亚裔遇袭",
-      "hot_value": 257062,
-      "link": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD"
+      "title": "黄多多声援梁杰财",
+      "hot_value": 321512,
+      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E8%B4%A2"
     },
     {
-      "title": "尖叫之夜神图有了",
-      "hot_value": 256304,
-      "link": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%A5%9E%E5%9B%BE%E6%9C%89%E4%BA%86"
+      "title": "韩国网友称更该尊敬梁杰财",
+      "hot_value": 321269,
+      "link": "https://s.weibo.com/weibo?q=%E9%9F%A9%E5%9B%BD%E7%BD%91%E5%8F%8B%E7%A7%B0%E6%9B%B4%E8%AF%A5%E5%B0%8A%E6%95%AC%E6%A2%81%E6%9D%B0%E8%B4%A2"
     },
     {
-      "title": "纽约黑人男子谈华人被视作软弱",
-      "hot_value": 255626,
-      "link": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E9%BB%91%E4%BA%BA%E7%94%B7%E5%AD%90%E8%B0%88%E5%8D%8E%E4%BA%BA%E8%A2%AB%E8%A7%86%E4%BD%9C%E8%BD%AF%E5%BC%B1"
+      "title": "双胞胎记号弄丢分不清大小",
+      "hot_value": 298772,
+      "link": "https://s.weibo.com/weibo?q=%E5%8F%8C%E8%83%9E%E8%83%8E%E8%AE%B0%E5%8F%B7%E5%BC%84%E4%B8%A2%E5%88%86%E4%B8%8D%E6%B8%85%E5%A4%A7%E5%B0%8F"
     },
     {
-      "title": "12月12日全美游行",
-      "hot_value": 250779,
-      "link": "https://s.weibo.com/weibo?q=12%E6%9C%8812%E6%97%A5%E5%85%A8%E7%BE%8E%E6%B8%B8%E8%A1%8C"
+      "title": "白小纯所有读不清的字都在里面",
+      "hot_value": 291023,
+      "link": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%89%80%E6%9C%89%E8%AF%BB%E4%B8%8D%E6%B8%85%E7%9A%84%E5%AD%97%E9%83%BD%E5%9C%A8%E9%87%8C%E9%9D%A2"
     },
     {
-      "title": "NewJeans分开活动",
-      "hot_value": 241547,
-      "link": "https://s.weibo.com/weibo?q=NewJeans%E5%88%86%E5%BC%80%E6%B4%BB%E5%8A%A8"
+      "title": "短剧演员岳雨婷直播带货",
+      "hot_value": 261851,
+      "link": "https://s.weibo.com/weibo?q=%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E5%B2%B3%E9%9B%A8%E5%A9%B7%E7%9B%B4%E6%92%AD%E5%B8%A6%E8%B4%A7"
     },
     {
-      "title": "发现AI有点像00年的互联网",
-      "hot_value": 240877,
-      "link": "https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0AI%E6%9C%89%E7%82%B9%E5%83%8F00%E5%B9%B4%E7%9A%84%E4%BA%92%E8%81%94%E7%BD%91"
+      "title": "林诗栋1比4不敌户上隼辅",
+      "hot_value": 250745,
+      "link": "https://s.weibo.com/weibo?q=%E6%9E%97%E8%AF%97%E6%A0%8B1%E6%AF%944%E4%B8%8D%E6%95%8C%E6%88%B7%E4%B8%8A%E9%9A%BC%E8%BE%85"
     },
     {
-      "title": "田曦薇沈佳润贴贴",
-      "hot_value": 239493,
-      "link": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%88%E4%BD%B3%E6%B6%A6%E8%B4%B4%E8%B4%B4"
+      "title": "小英cos张元英",
+      "hot_value": 239351,
+      "link": "https://s.weibo.com/weibo?q=%E5%B0%8F%E8%8B%B1cos%E5%BC%A0%E5%85%83%E8%8B%B1"
     },
     {
-      "title": "华裔美甲店老板遭袭退伍军人相救",
-      "hot_value": 238743,
-      "link": "https://s.weibo.com/weibo?q=%E5%8D%8E%E8%A3%94%E7%BE%8E%E7%94%B2%E5%BA%97%E8%80%81%E6%9D%BF%E9%81%AD%E8%A2%AD%E9%80%80%E4%BC%8D%E5%86%9B%E4%BA%BA%E7%9B%B8%E6%95%91"
+      "title": "虞书欣回复杨超越",
+      "hot_value": 237709,
+      "link": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%9B%9E%E5%A4%8D%E6%9D%A8%E8%B6%85%E8%B6%8A"
     },
     {
-      "title": "140斤宝妈半年减47斤美回孕前",
-      "hot_value": 220121,
-      "link": "https://s.weibo.com/weibo?q=140%E6%96%A4%E5%AE%9D%E5%A6%88%E5%8D%8A%E5%B9%B4%E5%87%8F47%E6%96%A4%E7%BE%8E%E5%9B%9E%E5%AD%95%E5%89%8D"
+      "title": "梁杰财案12岁黑人罪犯的家长露面了",
+      "hot_value": 236896,
+      "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8812%E5%B2%81%E9%BB%91%E4%BA%BA%E7%BD%AA%E7%8A%AF%E7%9A%84%E5%AE%B6%E9%95%BF%E9%9C%B2%E9%9D%A2%E4%BA%86"
     },
     {
-      "title": "想花我的钱就必须尊重我",
-      "hot_value": 219371,
-      "link": "https://s.weibo.com/weibo?q=%E6%83%B3%E8%8A%B1%E6%88%91%E7%9A%84%E9%92%B1%E5%B0%B1%E5%BF%85%E9%A1%BB%E5%B0%8A%E9%87%8D%E6%88%91"
+      "title": "梁杰财案13岁嫌犯母亲酗酒开派对",
+      "hot_value": 235802,
+      "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8813%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E9%85%97%E9%85%92%E5%BC%80%E6%B4%BE%E5%AF%B9"
     },
     {
-      "title": "美国治安怎么了",
-      "hot_value": 206449,
-      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E6%80%8E%E4%B9%88%E4%BA%86"
+      "title": "法拉盛华人女工被捅约77刀身亡",
+      "hot_value": 222126,
+      "link": "https://s.weibo.com/weibo?q=%E6%B3%95%E6%8B%89%E7%9B%9B%E5%8D%8E%E4%BA%BA%E5%A5%B3%E5%B7%A5%E8%A2%AB%E6%8D%85%E7%BA%A677%E5%88%80%E8%BA%AB%E4%BA%A1"
     },
     {
-      "title": "沈佳润个人综艺首秀",
-      "hot_value": 203276,
-      "link": "https://s.weibo.com/weibo?q=%E6%B2%88%E4%BD%B3%E6%B6%A6%E4%B8%AA%E4%BA%BA%E7%BB%BC%E8%89%BA%E9%A6%96%E7%A7%80"
+      "title": "印度少女吞下手机36小时",
+      "hot_value": 209040,
+      "link": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E5%B0%91%E5%A5%B3%E5%90%9E%E4%B8%8B%E6%89%8B%E6%9C%BA36%E5%B0%8F%E6%97%B6"
     },
     {
-      "title": "赵默笙十年了我还是吃这一套",
-      "hot_value": 194528,
-      "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E9%BB%98%E7%AC%99%E5%8D%81%E5%B9%B4%E4%BA%86%E6%88%91%E8%BF%98%E6%98%AF%E5%90%83%E8%BF%99%E4%B8%80%E5%A5%97"
+      "title": "十年前喜茶40一杯排队两小时",
+      "hot_value": 208284,
+      "link": "https://s.weibo.com/weibo?q=%E5%8D%81%E5%B9%B4%E5%89%8D%E5%96%9C%E8%8C%B640%E4%B8%80%E6%9D%AF%E6%8E%92%E9%98%9F%E4%B8%A4%E5%B0%8F%E6%97%B6"
     },
     {
-      "title": "屋顶上的韩国人 空包弹警告驱散",
-      "hot_value": 193226,
-      "link": "https://s.weibo.com/weibo?q=%E5%B1%8B%E9%A1%B6%E4%B8%8A%E7%9A%84%E9%9F%A9%E5%9B%BD%E4%BA%BA%20%E7%A9%BA%E5%8C%85%E5%BC%B9%E8%AD%A6%E5%91%8A%E9%A9%B1%E6%95%A3"
+      "title": "字节办公椅开始员工回购",
+      "hot_value": 198670,
+      "link": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E5%BC%80%E5%A7%8B%E5%91%98%E5%B7%A5%E5%9B%9E%E8%B4%AD"
     },
     {
-      "title": "空姐提醒上洗手间反遭老人一巴掌",
-      "hot_value": 186892,
-      "link": "https://s.weibo.com/weibo?q=%E7%A9%BA%E5%A7%90%E6%8F%90%E9%86%92%E4%B8%8A%E6%B4%97%E6%89%8B%E9%97%B4%E5%8F%8D%E9%81%AD%E8%80%81%E4%BA%BA%E4%B8%80%E5%B7%B4%E6%8E%8C"
+      "title": "华人区众筹近十万雇白人保安",
+      "hot_value": 185644,
+      "link": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%BA%BA%E5%8C%BA%E4%BC%97%E7%AD%B9%E8%BF%91%E5%8D%81%E4%B8%87%E9%9B%87%E7%99%BD%E4%BA%BA%E4%BF%9D%E5%AE%89"
     },
     {
-      "title": "黄旭熙",
-      "hot_value": 186350,
-      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%97%AD%E7%86%99"
+      "title": "宋威龙出差也要住双床房吗",
+      "hot_value": 184723,
+      "link": "https://s.weibo.com/weibo?q=%E5%AE%8B%E5%A8%81%E9%BE%99%E5%87%BA%E5%B7%AE%E4%B9%9F%E8%A6%81%E4%BD%8F%E5%8F%8C%E5%BA%8A%E6%88%BF%E5%90%97"
     },
     {
-      "title": "WTT香港总决赛9日赛程",
-      "hot_value": 183441,
-      "link": "https://s.weibo.com/weibo?q=WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B9%E6%97%A5%E8%B5%9B%E7%A8%8B"
+      "title": "元旦可以请4休9",
+      "hot_value": 184432,
+      "link": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E5%8F%AF%E4%BB%A5%E8%AF%B74%E4%BC%919"
     }
   ],
   "xhs_hot": [
