@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 12:32:47 +08:00",
+  "generated_at": "2026-12-11 20:12:54 +08:00",
   "date": "2026-12-11",
   "weekday": "周五",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "所以为什么要伤心呢？明明我活得很可笑啊！",
-      "from": "《弱智吧》"
+      "text": "I just wanna rewind...",
+      "from": "ReyseMeUp · 《网易云Rewind评论区》"
     },
     "angles": [
       {
@@ -435,37 +435,37 @@
   },
   "bilibili": [
     {
-      "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
-      "author": "崩坏星穹铁道",
-      "view": 650727,
-      "like": 51814,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1MyCWzkE84",
-      "cover": "http://i0.hdslb.com/bfs/archive/23da0e03bac7adeeeb7f30e1d5857c7665bfe713.jpg"
+      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+      "author": "疯狂AI阁",
+      "view": 3749911,
+      "like": 168542,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1EVC7zzEFw",
+      "cover": "http://i0.hdslb.com/bfs/archive/06ce0e5ebcc81aca153653fbf1496d2c3fc654c4.jpg"
     },
     {
-      "title": "《鸣潮》TGA2026宣传视频 | 隧铠充能已完毕",
-      "author": "鸣潮",
-      "view": 481133,
-      "like": 34050,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1BBCEz3E5z",
-      "cover": "http://i1.hdslb.com/bfs/archive/f57ec5a11bc4ec8b3d662a31f56535b38996a720.jpg"
-    },
-    {
-      "title": "《明日方舟：终末地》TGA2026宣传PV",
-      "author": "明日方舟终末地",
-      "view": 452340,
-      "like": 40926,
+      "title": "异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频",
+      "author": "穿越火线潜伏",
+      "view": 1512505,
+      "like": 28962,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1VeCWzJEgS",
-      "cover": "http://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg"
+      "link": "https://www.bilibili.com/video/BV1nrCizAE1Z",
+      "cover": "http://i1.hdslb.com/bfs/archive/273aab6072187e534fc8ce1f90e0e7cf853ce543.jpg"
+    },
+    {
+      "title": "“如果不帮 他妈妈会很难过吧”",
+      "author": "我爱吃派大星",
+      "view": 2409012,
+      "like": 178427,
+      "cat": "音乐综合",
+      "link": "https://www.bilibili.com/video/BV1F8CzzMEyr",
+      "cover": "http://i2.hdslb.com/bfs/archive/e20b5b70190d5045d754eb5e15f18c242e76dc2e.jpg"
     },
     {
       "title": "【纪录片】人生一串 第四季 06 相契相忘",
       "author": "哔哩哔哩纪录片",
-      "view": 922251,
-      "like": 4207,
+      "view": 1180675,
+      "like": 5336,
       "cat": "社会·美食·旅行",
       "link": "https://www.bilibili.com/video/BV1hLCezGEdb",
       "cover": "http://i0.hdslb.com/bfs/archive/3116dbb04021a8dbe1900a621dc6505cad1a67a1.jpg"
@@ -473,146 +473,146 @@
     {
       "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
       "author": "哔哩哔哩国创",
-      "view": 407275,
-      "like": 9798,
+      "view": 2133834,
+      "like": 25095,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1CWCEzDEHr",
       "cover": "http://i2.hdslb.com/bfs/archive/dc4e090718e68370d2b5ff207b281ed91f5e59b1.png"
     },
     {
-      "title": "“如果不帮 他妈妈会很难过吧”",
-      "author": "我爱吃派大星",
-      "view": 930831,
-      "like": 76616,
-      "cat": "音乐综合",
-      "link": "https://www.bilibili.com/video/BV1F8CzzMEyr",
-      "cover": "http://i2.hdslb.com/bfs/archive/e20b5b70190d5045d754eb5e15f18c242e76dc2e.jpg"
+      "title": "尸潮将至｜《喋血复仇2》首曝PV",
+      "author": "喋血复仇2",
+      "view": 1790242,
+      "like": 41036,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV16PCiztEJM",
+      "cover": "http://i2.hdslb.com/bfs/archive/9a06744ebe0a8444ec019b81570e65eceada4c7d.jpg"
+    },
+    {
+      "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
+      "author": "崩坏星穹铁道",
+      "view": 2040068,
+      "like": 124333,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1MyCWzkE84",
+      "cover": "http://i0.hdslb.com/bfs/archive/23da0e03bac7adeeeb7f30e1d5857c7665bfe713.jpg"
     },
     {
       "title": "《白银之城》TGA 2026宣传PV | 踏火而行",
       "author": "白银之城",
-      "view": 157084,
-      "like": 6305,
+      "view": 938565,
+      "like": 20030,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1WWCEzQEVr",
       "cover": "http://i0.hdslb.com/bfs/archive/6ce6c463d694d13287dd3216fc58197b34c6e513.jpg"
     },
     {
-      "title": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
-      "author": "伊莫",
-      "view": 1032006,
-      "like": 25254,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1xcCJzxE9U",
-      "cover": "http://i1.hdslb.com/bfs/archive/14f02a5b5b08ef6efc809cfb9013187ed0996231.jpg"
-    },
-    {
-      "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！",
-      "author": "努力的Lorre",
-      "view": 362168,
-      "like": 24015,
-      "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV13DCEzPEi7",
-      "cover": "http://i1.hdslb.com/bfs/archive/de599e7b1aa3659de493e9fd21bc55c8ec2801a3.jpg"
-    },
-    {
-      "title": "我剪了个指甲，我家猫以为我的爪子被咬掉了",
-      "author": "猫猫运行中",
-      "view": 979656,
-      "like": 47234,
-      "cat": "同人·手书",
-      "link": "https://www.bilibili.com/video/BV1saCezhEDj",
-      "cover": "http://i0.hdslb.com/bfs/archive/a8d8a31b55b74154af4eb2c0849e5889505806c4.jpg"
-    },
-    {
-      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
-      "author": "疯狂AI阁",
-      "view": 487504,
-      "like": 33643,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1EVC7zzEFw",
-      "cover": "http://i0.hdslb.com/bfs/archive/06ce0e5ebcc81aca153653fbf1496d2c3fc654c4.jpg"
-    },
-    {
-      "title": "“台独的胆子他们没有，借台独的名义敛财，他们的胆子大大滴”【何以当归2Reaction】",
-      "author": "食贫道",
-      "view": 83889,
-      "like": 6335,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1S5CnzvE21",
-      "cover": "http://i0.hdslb.com/bfs/archive/13f34e2a23c5791d13070873f749eb9993077193.jpg"
-    },
-    {
-      "title": "《异环》1.6版本PV丨绯愿的终幕曲",
-      "author": "异环",
-      "view": 742395,
-      "like": 22143,
-      "cat": "网络游戏",
-      "link": "https://www.bilibili.com/video/BV1GSkZzVE8q",
-      "cover": "http://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg"
-    },
-    {
       "title": "还原我车祸昏迷后做的梦",
       "author": "一只大哈鱼",
-      "view": 650289,
-      "like": 48553,
+      "view": 1464448,
+      "like": 93237,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV13CCqzDEhw",
       "cover": "http://i2.hdslb.com/bfs/archive/16531192bb104ef32cffaa47588e72f211afc09f.jpg"
     },
     {
-      "title": "【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！",
-      "author": "火影忍者手游情报君",
-      "view": 1317006,
-      "like": 81922,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1QDCEzAEfJ",
-      "cover": "http://i1.hdslb.com/bfs/archive/919a19f5e92f262651d8e42f36b71175e522e14a.jpg"
+      "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
+      "author": "晓艳英语考研",
+      "view": 581634,
+      "like": 32587,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV15WCJz6ESg",
+      "cover": "http://i1.hdslb.com/bfs/archive/fa619691fe9a9187f6c154a34c51d65c43e51e0c.jpg"
+    },
+    {
+      "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
+      "author": "英语老师晓艳",
+      "view": 740113,
+      "like": 32580,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1UDCjzsEaA",
+      "cover": "http://i0.hdslb.com/bfs/archive/17104ea474f710c9cec980c4950b68ab2a8cc585.jpg"
+    },
+    {
+      "title": "围捕赵氏姐弟",
+      "author": "脱缰凯Kk",
+      "view": 216063,
+      "like": 19506,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1VkCtz8Esj",
+      "cover": "http://i0.hdslb.com/bfs/archive/981206df0d029743f4f7a50e759818ae34f05b01.jpg"
+    },
+    {
+      "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！",
+      "author": "努力的Lorre",
+      "view": 871844,
+      "like": 45905,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV13DCEzPEi7",
+      "cover": "http://i1.hdslb.com/bfs/archive/de599e7b1aa3659de493e9fd21bc55c8ec2801a3.jpg"
+    },
+    {
+      "title": "“根本没有这样的AI”",
+      "author": "柑宝",
+      "view": 182167,
+      "like": 16908,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV1voCszpEuj",
+      "cover": "http://i2.hdslb.com/bfs/archive/a7491d39952549540dd62b39aeb1e039ac74a9b5.jpg"
     },
     {
       "title": "【oc/手书】【譬如我】生日作",
       "author": "浮游Flo_",
-      "view": 275198,
-      "like": 74108,
+      "view": 721259,
+      "like": 166099,
       "cat": "绘画",
       "link": "https://www.bilibili.com/video/BV1M5CzzEEum",
       "cover": "http://i2.hdslb.com/bfs/archive/4a25050335d146f7434e77e2323a8dcf1278da36.jpg"
     },
     {
-      "title": "只因上班接电话，就掉了脑袋？13条上班致命规则，不遵守就得死！年度黑马泰恐《午夜规则》下",
-      "author": "小片片说大片",
-      "view": 263583,
-      "like": 19057,
-      "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV1BjCJzLERw",
-      "cover": "http://i1.hdslb.com/bfs/archive/57f49b75bbed27a1b443451e672c09fd7035f9f5.jpg"
+      "title": "《绝区零》绳网热门丨发牌888",
+      "author": "绝区零第一可爱兔宝",
+      "view": 128083,
+      "like": 25794,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV19ZCszQEFD",
+      "cover": "http://i1.hdslb.com/bfs/archive/a5cc7c58084753669d8f6f44a0c9838304542ed9.jpg"
     },
     {
-      "title": "挪威帝王蟹泛滥！全家跨国捕捞装满整艘船太震撼！八公斤超豪华中式帝王蟹宴让芬兰家人惊呼疯狂！眼花缭乱炫到迷糊！",
-      "author": "雨琪在芬兰",
-      "view": 292173,
-      "like": 18463,
-      "cat": "美食记录",
-      "link": "https://www.bilibili.com/video/BV1oBCEz3E8H",
-      "cover": "http://i1.hdslb.com/bfs/archive/0e16c1a3148949c7f1b127fc16c06ffa022c17c2.jpg"
-    },
-    {
-      "title": "我实力这么强了吗现在",
-      "author": "杨齐家_",
-      "view": 579965,
-      "like": 44879,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1zhCjzME4y",
-      "cover": "http://i2.hdslb.com/bfs/archive/75a8cc585d2a19708a88956b0016a80b2df41419.jpg"
+      "title": "《 结 婚 》",
+      "author": "伢伢gagako",
+      "view": 422837,
+      "like": 24490,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1MBCJzcESP",
+      "cover": "http://i2.hdslb.com/bfs/archive/51feb018a4120ea4e0350dc6a25ec96427b73034.jpg"
     },
     {
       "title": "我的世界！受到伤害背包就会封禁空间？？！",
       "author": "夏天y",
-      "view": 391711,
-      "like": 57481,
+      "view": 733391,
+      "like": 79843,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1wvkxzeECR",
       "cover": "http://i1.hdslb.com/bfs/archive/0a2ca45c6c08102839c8e6069caafab37261aec9.jpg"
+    },
+    {
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "author": "土豆味小哲",
+      "view": 46967,
+      "like": 22795,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+      "cover": "http://i2.hdslb.com/bfs/archive/8e424e77ce8d616eae8b480ad92a337ac064295b.jpg"
+    },
+    {
+      "title": "「开机测试」PV定档！12月18日开拍！ ʕ•ᴥ•ʔ",
+      "author": "集合浆果镇",
+      "view": 1217054,
+      "like": 29404,
+      "cat": "国产原创相关",
+      "link": "https://www.bilibili.com/video/BV14pkxzrEDs",
+      "cover": "http://i2.hdslb.com/bfs/archive/fd74bd3f5ea5c4403c99898d87ab0375d51d2f34.jpg"
     }
   ],
   "weibo": [
