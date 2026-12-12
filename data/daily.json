@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12 20:24:47 +08:00",
-  "date": "2026-12-12",
-  "weekday": "周六",
+  "generated_at": "2026-12-13 03:55:28 +08:00",
+  "date": "2026-12-13",
+  "weekday": "周日",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "树欲静而风不止，子欲养而亲不待。",
-      "from": "佚名 · 《增广贤文》"
+      "text": "我不想一直只做不起眼的路人，是久保同学，让我想成为主角。",
+      "from": "雪森宁宁 · 《久保同学不放过我》"
     },
     "angles": [
       {
@@ -435,28 +435,28 @@
   },
   "bilibili": [
     {
-      "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
-      "author": "白银之城",
-      "view": 2668912,
-      "like": 44673,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV11pCEzHEA2",
-      "cover": "http://i1.hdslb.com/bfs/archive/e1c1c65bd38bab28cb7c22a71138d2d2c156445c.jpg"
-    },
-    {
       "title": "《猫咪代码解析》",
       "author": "龙馍馍",
-      "view": 805056,
-      "like": 59744,
+      "view": 1913042,
+      "like": 144022,
       "cat": "动物二创",
       "link": "https://www.bilibili.com/video/BV1AECxzTEbv",
       "cover": "http://i0.hdslb.com/bfs/archive/78aadbaa0d8cbed6c88f28b7408d9a72c962374e.jpg"
     },
     {
+      "title": "大家四六级考试顺利",
+      "author": "快乐法师-",
+      "view": 1208974,
+      "like": 103047,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1ZDC4zNEyN",
+      "cover": "http://i1.hdslb.com/bfs/archive/2e2b9bc3f101513e93dfbcd2b19b815d9bd481c9.jpg"
+    },
+    {
       "title": "【独家】《凡人修仙传之慕兰之战》第28集【总第204集】",
       "author": "哔哩哔哩国创",
-      "view": 3707867,
-      "like": 102342,
+      "view": 4606603,
+      "like": 118849,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1fwCozJEgq",
       "cover": "http://i2.hdslb.com/bfs/archive/481323aff65746ba6c85b441ead58d16cd12220a.jpg"
@@ -464,155 +464,155 @@
     {
       "title": "搞笑小品之当人工智能有意识",
       "author": "Cheems大泥鳅",
-      "view": 1069489,
-      "like": 70714,
+      "view": 1629110,
+      "like": 105103,
       "cat": "搞笑",
       "link": "https://www.bilibili.com/video/BV1wikUzwET7",
       "cover": "http://i1.hdslb.com/bfs/archive/8330db9c2a03a928e0688309ead0b1341bf5d52e.jpg"
     },
     {
-      "title": "「第2晚」假如每晚停电一小时，黑暗里会多出一只怪物",
-      "author": "假如实验室WhatIf",
-      "view": 952682,
-      "like": 37098,
-      "cat": "软件应用",
-      "link": "https://www.bilibili.com/video/BV1VrCtzcEa5",
-      "cover": "http://i0.hdslb.com/bfs/archive/276357bc9cfc2efd797f224b383d313efdb0718e.jpg"
+      "title": "特厨探店|标准，好吃，好看的天津菜！",
+      "author": "特厨隋坡",
+      "view": 854872,
+      "like": 81811,
+      "cat": "美食侦探",
+      "link": "https://www.bilibili.com/video/BV1gpCfzyEzN",
+      "cover": "http://i2.hdslb.com/bfs/archive/14374d74f5393081d9047c05fddfe2b55033cdd2.jpg"
     },
     {
-      "title": "我用10000张卡纸，做星月夜",
-      "author": "我叫尼克王尔德",
-      "view": 1595693,
-      "like": 118693,
+      "title": "我逃离了全世界最恐怖的监狱",
+      "author": "老番茄",
+      "view": 969810,
+      "like": 77884,
+      "cat": "MV",
+      "link": "https://www.bilibili.com/video/BV1oMCozLEPz",
+      "cover": "http://i2.hdslb.com/bfs/archive/84d88acf17f47bd79a8008bc634f77a402071f0a.jpg"
+    },
+    {
+      "title": "大肥鱼适合做女朋友吗？（5）",
+      "author": "学姐圆",
+      "view": 532249,
+      "like": 28081,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV18fCpzVEma",
+      "cover": "http://i1.hdslb.com/bfs/archive/4688a3568ab545cd8cd52cbf0516e90f10000897.jpg"
+    },
+    {
+      "title": "“睡 莲”",
+      "author": "_番茄多_",
+      "view": 871219,
+      "like": 43703,
       "cat": "手工",
-      "link": "https://www.bilibili.com/video/BV1J8CtzBE6k",
-      "cover": "http://i1.hdslb.com/bfs/archive/541e9d1ea6b16b03cbb86e5a4f7e2cc4f87d9ae4.jpg"
+      "link": "https://www.bilibili.com/video/BV1XFCxznEMy",
+      "cover": "http://i0.hdslb.com/bfs/archive/1e8931fc7de73e8f236da248cdba191d4f099146.jpg"
     },
     {
-      "title": "我发现了动画中的奇葩细节？",
-      "author": "大福咕咕",
-      "view": 1734376,
-      "like": 54765,
+      "title": "新番时光机！太逆天了！十年前的观众都在看什么？「2016年10月篇」泛式",
+      "author": "泛式",
+      "view": 392130,
+      "like": 48914,
       "cat": "动漫杂谈",
-      "link": "https://www.bilibili.com/video/BV1bTCxz1EwZ",
-      "cover": "http://i1.hdslb.com/bfs/archive/deaf9f550782780bbd6129436d3ea98657404925.jpg"
-    },
-    {
-      "title": "尸潮将至｜《喋血复仇2》首曝PV",
-      "author": "喋血复仇2",
-      "view": 4880996,
-      "like": 84968,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV16PCiztEJM",
-      "cover": "http://i2.hdslb.com/bfs/archive/9a06744ebe0a8444ec019b81570e65eceada4c7d.jpg"
-    },
-    {
-      "title": "考研政治抄材料（2小时速成大题）",
-      "author": "澄潇宇",
-      "view": 366396,
-      "like": 20847,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1EUCfzoEmC",
-      "cover": "http://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg"
+      "link": "https://www.bilibili.com/video/BV15kywztEF9",
+      "cover": "http://i1.hdslb.com/bfs/archive/0af90376a71b92b348c60ac1fdc69d46a28b55c2.jpg"
     },
     {
       "title": "【纪录片】守护解放西·传承季 第4集 角落的微痕",
       "author": "哔哩哔哩纪录片",
-      "view": 1771151,
-      "like": 7846,
+      "view": 2022818,
+      "like": 9055,
       "cat": "社会·美食·旅行",
       "link": "https://www.bilibili.com/video/BV1g6CWzLEQ3",
       "cover": "http://i2.hdslb.com/bfs/archive/8213d27709f22b9c18b282fe4de96c625964d4e2.jpg"
     },
     {
-      "title": "神秘人真相出现",
-      "author": "脱缰凯Kk",
-      "view": 190174,
-      "like": 19189,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV17jyAzNEpQ",
-      "cover": "http://i2.hdslb.com/bfs/archive/22eb34ea24af1b9d8fd21e73d3807dca6750766a.jpg"
+      "title": "考研政治抄材料（2小时速成大题）",
+      "author": "澄潇宇",
+      "view": 537931,
+      "like": 27654,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV1EUCfzoEmC",
+      "cover": "http://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg"
     },
     {
-      "title": "《鸣潮：永明的烬焰》PV｜Time to Dream",
-      "author": "鸣潮",
-      "view": 1471527,
-      "like": 93606,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV13PCxzUEV9",
-      "cover": "http://i0.hdslb.com/bfs/archive/12fa54a7d6eafb785bf9c5f07e046a979d2d678f.jpg"
+      "title": "【音乐剧】\"我们早就是共犯了啊\"|刻绫同人",
+      "author": "孙熙然",
+      "view": 431714,
+      "like": 18872,
+      "cat": "同人·手书",
+      "link": "https://www.bilibili.com/video/BV1gACxzJE6T",
+      "cover": "http://i1.hdslb.com/bfs/archive/57f9a7bb228bef35aecfc3817c77b24d4e54fa67.jpg"
     },
     {
-      "title": "【三轮喵无伤宿傩】现在的我，有着不能输的理由！【B站AI创造公开赛】",
-      "author": "超绝可爱无邪酱",
-      "view": 36407,
-      "like": 12584,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV12qyAzSEmi",
-      "cover": "http://i2.hdslb.com/bfs/archive/b3d7c5b338249f1d82223fc1dbd9c63a2771b159.jpg"
+      "title": "我用10000张卡纸，做星月夜",
+      "author": "我叫尼克王尔德",
+      "view": 2063811,
+      "like": 154927,
+      "cat": "手工",
+      "link": "https://www.bilibili.com/video/BV1J8CtzBE6k",
+      "cover": "http://i1.hdslb.com/bfs/archive/541e9d1ea6b16b03cbb86e5a4f7e2cc4f87d9ae4.jpg"
     },
     {
-      "title": "不是武峰不给面子",
-      "author": "二哥他怕痒",
-      "view": 1214631,
-      "like": 50826,
-      "cat": "鬼畜调教",
-      "link": "https://www.bilibili.com/video/BV1iQCszdEWV",
-      "cover": "http://i0.hdslb.com/bfs/archive/b9f5032facea9bef02486ff7b5aabf35347c92c9.jpg"
+      "title": "非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】",
+      "author": "小王Albert",
+      "view": 633450,
+      "like": 38539,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV14jCtz7EPP",
+      "cover": "http://i1.hdslb.com/bfs/archive/9d76bf533299c0ac29c196ccb0f84aaec77d869e.jpg"
     },
     {
-      "title": "如何造假一件国宝？",
-      "author": "南翔",
-      "view": 994499,
-      "like": 218644,
-      "cat": "短片",
-      "link": "https://www.bilibili.com/video/BV1vzCtzaECm",
-      "cover": "http://i1.hdslb.com/bfs/archive/cb6116628b927a418c34e6b02796284b895250d3.jpg"
+      "title": "情书",
+      "author": "安吉-AnJ",
+      "view": 2468856,
+      "like": 127615,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1STCxz1Evr",
+      "cover": "http://i2.hdslb.com/bfs/archive/4cb2738bfcd5ecc0e712edf9ee26416de604c3f7.jpg"
     },
     {
-      "title": "异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频",
-      "author": "穿越火线潜伏",
-      "view": 3628852,
-      "like": 55831,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1nrCizAE1Z",
-      "cover": "http://i1.hdslb.com/bfs/archive/273aab6072187e534fc8ce1f90e0e7cf853ce543.jpg"
-    },
-    {
-      "title": "我逃离了全世界最恐怖的监狱",
-      "author": "老番茄",
-      "view": 663532,
-      "like": 52726,
-      "cat": "MV",
-      "link": "https://www.bilibili.com/video/BV1oMCozLEPz",
-      "cover": "http://i2.hdslb.com/bfs/archive/bbcc0ecf9509b878a205fb3bfba81cb7459b01d0.jpg"
+      "title": "我发现了动画中的奇葩细节？",
+      "author": "大福咕咕",
+      "view": 2121030,
+      "like": 70016,
+      "cat": "动漫杂谈",
+      "link": "https://www.bilibili.com/video/BV1bTCxz1EwZ",
+      "cover": "http://i1.hdslb.com/bfs/archive/deaf9f550782780bbd6129436d3ea98657404925.jpg"
     },
     {
       "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
       "author": "土豆味小哲",
-      "view": 296675,
-      "like": 83873,
+      "view": 345457,
+      "like": 93178,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1AcC4zzEhA",
       "cover": "http://i2.hdslb.com/bfs/archive/8e424e77ce8d616eae8b480ad92a337ac064295b.jpg"
     },
     {
-      "title": "太有感觉辣！忍不住画了下来暂不考虑接稿^_^",
-      "author": "苦茶就是荼",
-      "view": 1464754,
-      "like": 216942,
-      "cat": "绘画",
-      "link": "https://www.bilibili.com/video/BV17HCHzSEQs",
-      "cover": "http://i0.hdslb.com/bfs/archive/e1fb08daf3246c07fea9e1dc971764bcbb1804fc.jpg"
+      "title": "“故事的开始”一眨眼14年过去了",
+      "author": "向明燃剪",
+      "view": 3295803,
+      "like": 260327,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1tQCAz7EMh",
+      "cover": "http://i2.hdslb.com/bfs/archive/eff4a390456ecdc679bb63acdf5ca4a6c626c3d8.jpg"
     },
     {
-      "title": "vibe知识大赏：人体史诗07—下丘脑",
-      "author": "小显的人体探险",
-      "view": 1716664,
-      "like": 71716,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1WJCtzLEqq",
-      "cover": "http://i1.hdslb.com/bfs/archive/2cb6a323008aa64b8ae86748c498bb49b0810698.jpg"
+      "title": "这种bug是属于人类的艺术品！把所有人都骗过了的bug？！",
+      "author": "这里是莱里",
+      "view": 249735,
+      "like": 27633,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1C2yAzCEdf",
+      "cover": "http://i0.hdslb.com/bfs/archive/7c99a9c34c68e87daaa48acaa8500858efe32802.jpg"
+    },
+    {
+      "title": "不是武峰不给面子",
+      "author": "二哥他怕痒",
+      "view": 1754442,
+      "like": 72631,
+      "cat": "鬼畜调教",
+      "link": "https://www.bilibili.com/video/BV1iQCszdEWV",
+      "cover": "http://i0.hdslb.com/bfs/archive/b9f5032facea9bef02486ff7b5aabf35347c92c9.jpg"
     }
   ],
   "weibo": [
