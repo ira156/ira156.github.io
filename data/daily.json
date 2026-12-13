@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13 18:10:18 +08:00",
-  "date": "2026-12-13",
-  "weekday": "周日",
+  "generated_at": "2026-12-14 03:20:41 +08:00",
+  "date": "2026-12-14",
+  "weekday": "周一",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "沙漏我反转了，时间什么时候倒流。",
-      "from": "《网络》"
+      "text": "耳机是唯一不用扎针的输液管，发呆是唯一不用付费的宇宙遨游。",
+      "from": "立夏就好 · 《网易云音乐》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
-      "author": "康哟喂",
-      "view": 1592266,
-      "like": 48793,
-      "cat": "出行",
-      "link": "https://www.bilibili.com/video/BV1wQyAz3ELp",
-      "cover": "http://i1.hdslb.com/bfs/archive/ba7de80d985e650fca56c9e82dbff6de9648b5ac.jpg"
-    },
-    {
-      "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
-      "author": "白银之城",
-      "view": 4762531,
-      "like": 66795,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV11pCEzHEA2",
-      "cover": "http://i1.hdslb.com/bfs/archive/e1c1c65bd38bab28cb7c22a71138d2d2c156445c.jpg"
-    },
-    {
-      "title": "《最后の晚餐》",
-      "author": "伤心欲茄222",
-      "view": 1721565,
-      "like": 142524,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1N2CHzYEkK",
-      "cover": "http://i1.hdslb.com/bfs/archive/580d32e622d33d119c41e4104e10c1ff7dfd83c3.jpg"
-    },
-    {
-      "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
-      "author": "哔哩哔哩纪录片",
-      "view": 3647001,
-      "like": 16382,
-      "cat": "科学·探索·自然",
-      "link": "https://www.bilibili.com/video/BV1xsCaztEcb",
-      "cover": "http://i0.hdslb.com/bfs/archive/19097eabefbb1f2a8d81e69a4af1836d5c48dee3.png"
-    },
-    {
-      "title": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
-      "author": "新华社",
-      "view": 951674,
-      "like": 446494,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1pTyAz3EHY",
-      "cover": "http://i1.hdslb.com/bfs/archive/4debdec31d6e76724adce5bd3028661fbf9ec886.jpg"
-    },
-    {
-      "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒",
-      "author": "LobotD轩轩轩儿",
-      "view": 597906,
-      "like": 77718,
-      "cat": "同人·手书",
-      "link": "https://www.bilibili.com/video/BV1qdyczfEPu",
-      "cover": "http://i1.hdslb.com/bfs/archive/f11d3b6d4c5b3a8827954e7b9790bc6c31b118e4.jpg"
-    },
-    {
-      "title": "带狗哥坐地铁",
-      "author": "爱鼓捣的邢志磊",
-      "view": 1162560,
-      "like": 107819,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1n4Ctz6ETi",
-      "cover": "http://i2.hdslb.com/bfs/archive/410b806b0175017fd29b3e0f04d1700539db7c28.jpg"
+      "title": "赛博朋克：大卫，你太依赖“使俺胃舒坦”了",
+      "author": "蕾雅if",
+      "view": 397101,
+      "like": 35914,
+      "cat": "短片",
+      "link": "https://www.bilibili.com/video/BV1A3yNzjEVt",
+      "cover": "http://i1.hdslb.com/bfs/archive/f0c8a5674af9070f422b0b9bcc64c5ddd431737a.jpg"
     },
     {
       "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
       "author": "大圆镜科普",
-      "view": 662285,
-      "like": 61928,
+      "view": 1686462,
+      "like": 110356,
       "cat": "科学科普",
       "link": "https://www.bilibili.com/video/BV1qTyMz1EKj",
       "cover": "http://i1.hdslb.com/bfs/archive/ab71164a460accf08fd3baeb2e6b1f4d24ed2fd4.jpg"
     },
     {
-      "title": "【AI娘在大学】9~12集合集篇【AI整活放映厅】",
-      "author": "互联网即现实",
-      "view": 866176,
-      "like": 63133,
-      "cat": "短片",
-      "link": "https://www.bilibili.com/video/BV1TZywz7EAK",
-      "cover": "http://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg"
+      "title": "Justin Bieber《库奇玛齐以给给，废废已废废》",
+      "author": "你是我的脸0",
+      "view": 772145,
+      "like": 40442,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1fEyNz6ED5",
+      "cover": "http://i0.hdslb.com/bfs/archive/a0ebfc665fc633014ea08a1dd3d4102a3d3208af.jpg"
     },
     {
-      "title": "【独家】牧神记 第113集 父与子",
-      "author": "哔哩哔哩国创",
-      "view": 1225673,
-      "like": 17737,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1x7ywzyEJ9",
-      "cover": "http://i2.hdslb.com/bfs/archive/42b9d906fc4b6f8455a165b47609b4d4c200893a.png"
+      "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
+      "author": "哔哩哔哩纪录片",
+      "view": 4050282,
+      "like": 18340,
+      "cat": "科学·探索·自然",
+      "link": "https://www.bilibili.com/video/BV1xsCaztEcb",
+      "cover": "http://i0.hdslb.com/bfs/archive/19097eabefbb1f2a8d81e69a4af1836d5c48dee3.png"
+    },
+    {
+      "title": "悟空：我留下的证据",
+      "author": "动漫夯大力",
+      "view": 716738,
+      "like": 37020,
+      "cat": "国产原创相关",
+      "link": "https://www.bilibili.com/video/BV1aMyPzbEh8",
+      "cover": "http://i2.hdslb.com/bfs/archive/7304fe05140f411df291301cb351b6ddca72c5a8.jpg"
     },
     {
       "title": "“小时候的抽象行为，你还记得几条？”",
       "author": "醉心日推音乐",
-      "view": 3620287,
-      "like": 25308,
+      "view": 3989756,
+      "like": 47936,
       "cat": "音乐综合",
       "link": "https://www.bilibili.com/video/BV1NSCdzbEWK",
       "cover": "http://i0.hdslb.com/bfs/archive/1e9c6d84641d97d9fba5494abaf439bf31b67683.jpg"
     },
     {
-      "title": "《猫咪代码解析》",
-      "author": "龙馍馍",
-      "view": 3642465,
-      "like": 300518,
-      "cat": "动物二创",
-      "link": "https://www.bilibili.com/video/BV1AECxzTEbv",
-      "cover": "http://i0.hdslb.com/bfs/archive/78aadbaa0d8cbed6c88f28b7408d9a72c962374e.jpg"
-    },
-    {
-      "title": "挑战从中国跑步绕地球一圈（一镜到底版）",
-      "author": "舟游跑步",
-      "view": 996816,
-      "like": 55642,
-      "cat": "出行",
-      "link": "https://www.bilibili.com/video/BV1g8yczmEAg",
-      "cover": "http://i2.hdslb.com/bfs/archive/f804c5978c17edcf4c9e03f54cf7e4274a6ab55e.jpg"
-    },
-    {
-      "title": "【独家】《镇魂街 第五季》第2集 风林火山【12月国创】",
-      "author": "哔哩哔哩国创",
-      "view": 1636358,
-      "like": 19963,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1k3CHz4EhM",
-      "cover": "http://i2.hdslb.com/bfs/archive/850b340b3dcb4ba57c1ae3e63c04172d8a5d30c5.png"
+      "title": "救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件",
+      "author": "神秘园",
+      "view": 1043093,
+      "like": 58567,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1X8yNzAEhP",
+      "cover": "http://i2.hdslb.com/bfs/archive/5bd5a35c25b3bef7d7cea1b9432de673dae00d5e.jpg"
     },
     {
       "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
       "author": "喵工智能KONG",
-      "view": 928441,
-      "like": 46199,
+      "view": 1261744,
+      "like": 63886,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV11EyFzKEWv",
       "cover": "http://i2.hdslb.com/bfs/archive/d038fa5f786d8265c494e61e4f8df5c67324b20e.jpg"
     },
     {
-      "title": "你是我带过最差的一届……",
-      "author": "小小潮爱生活",
-      "view": 4061183,
-      "like": 97981,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1bgCtzHEbA",
-      "cover": "http://i1.hdslb.com/bfs/archive/3849edc96e892c8762293556bae0020cc36b7165.jpg"
+      "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
+      "author": "康哟喂",
+      "view": 2773258,
+      "like": 77670,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV1wQyAz3ELp",
+      "cover": "http://i1.hdslb.com/bfs/archive/ba7de80d985e650fca56c9e82dbff6de9648b5ac.jpg"
     },
     {
-      "title": "《白银之城》连起招来这么帅的吗！完美枪斗术配合，玩弄敌人于股掌。开服队伍推荐与一镜到底连招展示",
-      "author": "玛莎有起床气Zzz",
-      "view": 546951,
-      "like": 13180,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1zCCszwEDS",
-      "cover": "http://i2.hdslb.com/bfs/archive/43f9a888e8fffab2dc3272de8acf19e7d1d4b359.jpg"
-    },
-    {
-      "title": "《鸣潮：永明的烬焰》PV｜Time to Dream",
-      "author": "鸣潮",
-      "view": 2484058,
-      "like": 119214,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV13PCxzUEV9",
-      "cover": "http://i0.hdslb.com/bfs/archive/12fa54a7d6eafb785bf9c5f07e046a979d2d678f.jpg"
-    },
-    {
-      "title": "【什么意思夫妇】到底何意味",
-      "author": "哔哩哔哩电影",
-      "view": 570261,
-      "like": 7497,
-      "cat": "国产电影",
-      "link": "https://www.bilibili.com/video/BV1iXCizREAg",
-      "cover": "http://i0.hdslb.com/bfs/archive/4b70bc235ebbc882b6f9ed8e65ebe92651f2cf32.png"
+      "title": "【独家】牧神记 第113集 父与子",
+      "author": "哔哩哔哩国创",
+      "view": 1834936,
+      "like": 25239,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV1x7ywzyEJ9",
+      "cover": "http://i2.hdslb.com/bfs/archive/42b9d906fc4b6f8455a165b47609b4d4c200893a.png"
     },
     {
       "title": "《癫佬外传2》一口气纯享版【AI全民制作人】",
       "author": "阿猫阿狗AIGC",
-      "view": 1030765,
-      "like": 21980,
+      "view": 1418956,
+      "like": 30084,
       "cat": "小剧场",
       "link": "https://www.bilibili.com/video/BV1R6Czz8EZZ",
       "cover": "http://i2.hdslb.com/bfs/archive/39d0d0838ffbea219ff655019f49817c00140688.jpg"
+    },
+    {
+      "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒",
+      "author": "LobotD轩轩轩儿",
+      "view": 994236,
+      "like": 111730,
+      "cat": "同人·手书",
+      "link": "https://www.bilibili.com/video/BV1qdyczfEPu",
+      "cover": "http://i1.hdslb.com/bfs/archive/f11d3b6d4c5b3a8827954e7b9790bc6c31b118e4.jpg"
+    },
+    {
+      "title": "大家四六级考试顺利",
+      "author": "快乐法师-",
+      "view": 1917789,
+      "like": 162630,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1ZDC4zNEyN",
+      "cover": "http://i1.hdslb.com/bfs/archive/2e2b9bc3f101513e93dfbcd2b19b815d9bd481c9.jpg"
+    },
+    {
+      "title": "【独家】《镇魂街 第五季》第2集 风林火山【12月国创】",
+      "author": "哔哩哔哩国创",
+      "view": 1737710,
+      "like": 20894,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV1k3CHz4EhM",
+      "cover": "http://i2.hdslb.com/bfs/archive/850b340b3dcb4ba57c1ae3e63c04172d8a5d30c5.png"
+    },
+    {
+      "title": "300年历史的大棒捣坚果饮，地道旁遮普风味",
+      "author": "印度老吃家",
+      "view": 787794,
+      "like": 39396,
+      "cat": "美食侦探",
+      "link": "https://www.bilibili.com/video/BV1UByNzoEBS",
+      "cover": "http://i2.hdslb.com/bfs/archive/f3d451dad9de5963d2eeed49a129c15bb6b2101a.jpg"
+    },
+    {
+      "title": "挑战从中国跑步绕地球一圈（一镜到底版）",
+      "author": "舟游跑步",
+      "view": 1254082,
+      "like": 74380,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV1g8yczmEAg",
+      "cover": "http://i2.hdslb.com/bfs/archive/f804c5978c17edcf4c9e03f54cf7e4274a6ab55e.jpg"
+    },
+    {
+      "title": "作者饿坏了做出来的游戏",
+      "author": "某幻君",
+      "view": 1352608,
+      "like": 89759,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV13HCLzxEBG",
+      "cover": "http://i2.hdslb.com/bfs/archive/d01467e2f8a745ed606508f0a7a8be9778397cf6.jpg"
+    },
+    {
+      "title": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
+      "author": "新华社",
+      "view": 1149553,
+      "like": 528808,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1pTyAz3EHY",
+      "cover": "http://i1.hdslb.com/bfs/archive/4debdec31d6e76724adce5bd3028661fbf9ec886.jpg"
+    },
+    {
+      "title": "“睡 莲”",
+      "author": "_番茄多_",
+      "view": 1666101,
+      "like": 71869,
+      "cat": "手工",
+      "link": "https://www.bilibili.com/video/BV1XFCxznEMy",
+      "cover": "http://i0.hdslb.com/bfs/archive/1e8931fc7de73e8f236da248cdba191d4f099146.jpg"
+    },
+    {
+      "title": "自用",
+      "author": "铃希的饼干",
+      "view": 441907,
+      "like": 20329,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1Z5yAzvEyL",
+      "cover": "http://i1.hdslb.com/bfs/archive/bf478057a35e937acee3b0940bdda05d59acadf1.jpg"
     }
   ],
   "weibo": [
