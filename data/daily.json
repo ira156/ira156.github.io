@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 18:55:53 +08:00",
-  "date": "2026-12-14",
-  "weekday": "周一",
+  "generated_at": "2026-12-15 05:20:53 +08:00",
+  "date": "2026-12-15",
+  "weekday": "周二",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "再自信的人都会觉得自己还不够好",
-      "from": "《网络》"
+      "text": "生活和漫画里面的那种热血还是不一样的。",
+      "from": "Tim · 《影视飓风》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
-      "author": "原神",
-      "view": 1139948,
-      "like": 134964,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1JGCQzMECs",
-      "cover": "http://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg"
-    },
-    {
-      "title": "《白银之城》公测PV | 破幕时刻",
-      "author": "白银之城",
-      "view": 2261358,
-      "like": 22148,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1V5CozGEua",
-      "cover": "http://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg"
-    },
-    {
-      "title": "断眉劝你别读博",
-      "author": "馄饨皮茄总",
-      "view": 1862441,
-      "like": 199829,
-      "cat": "音乐现场",
-      "link": "https://www.bilibili.com/video/BV13RCCzqEUX",
-      "cover": "http://i1.hdslb.com/bfs/archive/733e2f91475dc6c3a9833801276be3dbb0f46eac.jpg"
-    },
-    {
       "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
       "author": "高坂大芥末",
-      "view": 325983,
-      "like": 59255,
+      "view": 1186157,
+      "like": 172780,
       "cat": "影视剪辑",
       "link": "https://www.bilibili.com/video/BV1qPCFzQEBR",
       "cover": "http://i0.hdslb.com/bfs/archive/5ea0f78458f61abfd7d590b2afda799dd13628f2.jpg"
     },
     {
-      "title": "假如你每年增长一岁，会怎样？",
-      "author": "永恒世界服务器",
-      "view": 2028460,
-      "like": 113152,
-      "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV153C1zyEvx",
-      "cover": "http://i1.hdslb.com/bfs/archive/65bb8b887c965c6316c373a62192be7441ee57ed.jpg"
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "author": "原神",
+      "view": 1849071,
+      "like": 201272,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1JGCQzMECs",
+      "cover": "http://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg"
     },
     {
-      "title": "悟空：我留下的证据【AI全民制作人】",
-      "author": "动漫夯大力",
-      "view": 2982734,
-      "like": 151079,
-      "cat": "国产原创相关",
-      "link": "https://www.bilibili.com/video/BV1aMyPzbEh8",
-      "cover": "http://i2.hdslb.com/bfs/archive/7304fe05140f411df291301cb351b6ddca72c5a8.jpg"
+      "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
+      "author": "李维刚的日常",
+      "view": 325710,
+      "like": 25066,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV1NWCXzSEBT",
+      "cover": "http://i0.hdslb.com/bfs/archive/58494e58a5f11eef69e8ea28c19e3515a55d2ab9.jpg"
+    },
+    {
+      "title": "断眉劝你别读博",
+      "author": "馄饨皮茄总",
+      "view": 3216641,
+      "like": 352936,
+      "cat": "音乐现场",
+      "link": "https://www.bilibili.com/video/BV13RCCzqEUX",
+      "cover": "http://i1.hdslb.com/bfs/archive/733e2f91475dc6c3a9833801276be3dbb0f46eac.jpg"
+    },
+    {
+      "title": "为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）",
+      "author": "三宋在这",
+      "view": 382458,
+      "like": 21448,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV19MCnzzEFE",
+      "cover": "http://i2.hdslb.com/bfs/archive/d68840e51b58415419f210b2afd98c4e6a54bf45.jpg"
+    },
+    {
+      "title": "【真人版】假如绝区零里也有短视频",
+      "author": "橙絮搅拌机",
+      "view": 813325,
+      "like": 65235,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1sXC2zvEsN",
+      "cover": "http://i1.hdslb.com/bfs/archive/195d4ba587b22925345400be855c625e4be62fc7.jpg"
+    },
+    {
+      "title": "【自制ai动画】聊斋系列之《陆判》（下）",
+      "author": "古卷残灯",
+      "view": 427417,
+      "like": 33911,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV18DCDzpEkE",
+      "cover": "http://i1.hdslb.com/bfs/archive/43a82c8eaf0d1aea05cf3a1d6b7042f22ad36cac.jpg"
     },
     {
       "title": "“福尔摩斯”会不会请神上身？【小约翰】",
       "author": "小约翰可汗",
-      "view": 777864,
-      "like": 61685,
+      "view": 1796166,
+      "like": 98670,
       "cat": "人文历史",
       "link": "https://www.bilibili.com/video/BV1MUCxzmEQy",
       "cover": "http://i1.hdslb.com/bfs/archive/aee442a1627c2199d1680780672ab3ef8ac896d4.jpg"
     },
     {
-      "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP45 第一届登尼斯挑战大赛",
-      "author": "登陆少年组合",
-      "view": 111291,
-      "like": 8771,
-      "cat": "明星综合",
-      "link": "https://www.bilibili.com/video/BV1zUyczeEro",
-      "cover": "http://i0.hdslb.com/bfs/archive/bec882e4873e497841b46d4bc9d879f63b604b41.jpg"
+      "title": "【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？",
+      "author": "永夜温柔-音符直播",
+      "view": 227326,
+      "like": 17331,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1kVCyzWEAd",
+      "cover": "http://i2.hdslb.com/bfs/archive/38e7a34312c9ae7cac8384977b141a84914c3ef8.jpg"
     },
     {
-      "title": "你偷开十吨吸粪车冒充消防车混进校园演习，想在校花面前英雄救美",
-      "author": "人生副本档案馆o",
-      "view": 1319410,
-      "like": 56107,
-      "cat": "美食制作",
-      "link": "https://www.bilibili.com/video/BV19WyAzbEVH",
-      "cover": "http://i1.hdslb.com/bfs/archive/732ba86d63bd2e72870f9830dfba3df0cd5fafa8.jpg"
+      "title": "假如你每年增长一岁，会怎样？",
+      "author": "永恒世界服务器",
+      "view": 3275191,
+      "like": 176163,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV153C1zyEvx",
+      "cover": "http://i1.hdslb.com/bfs/archive/65bb8b887c965c6316c373a62192be7441ee57ed.jpg"
     },
     {
-      "title": "照片迷雾-英国SBS特别舟艇团为什么坐地铁",
-      "author": "JohnnyHawk",
-      "view": 360368,
-      "like": 30894,
-      "cat": "运动综合",
-      "link": "https://www.bilibili.com/video/BV1VgCCzqEbP",
-      "cover": "http://i1.hdslb.com/bfs/archive/17febe2e2f411685672c7e29d6d7c11fb39e0cf1.jpg"
-    },
-    {
-      "title": "谁写出了武器Aの小曲？【梗曲背后】",
-      "author": "薩尔瓦多",
-      "view": 729990,
-      "like": 48176,
-      "cat": "音乐综合",
-      "link": "https://www.bilibili.com/video/BV1opCkzzEeP",
-      "cover": "http://i1.hdslb.com/bfs/archive/f0151284dbb5fb7b808697688ec776dd386f041a.jpg"
-    },
-    {
-      "title": "《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本更新情报",
-      "author": "明日方舟终末地",
-      "view": 550161,
-      "like": 33112,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV144C1zeE4X",
-      "cover": "http://i1.hdslb.com/bfs/archive/773d01488fe20260ecd76645758aa4b96c3df8f1.jpg"
-    },
-    {
-      "title": "异人之下游戏｜代言人彭于晏｜千招万式，唯有「纯」字",
-      "author": "异人之下游戏",
-      "view": 673640,
-      "like": 24640,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1NwyAzyE5s",
-      "cover": "http://i1.hdslb.com/bfs/archive/2cb19c03c6409a94a713d73a2eb84548ddbe645e.jpg"
-    },
-    {
-      "title": "“原来十几年前的动画，就说过纯爱是无敌的！”",
-      "author": "向明燃剪",
-      "view": 2940018,
-      "like": 233643,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1EKkXzME6W",
-      "cover": "http://i0.hdslb.com/bfs/archive/93f684ad1b93480e0ef3dd3cc7470f5c951b5547.jpg"
+      "title": "谁不想工作一天急头白脸吃一碗美味盒饭呢",
+      "author": "阿斌-盒饭主理人",
+      "view": 1114290,
+      "like": 43116,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1ASyNznEXF",
+      "cover": "http://i1.hdslb.com/bfs/archive/9ddeb36166751886e78fb68a4714be0a1d64dd39.jpg"
     },
     {
       "title": "【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！",
       "author": "高司令-速凌电竞",
-      "view": 577217,
-      "like": 40928,
+      "view": 1112818,
+      "like": 62197,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1zWC2zsEDy",
       "cover": "http://i1.hdslb.com/bfs/archive/fc10eda242960b682057ec9e00ffa8c053a94eed.jpg"
     },
     {
-      "title": "GPT-6.3 Astra：全网最离谱的 7 个案例",
-      "author": "ZZ是画渣",
-      "view": 562829,
-      "like": 13850,
-      "cat": "计算机技术",
-      "link": "https://www.bilibili.com/video/BV1atyAzoEPL",
-      "cover": "http://i1.hdslb.com/bfs/archive/977b2209b5401bffb73db570e5c78360034b5dcb.jpg"
+      "title": "奶龙：给豆包买瓜子儿去！",
+      "author": "是蒋先生哇",
+      "view": 475207,
+      "like": 27088,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV19RC1z5EYf",
+      "cover": "http://i2.hdslb.com/bfs/archive/5ba746f214feca43ece46f054157ef7f2fd379c5.jpg"
     },
     {
-      "title": "【白银之城】公测开荒如何最速变强？全面解析：战斗/配队/养成/玩法/肉鸽黑科技构筑",
-      "author": "叫我棉被",
-      "view": 981899,
-      "like": 28180,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV19nyczXEyd",
-      "cover": "http://i1.hdslb.com/bfs/archive/289cd0f5bd1243753a090c071bcbf1c5c5ee2f45.jpg"
+      "title": "突发：DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214",
+      "author": "橘鸦Juya",
+      "view": 532701,
+      "like": 13494,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1fqCRzmE6u",
+      "cover": "http://i2.hdslb.com/bfs/archive/51b222c9b3ca01e59b10e961ea730bd490cd3238.jpg"
     },
     {
-      "title": "糖丸的故事",
-      "author": "来世不要当dr",
-      "view": 511127,
-      "like": 68237,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1CVCyzWEW5",
-      "cover": "http://i2.hdslb.com/bfs/archive/9ae0fa8dd977dc3f3123bce59148600b82673db6.jpg"
+      "title": "《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！",
+      "author": "小片片说大片",
+      "view": 235845,
+      "like": 13556,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1DgCXztEQn",
+      "cover": "http://i0.hdslb.com/bfs/archive/ca56d02acdb3680f36bf4360db497bf330cba058.jpg"
     },
     {
-      "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
-      "author": "康哟喂",
-      "view": 4108957,
-      "like": 99476,
-      "cat": "出行",
-      "link": "https://www.bilibili.com/video/BV1wQyAz3ELp",
-      "cover": "http://i1.hdslb.com/bfs/archive/ba7de80d985e650fca56c9e82dbff6de9648b5ac.jpg"
+      "title": "自首无效",
+      "author": "俊俊和朗朗",
+      "view": 290775,
+      "like": 29253,
+      "cat": "喵星人",
+      "link": "https://www.bilibili.com/video/BV1hdCRzvEzQ",
+      "cover": "http://i0.hdslb.com/bfs/archive/a4c34cbe01ca06cdaa1de2957cb51a0e2f3b4ca3.jpg"
     },
     {
-      "title": "【真人版】假如绝区零里也有短视频",
-      "author": "橙絮搅拌机",
-      "view": 249048,
-      "like": 26480,
+      "title": "悟空：我留下的证据【AI全民制作人】",
+      "author": "动漫夯大力",
+      "view": 4058351,
+      "like": 208560,
+      "cat": "国产原创相关",
+      "link": "https://www.bilibili.com/video/BV1aMyPzbEh8",
+      "cover": "http://i2.hdslb.com/bfs/archive/7304fe05140f411df291301cb351b6ddca72c5a8.jpg"
+    },
+    {
+      "title": "我的乐队不可能那么二次元！【AI全民制作人】",
+      "author": "嘿秀文化",
+      "view": 804110,
+      "like": 66686,
       "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV1sXC2zvEsN",
-      "cover": "http://i1.hdslb.com/bfs/archive/195d4ba587b22925345400be855c625e4be62fc7.jpg"
+      "link": "https://www.bilibili.com/video/BV16LCkzLEbA",
+      "cover": "http://i2.hdslb.com/bfs/archive/ff155bd770d653766e24cb2d051f9b0507bc9ca7.jpg"
+    },
+    {
+      "title": "照片迷雾-英国SBS特别舟艇团为什么坐地铁",
+      "author": "JohnnyHawk",
+      "view": 645542,
+      "like": 52132,
+      "cat": "运动综合",
+      "link": "https://www.bilibili.com/video/BV1VgCCzqEbP",
+      "cover": "http://i1.hdslb.com/bfs/archive/17febe2e2f411685672c7e29d6d7c11fb39e0cf1.jpg"
+    },
+    {
+      "title": "全球陷入国债危机，各国政府怎么救？",
+      "author": "小Lin说",
+      "view": 334916,
+      "like": 24433,
+      "cat": "财经商业",
+      "link": "https://www.bilibili.com/video/BV1mJCXzHE6q",
+      "cover": "http://i0.hdslb.com/bfs/archive/d548589d610b7420155cc71ff6763e523b935160.jpg"
     }
   ],
   "weibo": [
