@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 11:26:14 +08:00",
+  "generated_at": "2026-12-17 19:09:09 +08:00",
   "date": "2026-12-17",
   "weekday": "周四",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "一个人若是没有热情，他将一事无成，而热情的基点正是责任心。",
-      "from": "托尔斯泰 · 《名人名言》"
+      "text": "别在灰烬里翻找星火，真正的光芒在前路的薪柴中。",
+      "from": "《无限暖暖》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
-      "author": "郭庆梓律师",
-      "view": 481550,
-      "like": 28216,
-      "cat": "社科·法律·心理",
-      "link": "https://www.bilibili.com/video/BV1cdm2zMErZ",
-      "cover": "http://i2.hdslb.com/bfs/archive/bf966b359f7e6627e2d1e0251eb397186391590e.jpg"
+      "title": "我四级听力就这么听的",
+      "author": "苹果今夜不乡",
+      "view": 385818,
+      "like": 44959,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1XFCUzUE77",
+      "cover": "http://i2.hdslb.com/bfs/archive/70e73d51a5eb1834480032e31e0cf1e144218817.jpg"
     },
     {
       "title": "大牙 || 27考研政治——分析题抄材料教程！",
       "author": "大牙考研",
-      "view": 1090853,
-      "like": 70729,
+      "view": 1680713,
+      "like": 93971,
       "cat": "校园学习",
       "link": "https://www.bilibili.com/video/BV1R9mSzKET1",
       "cover": "http://i1.hdslb.com/bfs/archive/5a1a954f6a5b21e2a98441a5550dac0b9f0c9806.jpg"
     },
     {
-      "title": "毁灭博士喝大了！非得跟他们打",
-      "author": "特效小哥studio",
-      "view": 912164,
-      "like": 34030,
+      "title": "这游戏刚上线，就已经成气候了！",
+      "author": "是一只鱼啦",
+      "view": 236186,
+      "like": 9264,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1amm1z9EXV",
+      "cover": "http://i0.hdslb.com/bfs/archive/30a9677dfcb3adcc23d29aa52adc5e7df6b73ca5.jpg"
+    },
+    {
+      "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
+      "author": "哔哩哔哩国创",
+      "view": 1448467,
+      "like": 11615,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV1SZCRzPEk5",
+      "cover": "http://i0.hdslb.com/bfs/archive/39fa89a1f72ecf08227451b3fc50e6ad54c5abbd.png"
+    },
+    {
+      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
+      "author": "郭庆梓律师",
+      "view": 1298313,
+      "like": 63410,
+      "cat": "社科·法律·心理",
+      "link": "https://www.bilibili.com/video/BV1cdm2zMErZ",
+      "cover": "http://i2.hdslb.com/bfs/archive/bf966b359f7e6627e2d1e0251eb397186391590e.jpg"
+    },
+    {
+      "title": "逆 天 复 联 5",
+      "author": "瑄羽猫",
+      "view": 846780,
+      "like": 40279,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1immmzaEm4",
+      "cover": "http://i0.hdslb.com/bfs/archive/34d956dd3d6848952f24c5b076582fbfd3867866.jpg"
+    },
+    {
+      "title": "《长官我不想干了》",
+      "author": "伤心欲茄222",
+      "view": 411547,
+      "like": 41936,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1ogmQzVERc",
+      "cover": "http://i0.hdslb.com/bfs/archive/6051b1d055e8fe18e36cc480fd63aaf7715bc0f2.jpg"
+    },
+    {
+      "title": "2026年底大赛抽象总合集",
+      "author": "善一cs2荤素搭配版",
+      "view": 482051,
+      "like": 28718,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV17nm2zwEsr",
+      "cover": "http://i2.hdslb.com/bfs/archive/577f4a353141db89fbbf19a275ccf3761c69c3fe.jpg"
+    },
+    {
+      "title": "特厨探店|吃着特别踏实的饭是啥样？！",
+      "author": "特厨隋坡",
+      "view": 478793,
+      "like": 43006,
+      "cat": "美食侦探",
+      "link": "https://www.bilibili.com/video/BV1XGmmzxEFX",
+      "cover": "http://i2.hdslb.com/bfs/archive/423f9b8b7b2d068a7d6098552bbdf3628284daa0.jpg"
+    },
+    {
+      "title": "【纪录片】人生一串 第四季 07 八仙串店",
+      "author": "哔哩哔哩纪录片",
+      "view": 432407,
+      "like": 2125,
+      "cat": "社会·美食·旅行",
+      "link": "https://www.bilibili.com/video/BV1L8U3zAE4d",
+      "cover": "http://i1.hdslb.com/bfs/archive/1a61615fb9523d0bb68a626526fe3715395f4a5c.jpg"
+    },
+    {
+      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+      "author": "蓝色星原旅谣",
+      "view": 2170916,
+      "like": 36084,
       "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV16EmUz3EH1",
-      "cover": "http://i0.hdslb.com/bfs/archive/5d5cfa8e04c7001f0929fe26032d8a3cc15b8f22.jpg"
+      "link": "https://www.bilibili.com/video/BV1sBUNzaEJY",
+      "cover": "http://i2.hdslb.com/bfs/archive/69df368afe0137931d66f598a644869e17467093.jpg"
     },
     {
-      "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
-      "author": "综艺哔哔机",
-      "view": 1681639,
-      "like": 4430,
-      "cat": "综艺",
-      "link": "https://www.bilibili.com/video/BV1cCUAzHEua",
-      "cover": "http://i1.hdslb.com/bfs/archive/26f797d77a344a773498ad03a1024a0f42d9c595.jpg"
-    },
-    {
-      "title": "我 要 打 响 指 了！",
-      "author": "哈米伦的弄笛者",
-      "view": 495000,
-      "like": 90525,
-      "cat": "GMV",
-      "link": "https://www.bilibili.com/video/BV1uymUzWE3f",
-      "cover": "http://i2.hdslb.com/bfs/archive/6c82aba9d822a3b7ab4d50a76ce9b36dbc8f36a9.jpg"
-    },
-    {
-      "title": "完美的时间线",
-      "author": "爱维Q",
-      "view": 577057,
-      "like": 65356,
-      "cat": "MAD·AMV",
-      "link": "https://www.bilibili.com/video/BV16nU3zME8q",
-      "cover": "http://i0.hdslb.com/bfs/archive/d0e95e0bb2ca95dc2312a9b4650944eae8e6e47e.jpg"
-    },
-    {
-      "title": "穷人写爽文 VS 穷人写落魄",
-      "author": "进击的金厂长",
-      "view": 988035,
-      "like": 59201,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1MkmUzREtw",
-      "cover": "http://i2.hdslb.com/bfs/archive/107177313338a8e7158ea2a67a1776ec6d9c9093.jpg"
-    },
-    {
-      "title": "须鲸：独属此生此世的奇观",
-      "author": "芳斯塔芙",
-      "view": 727479,
-      "like": 62643,
-      "cat": "科学科普",
-      "link": "https://www.bilibili.com/video/BV16VUTz4E5g",
-      "cover": "http://i2.hdslb.com/bfs/archive/3de960565253de53503a9b362a284b6baf9613a7.jpg"
-    },
-    {
-      "title": "毁灭博士准备征服宇宙，灭霸却让他的军团写作业了【复联5平行宇宙】",
-      "author": "头条号1960765322160",
-      "view": 1307941,
-      "like": 77096,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1QQUKzrEwM",
-      "cover": "http://i1.hdslb.com/bfs/archive/42fafe055401a91fb2037c8090e6ce421acccde1.jpg"
-    },
-    {
-      "title": "我和甲亢哥cos 了我最喜欢的角色",
-      "author": "饭团碎碎子",
-      "view": 326025,
-      "like": 6575,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1czmSz2En7",
-      "cover": "http://i2.hdslb.com/bfs/archive/17c32e26582bc4d4cf7aed1d8b7430730023ea55.jpg"
-    },
-    {
-      "title": "“全球审美大统一”后，我决定向30年前求救……",
-      "author": "塑料叉FOKU",
-      "view": 1188700,
-      "like": 50929,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1CFUNztEfE",
-      "cover": "http://i2.hdslb.com/bfs/archive/63ebb33755eb7bd978c680180a6a2065d5981741.jpg"
-    },
-    {
-      "title": "重磅！2027年总台春晚主标识演绎宣传片",
-      "author": "春晚",
-      "view": 160721,
-      "like": 15511,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1JGmdzbEhs",
-      "cover": "http://i2.hdslb.com/bfs/archive/28ae3c9f98282e1e214089e9f8879a6af82b9602.jpg"
-    },
-    {
-      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
-      "author": "真誠最高",
-      "view": 269694,
-      "like": 24924,
-      "cat": "MAD·AMV",
-      "link": "https://www.bilibili.com/video/BV1tPmUzDEVi",
-      "cover": "http://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg"
-    },
-    {
-      "title": "那些初中辍学的农村女生的路该往哪里走？【农村青年录】",
-      "author": "这是个令人疑惑的星球",
-      "view": 363180,
-      "like": 16823,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV14KmUzJE8v",
-      "cover": "http://i0.hdslb.com/bfs/archive/f8eaec261e3400d8b035261b9c8084ba3d71d1ba.jpg"
+      "title": "20年前几块钱的冰糖苹果，如今一个卖几十块钱，为啥火爆全网？",
+      "author": "馋大鑫",
+      "view": 428740,
+      "like": 14727,
+      "cat": "美食测评",
+      "link": "https://www.bilibili.com/video/BV15XUcziEaW",
+      "cover": "http://i2.hdslb.com/bfs/archive/d577e74ad9ca0a531b8aa05942e800b300cd1340.jpg"
     },
     {
       "title": "抽完女皇还剩这么多原石，本来这些都是抽法尔伽的",
       "author": "磊哥游戏",
-      "view": 141349,
-      "like": 16006,
+      "view": 539899,
+      "like": 48343,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1wvmmzrEKR",
       "cover": "http://i1.hdslb.com/bfs/archive/1f25fbea25552f7acd31b7b39cd4bddeeb191578.jpg"
     },
     {
-      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-      "author": "时命AIGC",
-      "view": 2012455,
-      "like": 205512,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV12cUTzvEWa",
-      "cover": "http://i0.hdslb.com/bfs/archive/6edaa7e399b648de3c4435a34edd2a8912af0e6c.jpg"
+      "title": "《洛克王国：世界》S6赛季「共绘祈愿」PV首曝，12月31日一起梦回童年！",
+      "author": "洛克王国世界",
+      "view": 458761,
+      "like": 15535,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1mxmSzsEW2",
+      "cover": "http://i1.hdslb.com/bfs/archive/2b197b9cd00244bc5ec8f7c0733e41550f68cbfc.jpg"
     },
     {
-      "title": "考研政治抄材料（2小时速成大题）",
-      "author": "澄潇宇",
-      "view": 2870150,
-      "like": 75517,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1EUCfzoEmC",
-      "cover": "http://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg"
+      "title": "TES.Creme断开连接",
+      "author": "滔搏电子竞技俱乐部",
+      "view": 342233,
+      "like": 7403,
+      "cat": "电子竞技",
+      "link": "https://www.bilibili.com/video/BV1HbmRzZEYt",
+      "cover": "http://i0.hdslb.com/bfs/archive/6a9c86a37e66ffcc1b10c2531ea243a382a447e8.jpg"
     },
     {
-      "title": "K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会",
-      "author": "奶喵大王饿了",
-      "view": 1517787,
-      "like": 104263,
-      "cat": "野生技能协会",
-      "link": "https://www.bilibili.com/video/BV1yfUwznEG2",
-      "cover": "http://i1.hdslb.com/bfs/archive/e4765161eb91b91824e0efe9e5634d10df5fd97e.jpg"
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "author": "真誠最高",
+      "view": 668208,
+      "like": 54534,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+      "cover": "http://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg"
     },
     {
-      "title": "所有人，立即观察乳头！",
-      "author": "这个月-",
-      "view": 357764,
-      "like": 13704,
+      "title": "毁灭博士喝大了！非得跟他们打",
+      "author": "特效小哥studio",
+      "view": 1610627,
+      "like": 63026,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV16EmUz3EH1",
+      "cover": "http://i0.hdslb.com/bfs/archive/5d5cfa8e04c7001f0929fe26032d8a3cc15b8f22.jpg"
+    },
+    {
+      "title": "我和甲亢哥cos 了我最喜欢的角色",
+      "author": "饭团碎碎子",
+      "view": 821952,
+      "like": 15030,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1f9CQzuEy8",
-      "cover": "http://i0.hdslb.com/bfs/archive/8bf6a7114a312d0ef964fb6df91d9aecae047d94.jpg"
+      "link": "https://www.bilibili.com/video/BV1czmSz2En7",
+      "cover": "http://i2.hdslb.com/bfs/archive/17c32e26582bc4d4cf7aed1d8b7430730023ea55.jpg"
     },
     {
-      "title": "我超威！《复联5》49分拉胯开局！真的那么烂？",
-      "author": "努力的Lorre",
-      "view": 1308454,
-      "like": 42662,
-      "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV1nJmUz6EvR",
-      "cover": "http://i1.hdslb.com/bfs/archive/c5ec04714e9b5581ec548f91a42bf6ce6c8e2dbc.jpg"
+      "title": "蜈 ！蚣 ！船 ！！！",
+      "author": "江肥肠",
+      "view": 478188,
+      "like": 51578,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1DAmDzFEtQ",
+      "cover": "http://i1.hdslb.com/bfs/archive/58d13f06aba3348fa8b86d32f995b849f4e9f50b.jpg"
+    },
+    {
+      "title": "于长夜中迎向破晓丨白银之城主题曲翻唱【喵☆酱】",
+      "author": "喵☆酱",
+      "view": 526343,
+      "like": 18850,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV19ummztEx9",
+      "cover": "http://i1.hdslb.com/bfs/archive/3b0aff56cb6643129a605f701e72f8778e5bee70.jpg"
     }
   ],
   "weibo": [
