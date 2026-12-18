@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18 18:41:59 +08:00",
-  "date": "2026-12-18",
-  "weekday": "周五",
+  "generated_at": "2026-12-19 00:51:30 +08:00",
+  "date": "2026-12-19",
+  "weekday": "周六",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "为着等伊害阮衫裤屋甲淡糊糊。",
-      "from": "吉马合唱团 · 《落大雨彼一日》"
+      "text": "我与你先论旧形骸。",
+      "from": "《精卫(史诗版)》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "《我家闹人了》",
-      "author": "Flicker2045",
-      "view": 1409065,
-      "like": 116431,
-      "cat": "短片",
-      "link": "https://www.bilibili.com/video/BV1XAmRz1EQy",
-      "cover": "http://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg"
-    },
-    {
       "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
       "author": "时命AIGC",
-      "view": 656703,
-      "like": 90511,
+      "view": 1622513,
+      "like": 197765,
       "cat": "影视剪辑",
       "link": "https://www.bilibili.com/video/BV1oxmZz4EPL",
       "cover": "http://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg"
     },
     {
-      "title": "代驾迎来最憋屈的一集",
-      "author": "粤知一二",
-      "view": 1089464,
-      "like": 65247,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1fzmozfEYt",
-      "cover": "http://i0.hdslb.com/bfs/archive/85c30247a57f0e254be31003a2a07195eaf52960.jpg"
+      "title": "【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”",
+      "author": "网易第五人格手游",
+      "view": 1253168,
+      "like": 30541,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1D6UezXEco",
+      "cover": "http://i1.hdslb.com/bfs/archive/72666b27d1b00c834f9be51aeb4bff07b79710b2.jpg"
+    },
+    {
+      "title": "《你看我像啥》",
+      "author": "Flicker2045",
+      "view": 588453,
+      "like": 46123,
+      "cat": "短片",
+      "link": "https://www.bilibili.com/video/BV1SzUaz1EgB",
+      "cover": "http://i1.hdslb.com/bfs/archive/67bb11708c8fb3a03497803faa3246fec5eba902.jpg"
     },
     {
       "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
       "author": "哔哩哔哩国创",
-      "view": 1021739,
-      "like": 10910,
+      "view": 1399985,
+      "like": 13498,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1xNCdzbEz8",
       "cover": "http://i2.hdslb.com/bfs/archive/73cc7ded2fc4242fc62809d3938ec414d29a5e1e.png"
     },
     {
+      "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+      "author": "Foyege弗曳哥",
+      "view": 690722,
+      "like": 76172,
+      "cat": "财经商业",
+      "link": "https://www.bilibili.com/video/BV1K6Utz8ECj",
+      "cover": "http://i0.hdslb.com/bfs/archive/96a5e4f0856eda4d395f62efcfdf1485b41d93b9.jpg"
+    },
+    {
+      "title": "《我家闹人了》",
+      "author": "Flicker2045",
+      "view": 2645497,
+      "like": 237259,
+      "cat": "短片",
+      "link": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+      "cover": "http://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg"
+    },
+    {
+      "title": "欧洲为何迷恋暗黑童话?原著隐藏了哪些历史真相",
+      "author": "一万也",
+      "view": 812063,
+      "like": 31492,
+      "cat": "设计·创意",
+      "link": "https://www.bilibili.com/video/BV16omZzKERN",
+      "cover": "http://i2.hdslb.com/bfs/archive/578877e926d62889d9cfa02e504f5d55cee49cc6.jpg"
+    },
+    {
+      "title": "-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...",
+      "author": "盗月社食遇记",
+      "view": 267704,
+      "like": 19545,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV11RUezVEKJ",
+      "cover": "http://i0.hdslb.com/bfs/archive/1581b50975533cb2da4f0728457a450aaf0dba35.jpg"
+    },
+    {
       "title": "伪人能不能上电梯得看我心情",
       "author": "拧不动啊真拧不动",
-      "view": 1848078,
-      "like": 51074,
+      "view": 3639861,
+      "like": 90630,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
       "cover": "http://i1.hdslb.com/bfs/archive/dfb2f996966599cd70ed36a6993456969c25e9bd.jpg"
     },
     {
-      "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
-      "author": "人间异想计划",
-      "view": 1750627,
-      "like": 34690,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1eUCRzgESX",
-      "cover": "http://i0.hdslb.com/bfs/archive/69db2a0115bee0110ce218808ef9f5c30d377914.jpg"
-    },
-    {
-      "title": "2026年的3D打印，进化成什么样了？",
-      "author": "影视飓风",
-      "view": 142637,
-      "like": 15401,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1Y5UYzQErF",
-      "cover": "http://i0.hdslb.com/bfs/archive/f3c385bf5485d2d6022b68f7f9cf30ab1fbfd7d5.jpg"
-    },
-    {
-      "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
-      "author": "XFinds寻宝",
-      "view": 2634899,
-      "like": 65977,
-      "cat": "电台",
-      "link": "https://www.bilibili.com/video/BV1q4U3zPEfL",
-      "cover": "http://i2.hdslb.com/bfs/archive/88dd188bd647d8ad5a3b0fdf4a3899df8163ccd0.jpg"
-    },
-    {
-      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
-      "author": "Crazy-face",
-      "view": 1835553,
-      "like": 79485,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1WEmXzoEGc",
-      "cover": "http://i1.hdslb.com/bfs/archive/9465a20b51d68b11d695e25c98c77e457be31dc7.jpg"
-    },
-    {
-      "title": "以色列新总理何许人也",
-      "author": "燕三嘤嘤嘤",
-      "view": 648649,
-      "like": 51040,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1bjUhzkEJ9",
-      "cover": "http://i0.hdslb.com/bfs/archive/8c366c7e7566e5561b23acc91af4e577b08b2bbf.jpg"
-    },
-    {
-      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
-      "author": "BuriedAlien",
-      "view": 495200,
-      "like": 28052,
-      "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV1SEUhz3ERy",
-      "cover": "http://i1.hdslb.com/bfs/archive/00a0d97ab1ee7e94c9f819530872f0e7fb1274aa.jpg"
-    },
-    {
-      "title": "下雪天宅家的快乐，是巧克力草莓蛋糕给的，懒人快乐“解药”",
-      "author": "留意炫饭吖",
-      "view": 946562,
-      "like": 63074,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1oEmdzWEJS",
-      "cover": "http://i2.hdslb.com/bfs/archive/dea297f663cf2cbbb0802d836dfbe661ddcf23a2.jpg"
-    },
-    {
-      "title": "【 新 宿 决 战 】前传 秤金次 VS 鹿紫云一【年度动画巡礼】",
-      "author": "-桥海鱼-",
-      "view": 892185,
-      "like": 63173,
-      "cat": "GMV",
-      "link": "https://www.bilibili.com/video/BV1QRmozUEpF",
-      "cover": "http://i0.hdslb.com/bfs/archive/3f24967f08f4f6ec40541163deaf024ad8b271c5.jpg"
-    },
-    {
-      "title": "《鸣潮》共鸣者战斗演示 | 安娜",
-      "author": "鸣潮",
-      "view": 613157,
-      "like": 42094,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1hLUhzVEgE",
-      "cover": "http://i2.hdslb.com/bfs/archive/f0b36df768a41059a00008a071c7fb5a67149179.jpg"
-    },
-    {
-      "title": "taffy什么都不会！但是taffy可以学！",
-      "author": "永雏塔菲",
-      "view": 735713,
-      "like": 26594,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1C9mZzMETW",
-      "cover": "http://i2.hdslb.com/bfs/archive/c54355563a01f06244d600f3ae82f93cadd092bd.jpg"
-    },
-    {
-      "title": "哈尔滨管这叫一根冰糖葫芦？？？",
-      "author": "宝剑嫂",
-      "view": 1248747,
-      "like": 38366,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1DhmdzLEKK",
-      "cover": "http://i1.hdslb.com/bfs/archive/6d8414d2c151d55276ba27a017909e68187b5118.jpg"
-    },
-    {
-      "title": "我这人对肉一般，但是杀猪菜还行",
-      "author": "食贫道",
-      "view": 98394,
-      "like": 8641,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1dxUazsEnw",
-      "cover": "http://i2.hdslb.com/bfs/archive/883c5249e1ccdc8e173da87f491bd6343bb40613.jpg"
+      "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
+      "author": "哦呼w",
+      "view": 230197,
+      "like": 57144,
+      "cat": "鬼畜调教",
+      "link": "https://www.bilibili.com/video/BV19iC2zjEKZ",
+      "cover": "http://i2.hdslb.com/bfs/archive/42b64ba94ae5794fc1802b16a61ddaff63a5c22c.jpg"
     },
     {
       "title": "考研政治抄材料（2小时速成大题）",
       "author": "澄潇宇",
-      "view": 4847868,
-      "like": 105236,
+      "view": 6415601,
+      "like": 128894,
       "cat": "校园学习",
       "link": "https://www.bilibili.com/video/BV1EUCfzoEmC",
       "cover": "http://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg"
     },
     {
-      "title": "我是不是要嫁给你啦！",
-      "author": "椰椰笔",
-      "view": 777884,
-      "like": 62054,
-      "cat": "MMD·3D",
-      "link": "https://www.bilibili.com/video/BV1hGmoz7Ewa",
-      "cover": "http://i1.hdslb.com/bfs/archive/9e94206fe477152689272512bc18591fd8ee6f0f.jpg"
+      "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
+      "author": "XFinds寻宝",
+      "view": 4329881,
+      "like": 119387,
+      "cat": "电台",
+      "link": "https://www.bilibili.com/video/BV1q4U3zPEfL",
+      "cover": "http://i2.hdslb.com/bfs/archive/88dd188bd647d8ad5a3b0fdf4a3899df8163ccd0.jpg"
     },
     {
-      "title": "点击看我的回应。",
-      "author": "日食记",
-      "view": 3194503,
-      "like": 409358,
+      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+      "author": "BuriedAlien",
+      "view": 1031221,
+      "like": 48615,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1SEUhz3ERy",
+      "cover": "http://i1.hdslb.com/bfs/archive/00a0d97ab1ee7e94c9f819530872f0e7fb1274aa.jpg"
+    },
+    {
+      "title": "岩心恒明【原神旅途正长 × bilibilionly】",
+      "author": "哈米伦的弄笛者",
+      "view": 128139,
+      "like": 43974,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV1bZCXzxEnU",
+      "cover": "http://i2.hdslb.com/bfs/archive/d35aec80028925324d6a5984e374fa1a198bd03c.jpg"
+    },
+    {
+      "title": "一口气跳完2026年热门舞蹈！",
+      "author": "伢伢gagako",
+      "view": 857847,
+      "like": 39908,
+      "cat": "宅舞",
+      "link": "https://www.bilibili.com/video/BV1sFUtzoErg",
+      "cover": "http://i1.hdslb.com/bfs/archive/143bb88309803dfb54db67de063cf5458457a51c.jpg"
+    },
+    {
+      "title": "当我们迷恋“港风”，到底在迷恋什么？",
+      "author": "狂阿弥_",
+      "view": 362871,
+      "like": 9500,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1zYCXzkEX9",
-      "cover": "http://i1.hdslb.com/bfs/archive/b6421d6dd978625f474b01448dc50422dab76295.jpg"
+      "link": "https://www.bilibili.com/video/BV1xuUazTEKA",
+      "cover": "http://i1.hdslb.com/bfs/archive/6e671868c79bfafdf75234d0a2d784311d4ebdde.jpg"
+    },
+    {
+      "title": "2026年的3D打印，进化成什么样了？",
+      "author": "影视飓风",
+      "view": 523226,
+      "like": 41535,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1Y5UYzQErF",
+      "cover": "http://i0.hdslb.com/bfs/archive/f3c385bf5485d2d6022b68f7f9cf30ab1fbfd7d5.jpg"
+    },
+    {
+      "title": "现在不主动了？之前怎么敢牵我手的呢！！",
+      "author": "企鹅带带北极熊",
+      "view": 538675,
+      "like": 21622,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1namozeEvq",
+      "cover": "http://i0.hdslb.com/bfs/archive/89cad7152e4afa3d11d07fe2e9a7cc0d446af139.jpg"
+    },
+    {
+      "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+      "author": "抽乐个大象",
+      "view": 268040,
+      "like": 21776,
+      "cat": "音乐综合",
+      "link": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+      "cover": "http://i0.hdslb.com/bfs/archive/8315a02e1e44af017c4abf534076fbb8d0f346cb.jpg"
+    },
+    {
+      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+      "author": "Crazy-face",
+      "view": 2605430,
+      "like": 111364,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1WEmXzoEGc",
+      "cover": "http://i1.hdslb.com/bfs/archive/9465a20b51d68b11d695e25c98c77e457be31dc7.jpg"
     }
   ],
   "weibo": [
