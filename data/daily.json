@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 02:01:13 +08:00",
+  "generated_at": "2026-12-24 11:35:58 +08:00",
   "date": "2026-12-24",
   "weekday": "周四",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "民主的最终目的应当是保护少数和个人的权利。",
-      "from": "托克维尔 · 《论美国的民主》"
+      "text": "只愿涤荡四方，护得一世之隅。",
+      "from": "米哈游 · 《原神》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~",
-      "author": "贾冰开饭啦",
-      "view": 522306,
-      "like": 48206,
-      "cat": "美食制作",
-      "link": "https://www.bilibili.com/video/BV12PUCzuE8C",
-      "cover": "http://i2.hdslb.com/bfs/archive/22074099974de094d2b44d119d9ba390f2127317.jpg"
-    },
-    {
-      "title": "「玲珑心愿」特别纪念PV",
-      "author": "明日方舟",
-      "view": 950963,
-      "like": 152548,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-      "cover": "http://i2.hdslb.com/bfs/archive/219ec8df2738917bfb3e86a93eb2427c2cdc8b4e.jpg"
-    },
-    {
-      "title": "微光原创寓言·古埃及系列｜替法老疼的人",
-      "author": "微光丨Glimmer",
-      "view": 3902190,
-      "like": 192562,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
-      "cover": "http://i1.hdslb.com/bfs/archive/acea73eab8b4302d885dca1105c417f5b20b5ba7.jpg"
-    },
-    {
-      "title": "【独家】《三体短篇集：平行之境》第1集 一天【12月国创】",
-      "author": "哔哩哔哩国创",
-      "view": 2252102,
-      "like": 13302,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV17fUrz9E6v",
-      "cover": "http://i2.hdslb.com/bfs/archive/6beb618ce9bf8943128cddbff02a17d86dbd3d17.png"
-    },
-    {
-      "title": "最近有点爱上这鸭子了…",
-      "author": "华南有志弹涂鱼",
-      "view": 1132882,
-      "like": 63481,
-      "cat": "美食记录",
-      "link": "https://www.bilibili.com/video/BV1P4UkzvE4f",
-      "cover": "http://i2.hdslb.com/bfs/archive/4c133e7e2c978f35b2a87cdfc05ebfba957a1efe.jpg"
-    },
-    {
-      "title": "「特别的一天」纪念录像2026",
-      "author": "明日方舟",
-      "view": 490655,
-      "like": 87081,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV17QUUzkEUS",
-      "cover": "http://i0.hdslb.com/bfs/archive/16e9384f94afab64b13e83f2128603bca08ea8ee.jpg"
-    },
-    {
-      "title": "计时器游戏之时间感知盲猜比赛！",
-      "author": "三一八本人",
-      "view": 1203962,
-      "like": 54484,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1fCUyzhETi",
-      "cover": "http://i0.hdslb.com/bfs/archive/33feca7cb023bf9490530e62453cd14a65ea0753.jpg"
-    },
-    {
-      "title": "从卫生间走向婚礼殿堂。",
-      "author": "哈利尼斯塔",
-      "view": 1042563,
-      "like": 101963,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1TbUWzHEsX",
-      "cover": "http://i0.hdslb.com/bfs/archive/d420015f60b923686572e1306d544b9b89bbe6a3.jpg"
-    },
-    {
-      "title": "《权御天下》经典开唱，洛天依联动实机来袭！",
-      "author": "网易逆水寒",
-      "view": 354291,
-      "like": 10061,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1cSUDzQEcY",
-      "cover": "http://i0.hdslb.com/bfs/archive/8e8f28f73cfee51f49d3f87ac5133906449fc596.jpg"
-    },
-    {
-      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-      "author": "影视飓风",
-      "view": 747326,
-      "like": 63746,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-      "cover": "http://i0.hdslb.com/bfs/archive/9a6f5bf5d65757d801b5d3ddeab0aa2d31f1cada.jpg"
-    },
-    {
-      "title": "不行我也得拍一个",
-      "author": "和纱的梦",
-      "view": 266903,
-      "like": 31105,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV18vUrzgE3g",
-      "cover": "http://i2.hdslb.com/bfs/archive/60f9569dc50caaec0d5a88af648fc799af84b13c.jpg"
-    },
-    {
-      "title": "根本没有这样的复联😭【复联5平行宇宙】",
-      "author": "茶咩cc",
-      "view": 3309470,
-      "like": 196934,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1pgUrztETz",
-      "cover": "http://i1.hdslb.com/bfs/archive/fca0c3ce9b1e0835eb325b02b18212a2d721624c.jpg"
-    },
-    {
-      "title": "【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！",
-      "author": "造梦的梦酱",
-      "view": 442766,
-      "like": 39121,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1NUUrzaEFL",
-      "cover": "http://i1.hdslb.com/bfs/archive/df8b5f5d860ca9bffa3ed409c968cb45707d563a.jpg"
-    },
-    {
-      "title": "《反向入侵》第一集",
-      "author": "hush别吵我睡觉",
-      "view": 951531,
-      "like": 61169,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1HQUrzbENj",
-      "cover": "http://i1.hdslb.com/bfs/archive/47e825ffffc9b657c840a7500555ef593eaa5f44.jpg"
-    },
-    {
-      "title": "悟吉塔VS贝吉特！超长版！耗费8000元！这才是龙珠该有的打戏！夯爆了！【bilibilionly同人扶持计划】",
-      "author": "暴怒的兔宝宝",
-      "view": 718194,
-      "like": 48123,
-      "cat": "网络游戏",
-      "link": "https://www.bilibili.com/video/BV1WeUyzBEMo",
-      "cover": "http://i0.hdslb.com/bfs/archive/bf73bffcc12be520ccc1aa3c606e790f0f44d216.jpg"
+      "title": "复联五观后感",
+      "author": "抽象生活先生",
+      "view": 695719,
+      "like": 66623,
+      "cat": "绘画",
+      "link": "https://www.bilibili.com/video/BV1EnUXzJEnn",
+      "cover": "http://i0.hdslb.com/bfs/archive/fb0589af3838465212fdc89ca411be6668292d66.jpg"
     },
     {
       "title": "《最后的无上至尊》01",
       "author": "空山雨QVQ",
-      "view": 476282,
-      "like": 20050,
+      "view": 954144,
+      "like": 40462,
       "cat": "影视剪辑",
       "link": "https://www.bilibili.com/video/BV1ciUkzbEfN",
       "cover": "http://i0.hdslb.com/bfs/archive/e67c427b214d848383f14b01344332b6a96499f3.jpg"
     },
     {
-      "title": "博人传-跨越生死的联军(第一集)",
-      "author": "蜗牛不会飞gc",
-      "view": 491898,
-      "like": 27065,
-      "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV1VXUkzmEFP",
-      "cover": "http://i1.hdslb.com/bfs/archive/c7ee5d6321799d6f5a42232721c61683850c3ef5.jpg"
-    },
-    {
       "title": "别在厨房偷吃东西！但不吃你就会饿死！",
       "author": "与山0v0",
-      "view": 240876,
-      "like": 20949,
+      "view": 651180,
+      "like": 40599,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1wUUDzpEqh",
       "cover": "http://i2.hdslb.com/bfs/archive/b1abba176b33134fa23464e26c6444b7650d240a.jpg"
     },
     {
-      "title": "印度还有地位吗？",
-      "author": "燕三嘤嘤嘤",
-      "view": 1259797,
-      "like": 82677,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1Z6UkzREKV",
-      "cover": "http://i0.hdslb.com/bfs/archive/2bcfb60ae120abb54c4afa42441b2cd3f0841d5e.jpg"
+      "title": "【独家】《三体短篇集：平行之境》第1集 一天【12月国创】",
+      "author": "哔哩哔哩国创",
+      "view": 2373496,
+      "like": 14828,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV17fUrz9E6v",
+      "cover": "http://i2.hdslb.com/bfs/archive/6beb618ce9bf8943128cddbff02a17d86dbd3d17.png"
     },
     {
-      "title": "全都是杂口",
-      "author": "超绝可爱无邪酱",
-      "view": 171428,
-      "like": 24580,
+      "title": "群像的背后是更伟大的群像。",
+      "author": "Coser小烨清",
+      "view": 1233995,
+      "like": 159583,
+      "cat": "仿妆cos",
+      "link": "https://www.bilibili.com/video/BV1u7UQzYEuc",
+      "cover": "http://i1.hdslb.com/bfs/archive/0d7c9b2f3ba06195d475f633bf175a1e33750361.jpg"
+    },
+    {
+      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
+      "author": "影视飓风",
+      "view": 1438063,
+      "like": 82052,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1ocUQzVEa3",
+      "cover": "http://i0.hdslb.com/bfs/archive/9a6f5bf5d65757d801b5d3ddeab0aa2d31f1cada.jpg"
+    },
+    {
+      "title": "「玲珑心愿」特别纪念PV",
+      "author": "明日方舟",
+      "view": 1207918,
+      "like": 180921,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV11fUSzdEDQ",
+      "cover": "http://i2.hdslb.com/bfs/archive/219ec8df2738917bfb3e86a93eb2427c2cdc8b4e.jpg"
+    },
+    {
+      "title": "就你小子叫胖虎啊？【AI MV大赛】",
+      "author": "Raymondsese",
+      "view": 1449049,
+      "like": 110316,
+      "cat": "MV",
+      "link": "https://www.bilibili.com/video/BV1J4UfzzETm",
+      "cover": "http://i2.hdslb.com/bfs/archive/bfc799e08beb5b034237faac0fad535aefeab2f6.jpg"
+    },
+    {
+      "title": "【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！",
+      "author": "造梦的梦酱",
+      "view": 688317,
+      "like": 56742,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1NUUrzaEFL",
+      "cover": "http://i1.hdslb.com/bfs/archive/df8b5f5d860ca9bffa3ed409c968cb45707d563a.jpg"
+    },
+    {
+      "title": "佩丽卡...不是败犬...",
+      "author": "张鱼烧Tako",
+      "view": 385679,
+      "like": 39051,
+      "cat": "GMV",
+      "link": "https://www.bilibili.com/video/BV1RZUUzqEBY",
+      "cover": "http://i0.hdslb.com/bfs/archive/f3519297c8056cd36ab068e065c413b4e3f2b016.jpg"
+    },
+    {
+      "title": "富人写逆袭belike:",
+      "author": "进击的金厂长",
+      "view": 369270,
+      "like": 27157,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1yWUQz4ExH",
+      "cover": "http://i0.hdslb.com/bfs/archive/235192f3a98385c4707f9cc4d4208afbe5194886.jpg"
+    },
+    {
+      "title": "从卫生间走向婚礼殿堂。",
+      "author": "哈利尼斯塔",
+      "view": 1726744,
+      "like": 149280,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1TbUWzHEsX",
+      "cover": "http://i0.hdslb.com/bfs/archive/d420015f60b923686572e1306d544b9b89bbe6a3.jpg"
+    },
+    {
+      "title": "新三国up锐评神探狄仁杰33：看来我这个京县县令是做到头了啊～～",
+      "author": "吃蛋挞的折棒",
+      "view": 71423,
+      "like": 5801,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1vVSnzZEoX",
+      "cover": "http://i2.hdslb.com/bfs/archive/cc9758b770c5329325c16e7cd69a8b2c2e61b883.jpg"
+    },
+    {
+      "title": "消失这么久我去复活仓鼠店了",
+      "author": "百花街萌鼠屋",
+      "view": 212679,
+      "like": 19738,
+      "cat": "喵星人",
+      "link": "https://www.bilibili.com/video/BV13YUXz3EQh",
+      "cover": "http://i1.hdslb.com/bfs/archive/8515011dd6be6853ce0640ea5eec50a43f9c26cb.jpg"
+    },
+    {
+      "title": "当里昂救艾达时忍不住豪了一把！",
+      "author": "正义の阿伟",
+      "view": 573192,
+      "like": 73829,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1EJURzZEmS",
+      "cover": "http://i1.hdslb.com/bfs/archive/4101b019b4be2e9050d54e0b58f4e03d94326144.jpg"
+    },
+    {
+      "title": "【崩坏3】前文明战记！无论付出多少代价，人类一定会战胜崩坏！",
+      "author": "你哥二垂",
+      "view": 285987,
+      "like": 49475,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1muUmzHEE7",
-      "cover": "http://i2.hdslb.com/bfs/archive/7d87eb28254c27682fc388528ae34260e7004341.jpg"
+      "link": "https://www.bilibili.com/video/BV1x1UCz3Eop",
+      "cover": "http://i0.hdslb.com/bfs/archive/e415bd48e80e421f79fad0bfd42d4d1bfa9595b6.jpg"
+    },
+    {
+      "title": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
+      "author": "我就是白给ovo",
+      "view": 314528,
+      "like": 20430,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1b2U1zEEWL",
+      "cover": "http://i0.hdslb.com/bfs/archive/196072c1ee99e82bef42aa489b77b5c6c265c8de.jpg"
+    },
+    {
+      "title": "【崩坏系列 IF｜致昨日的你·上】首版预告片",
+      "author": "缘定奈何",
+      "view": 266330,
+      "like": 37728,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1mGUmzJEPr",
+      "cover": "http://i2.hdslb.com/bfs/archive/a6d761ec3ec57ea981c81f694d3f46db31250148.jpg"
+    },
+    {
+      "title": "《 赛 博 朋 嘎  2077 》终极典藏版",
+      "author": "皮蛋瘦肉粥煎鸡蛋",
+      "view": 334747,
+      "like": 25281,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1LkUSzBEP4",
+      "cover": "http://i2.hdslb.com/bfs/archive/93a93bd50622d6f69cc6b1582380299f34747b18.jpg"
+    },
+    {
+      "title": "灭霸开播了【AI整活放映厅】",
+      "author": "星翊不会整活",
+      "view": 371320,
+      "like": 34877,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1FJSKztEwp",
+      "cover": "http://i2.hdslb.com/bfs/archive/bf69bc23e7ceed5bae98a3e963ddda363f9ca623.jpg"
     }
   ],
   "weibo": [
