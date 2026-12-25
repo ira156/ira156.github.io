@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 01:51:36 +08:00",
+  "generated_at": "2026-12-25 11:17:57 +08:00",
   "date": "2026-12-25",
   "weekday": "周五",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "一起去看星星吧。",
-      "from": "《未来日记》"
+      "text": "憧憬是距离理解最遥远的感情。",
+      "from": "《蓝染惣右介》"
     },
     "angles": [
       {
@@ -435,19 +435,10 @@
   },
   "bilibili": [
     {
-      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-      "author": "特效小哥studio",
-      "view": 1172629,
-      "like": 113080,
-      "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-      "cover": "http://i0.hdslb.com/bfs/archive/280296e77d2fb5a457d39570051ca64e666fa6be.jpg"
-    },
-    {
       "title": "沈腾·斯内普与魁地奇比赛",
       "author": "岩罗Crv",
-      "view": 434457,
-      "like": 61258,
+      "view": 1373455,
+      "like": 121011,
       "cat": "鬼畜剧场",
       "link": "https://www.bilibili.com/video/BV1UnSxztE3B",
       "cover": "http://i1.hdslb.com/bfs/archive/8bb64541042f1eddea0ce7282347514c5ef5ecbf.jpg"
@@ -455,107 +446,116 @@
     {
       "title": "2027春晚小品《心病》- 烂梗篇",
       "author": "正橘级",
-      "view": 389882,
-      "like": 70267,
+      "view": 867122,
+      "like": 156052,
       "cat": "软件应用",
       "link": "https://www.bilibili.com/video/BV1ZfSszkEgj",
       "cover": "http://i1.hdslb.com/bfs/archive/47325f1c7f0b92c7075af362bd09a4e63fdf0f6f.jpg"
     },
     {
+      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+      "author": "特效小哥studio",
+      "view": 1616253,
+      "like": 144426,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1cSUDzQEVo",
+      "cover": "http://i0.hdslb.com/bfs/archive/280296e77d2fb5a457d39570051ca64e666fa6be.jpg"
+    },
+    {
       "title": "【纪录片】人生一串 第四季 08 扬名立万",
       "author": "哔哩哔哩纪录片",
-      "view": 1039685,
-      "like": 3847,
+      "view": 1113424,
+      "like": 4857,
       "cat": "社会·美食·旅行",
       "link": "https://www.bilibili.com/video/BV1VEUUzNERo",
       "cover": "http://i0.hdslb.com/bfs/archive/495b5be5bfc3a6279ec7b418068aa8e165080ef7.png"
     },
     {
-      "title": "《猫咪代码开源》",
-      "author": "龙馍馍",
-      "view": 3031872,
-      "like": 264714,
-      "cat": "动物二创",
-      "link": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-      "cover": "http://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg"
-    },
-    {
-      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
-      "author": "未知的坐标",
-      "view": 1800301,
-      "like": 59800,
-      "cat": "科学科普",
-      "link": "https://www.bilibili.com/video/BV1ypUSznEju",
-      "cover": "http://i0.hdslb.com/bfs/archive/1761de97d93be427ff1eaa013a99fce7399ac4d3.jpg"
+      "title": "【景区TV】滚啊！你们到底从哪来的啊！",
+      "author": "大乾乾是顾乾宇",
+      "view": 589518,
+      "like": 53073,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1ztSHzTEDM",
+      "cover": "http://i1.hdslb.com/bfs/archive/ef1caecd64dfdfacfa9cbf180828b6c592f363a1.jpg"
     },
     {
       "title": "这个技艺不能失手，会它的只剩一个70岁老人",
       "author": "江寻千",
-      "view": 555029,
-      "like": 89829,
+      "view": 1120186,
+      "like": 120823,
       "cat": "影视剪辑",
       "link": "https://www.bilibili.com/video/BV1uiSszbEDo",
       "cover": "http://i2.hdslb.com/bfs/archive/bb60a5b7e80e6e6d2c45ca9bbba24be6712a8a0f.jpg"
     },
     {
-      "title": "中国新能源车这么强了，为啥自己的汽车运动还没火起来?【阿Test正经比比】",
-      "author": "阿Test正经比比",
-      "view": 569495,
-      "like": 9405,
-      "cat": "赛车",
-      "link": "https://www.bilibili.com/video/BV1X1USzvEYH",
-      "cover": "http://i1.hdslb.com/bfs/archive/e512b9ff592549a0003b3a0970e8741e80f881c0.jpg"
+      "title": "一句话，让女主原地灰飞烟灭？顶级骗局，改变历史，怎么结局更惨了？韩剧《信号》续作《第二个信号》第三期",
+      "author": "小片片说大片",
+      "view": 285484,
+      "like": 16034,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1S5SxzaESq",
+      "cover": "http://i1.hdslb.com/bfs/archive/22f5a4b51e50e1c9638d73800d4c1475d93ab604.jpg"
     },
     {
-      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-      "author": "小约翰可汗",
-      "view": 1359387,
-      "like": 104028,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-      "cover": "http://i0.hdslb.com/bfs/archive/e6f6cc4ad620c68ad9d492a82cdb4baba5b68b14.jpg"
+      "title": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
+      "author": "我是日行一扇",
+      "view": 696742,
+      "like": 26986,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1hmUSzPEs2",
+      "cover": "http://i1.hdslb.com/bfs/archive/389e6c564140edb1ff83c7b9d54bf029531d8a62.jpg"
+    },
+    {
+      "title": "《猫咪代码开源》",
+      "author": "龙馍馍",
+      "view": 3668963,
+      "like": 321210,
+      "cat": "动物二创",
+      "link": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+      "cover": "http://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg"
     },
     {
       "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
       "author": "哔哩哔哩国创",
-      "view": 520615,
-      "like": 6435,
+      "view": 569429,
+      "like": 7589,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
       "cover": "http://i2.hdslb.com/bfs/archive/bac82b8d02014626f7d4df26021601d847365dbe.png"
     },
     {
-      "title": "《权御天下》经典开唱，洛天依联动实机来袭！",
-      "author": "网易逆水寒",
-      "view": 1472965,
-      "like": 25738,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1cSUDzQEcY",
-      "cover": "http://i0.hdslb.com/bfs/archive/8e8f28f73cfee51f49d3f87ac5133906449fc596.jpg"
+      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+      "author": "小约翰可汗",
+      "view": 1650731,
+      "like": 115985,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1cmUUzLEoY",
+      "cover": "http://i0.hdslb.com/bfs/archive/e6f6cc4ad620c68ad9d492a82cdb4baba5b68b14.jpg"
     },
     {
-      "title": "消失这么久我去复活仓鼠店了",
-      "author": "百花街萌鼠屋",
-      "view": 1194206,
-      "like": 96799,
-      "cat": "喵星人",
-      "link": "https://www.bilibili.com/video/BV13YUXz3EQh",
-      "cover": "http://i1.hdslb.com/bfs/archive/8515011dd6be6853ce0640ea5eec50a43f9c26cb.jpg"
-    },
-    {
-      "title": "王老菊教你激光笔",
-      "author": "怕上火暴王老菊",
-      "view": 130272,
-      "like": 8945,
+      "title": "也就是说...",
+      "author": "Mythend",
+      "view": 432172,
+      "like": 43794,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV144StzAE89",
-      "cover": "http://i0.hdslb.com/bfs/archive/8950272f675bcb8002ded400bdf7c8c27039e7a6.jpg"
+      "link": "https://www.bilibili.com/video/BV1DgSWz4EEj",
+      "cover": "http://i2.hdslb.com/bfs/archive/b78e4fb000c8c6623b6569f9e168f292448f4c31.jpg"
+    },
+    {
+      "title": "那个天生就不喜欢吵架的朋友：",
+      "author": "锤子game",
+      "view": 713686,
+      "like": 60388,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1HGUXzRE5t",
+      "cover": "http://i0.hdslb.com/bfs/archive/76393845030d60c02f78ddcd81812e75934c8f1c.jpg"
     },
     {
       "title": "【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】",
       "author": "哔哩哔哩国创",
-      "view": 1480050,
-      "like": 10825,
+      "view": 1516241,
+      "like": 11399,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1ZfUrz9EsW",
       "cover": "http://i1.hdslb.com/bfs/archive/75a29668941349a0d6f544e1c278359796621f3a.png"
@@ -563,56 +563,56 @@
     {
       "title": "「玲珑心愿」特别纪念PV",
       "author": "明日方舟",
-      "view": 1874519,
-      "like": 214613,
+      "view": 2323641,
+      "like": 217844,
       "cat": "手机游戏",
       "link": "https://www.bilibili.com/video/BV11fUSzdEDQ",
       "cover": "http://i2.hdslb.com/bfs/archive/219ec8df2738917bfb3e86a93eb2427c2cdc8b4e.jpg"
     },
     {
+      "title": "消失这么久我去复活仓鼠店了",
+      "author": "百花街萌鼠屋",
+      "view": 1489785,
+      "like": 115410,
+      "cat": "喵星人",
+      "link": "https://www.bilibili.com/video/BV13YUXz3EQh",
+      "cover": "http://i1.hdslb.com/bfs/archive/8515011dd6be6853ce0640ea5eec50a43f9c26cb.jpg"
+    },
+    {
       "title": "树 ？！",
       "author": "这是烟树嘞",
-      "view": 346892,
-      "like": 32617,
+      "view": 542514,
+      "like": 46611,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1ayUSzKE1b",
       "cover": "http://i2.hdslb.com/bfs/archive/7214bd6c63efb1a2647dc1b7b9568c1534d181ec.jpg"
     },
     {
+      "title": "“能不能喊我们几个一声爷们”",
+      "author": "央视新闻",
+      "view": 295925,
+      "like": 58638,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1B6SxzyEqi",
+      "cover": "http://i0.hdslb.com/bfs/archive/7af24475dffbcf35e24a8ae32a44d145513a7c2f.jpg"
+    },
+    {
+      "title": "《琴吹䌷 新宿决战打宿傩》完。",
+      "author": "Mo_n1",
+      "view": 634947,
+      "like": 37618,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV1bRSWz4Ezo",
+      "cover": "http://i2.hdslb.com/bfs/archive/aaa2fd04f0f5e6a99f5a8c4ac8a213eb5ba10c39.jpg"
+    },
+    {
       "title": "蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么",
       "author": "老更夫讲卷宗",
-      "view": 575611,
-      "like": 15316,
+      "view": 737255,
+      "like": 20254,
       "cat": "人文历史",
       "link": "https://www.bilibili.com/video/BV1zZUDzjEPe",
       "cover": "http://i1.hdslb.com/bfs/archive/c115f092e210b3ef4ae69259dff57d467d25d3c2.jpg"
-    },
-    {
-      "title": "也就是说...",
-      "author": "Mythend",
-      "view": 210438,
-      "like": 25846,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-      "cover": "http://i2.hdslb.com/bfs/archive/b78e4fb000c8c6623b6569f9e168f292448f4c31.jpg"
-    },
-    {
-      "title": "【特效向】新宿·终鸡之战",
-      "author": "豪言の经理",
-      "view": 656159,
-      "like": 105677,
-      "cat": "鬼畜剧场",
-      "link": "https://www.bilibili.com/video/BV1pQUCzTEoU",
-      "cover": "http://i2.hdslb.com/bfs/archive/ce198798cb22002abcc2c3656be246493537143b.jpg"
-    },
-    {
-      "title": "《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】",
-      "author": "永远の蓬莱neet",
-      "view": 738360,
-      "like": 56332,
-      "cat": "仿妆cos",
-      "link": "https://www.bilibili.com/video/BV1fyU2zBEQC",
-      "cover": "http://i1.hdslb.com/bfs/archive/273acaaca7a93aa05e3e1faef29415336be932cf.jpg"
     }
   ],
   "weibo": [
