@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 11:15:28 +08:00",
+  "generated_at": "2026-12-26 19:10:50 +08:00",
   "date": "2026-12-26",
   "weekday": "周六",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "日照香炉生紫烟，月落乌啼霜满天。",
-      "from": "网友 · 《华夏诗词》"
+      "text": "买了三台了，质量非常好，与卖家描述一致，孩子们都特别喜欢吃。",
+      "from": "《幽默网友》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
-      "author": "爱神北海",
-      "view": 407593,
-      "like": 44012,
-      "cat": "小剧场",
-      "link": "https://www.bilibili.com/video/BV1RiSMzWE3a",
-      "cover": "http://i0.hdslb.com/bfs/archive/c566905441b06febb7cedcd34ea8099f399f5022.jpg"
-    },
-    {
-      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
-      "author": "烟墨JIMOJI",
-      "view": 1256827,
-      "like": 57771,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1T8STz6Ecx",
-      "cover": "http://i1.hdslb.com/bfs/archive/56bc20f0419af80c94530e99bb469e2612d5a7c9.jpg"
-    },
-    {
-      "title": "假如你和十万人一起剪头发【AI全民制作人】",
-      "author": "阿丸焖居",
-      "view": 632080,
-      "like": 33426,
-      "cat": "同人·手书",
-      "link": "https://www.bilibili.com/video/BV1o6SxzyECU",
-      "cover": "http://i2.hdslb.com/bfs/archive/bb9820eeedbe0431136b43989ddb998abb4a91eb.jpg"
-    },
-    {
       "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
       "author": "哔哩哔哩国创",
-      "view": 299756,
-      "like": 16475,
+      "view": 3659020,
+      "like": 116443,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1SDSGz8Emo",
       "cover": "http://i1.hdslb.com/bfs/archive/4b4631db0073119745d6caf2c9543fd6a905b90c.jpg"
     },
     {
-      "title": "蒲公英不屈",
-      "author": "鲤鱼Ace",
-      "view": 951080,
-      "like": 80746,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1WiSuzVESu",
-      "cover": "http://i1.hdslb.com/bfs/archive/60810c72f1035da72d650581cb0cf7fcefab1765.jpg"
+      "title": "这节体育课，咱们上体育！！！",
+      "author": "麻子蹲",
+      "view": 929574,
+      "like": 77154,
+      "cat": "AI影像",
+      "link": "https://www.bilibili.com/video/BV1vfSazdEsD",
+      "cover": "http://i0.hdslb.com/bfs/archive/3f41eeda36b83fd940cb31dffe5bbb7be1c3f823.jpg"
     },
     {
-      "title": "史诗级农村大片！化形大妖大战农民！",
-      "author": "神奇的老皮",
-      "view": 1743544,
-      "like": 62823,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1w7SMzqELw",
-      "cover": "http://i0.hdslb.com/bfs/archive/ff6d5ef874c785428d099348e75ced84ce8ffd0c.jpg"
-    },
-    {
-      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
-      "author": "Lucky鱼乐",
-      "view": 1355450,
-      "like": 79292,
-      "cat": "鬼畜剧场",
-      "link": "https://www.bilibili.com/video/BV1PmS4zfESM",
-      "cover": "http://i2.hdslb.com/bfs/archive/4aac0ef81ca436a53b5716912398b68489407a41.jpg"
-    },
-    {
-      "title": "哇哦~你跳的真扎啤",
-      "author": "暂离二度",
-      "view": 510710,
-      "like": 57002,
-      "cat": "人力VOCALOID",
-      "link": "https://www.bilibili.com/video/BV1RZSaz4EJH",
-      "cover": "http://i2.hdslb.com/bfs/archive/83c11aac694b7b352ba9fd34b05a1fec49cda483.jpg"
-    },
-    {
-      "title": "在这个小镇，每个人出生自带稀有度",
-      "author": "Altal",
-      "view": 415954,
-      "like": 53799,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1EAStzUEA2",
-      "cover": "http://i0.hdslb.com/bfs/archive/21131460cdd5acc07826ab75ba100018b180ed6e.jpg"
-    },
-    {
-      "title": "“祖国会记得我们，亲人会感激我们！\"",
-      "author": "向明燃剪",
-      "view": 1070728,
-      "like": 168264,
+      "title": "侠客行",
+      "author": "Xshan-AIGC",
+      "view": 805463,
+      "like": 96272,
       "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1vBSHz8ELD",
-      "cover": "http://i2.hdslb.com/bfs/archive/e986f2a9884bf39e09f3a9ee62b8527dc167bfe5.jpg"
+      "link": "https://www.bilibili.com/video/BV1TZSYzjENX",
+      "cover": "http://i2.hdslb.com/bfs/archive/ff737a14f4b1e458de8141f7a35015b6f43065ad.jpg"
     },
     {
       "title": "《旋转の餐厅》",
       "author": "伤心欲茄222",
-      "view": 936778,
-      "like": 105227,
+      "view": 2235433,
+      "like": 171636,
       "cat": "日常",
       "link": "https://www.bilibili.com/video/BV1eiSMzsEG8",
       "cover": "http://i2.hdslb.com/bfs/archive/6f66959787b1ba97adba3890a37ee2fed25d4d31.jpg"
     },
     {
-      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-      "author": "影视飓风",
-      "view": 1029116,
-      "like": 100376,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1knSMzvEic",
-      "cover": "http://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg"
+      "title": "最新的1m高大雷霆龙卷风",
+      "author": "不知道写什么应该",
+      "view": 1045849,
+      "like": 142497,
+      "cat": "手工",
+      "link": "https://www.bilibili.com/video/BV1fAUHz8E4r",
+      "cover": "http://i2.hdslb.com/bfs/archive/68c45a3ddb9f7ce3a2e2c98fa374778a982431ff.jpg"
+    },
+    {
+      "title": "【断网补全计划157】67，给xx添麻烦了，唐尼语录，毁灭大专，奶龙奶娃，春晚吉祥物，你那是没媳妇，抓大臭脚，ai动画打戏进步",
+      "author": "瞎问虾猜丶",
+      "view": 885716,
+      "like": 36862,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1HzSTzYEft",
+      "cover": "http://i0.hdslb.com/bfs/archive/6fbfa286dc644897a9a86ca2fbf5447059ecd3af.jpg"
+    },
+    {
+      "title": "《能不能放过我啊》",
+      "author": "伤心欲茄222",
+      "view": 540518,
+      "like": 48005,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1vHSVzuE6F",
+      "cover": "http://i2.hdslb.com/bfs/archive/3712f5c73e8a5f3a3d15fed5a26e0845a6f84f90.jpg"
+    },
+    {
+      "title": "【洛克王国动画】温妮和她的板板壳“大副”",
+      "author": "洛克王国最帅迪莫",
+      "view": 282377,
+      "like": 11188,
+      "cat": "同人·手书",
+      "link": "https://www.bilibili.com/video/BV1iMSTz9Eqa",
+      "cover": "http://i0.hdslb.com/bfs/archive/5e96d9c41dd4b71c0eb4463f3240273d60305381.jpg"
+    },
+    {
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "author": "爱神北海",
+      "view": 1088349,
+      "like": 115576,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+      "cover": "http://i0.hdslb.com/bfs/archive/c566905441b06febb7cedcd34ea8099f399f5022.jpg"
+    },
+    {
+      "title": "【亚某爆料时间】【王昭君-梦江南】无双皮肤爆料来袭！霜雪风沙尽，一梦到江南",
+      "author": "王者荣耀",
+      "view": 1001183,
+      "like": 23020,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1p6Suz6Eud",
+      "cover": "http://i1.hdslb.com/bfs/archive/e86c09373e40a9559db1b47af7a98809a73e5cd8.jpg"
+    },
+    {
+      "title": "蒲公英不屈",
+      "author": "鲤鱼Ace",
+      "view": 2246773,
+      "like": 127640,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1WiSuzVESu",
+      "cover": "http://i1.hdslb.com/bfs/archive/60810c72f1035da72d650581cb0cf7fcefab1765.jpg"
+    },
+    {
+      "title": "李白全新联动皮肤波风水门登场！",
+      "author": "老月亮M",
+      "view": 837336,
+      "like": 28843,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1kiSTzvEna",
+      "cover": "http://i2.hdslb.com/bfs/archive/b29634741347da3ea934917f432fedbd288e5f4b.jpg"
+    },
+    {
+      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+      "author": "烟墨JIMOJI",
+      "view": 3170928,
+      "like": 127158,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1T8STz6Ecx",
+      "cover": "http://i1.hdslb.com/bfs/archive/56bc20f0419af80c94530e99bb469e2612d5a7c9.jpg"
+    },
+    {
+      "title": "TES.369断开链接",
+      "author": "滔搏电子竞技俱乐部",
+      "view": 489530,
+      "like": 17821,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1oCSjzDEV5",
+      "cover": "http://i2.hdslb.com/bfs/archive/aa87ba0c9fc22f51e681a8f432a875a5d1dacc45.jpg"
+    },
+    {
+      "title": "大夫，我有病。",
+      "author": "小余皮得一",
+      "view": 528321,
+      "like": 27026,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1w7SMzBEk1",
+      "cover": "http://i1.hdslb.com/bfs/archive/9efd829b5cbc5c511758bfa0b3fd80833cec1dab.jpg"
     },
     {
       "title": "当搜打撤遇上无畏契约手游，会发生什么？",
       "author": "土豆味小哲",
-      "view": 183558,
-      "like": 49242,
+      "view": 306602,
+      "like": 69875,
       "cat": "单机游戏",
       "link": "https://www.bilibili.com/video/BV1BBSAzmEQA",
       "cover": "http://i1.hdslb.com/bfs/archive/4cedd0765f75c49927815fa624fac91303c71000.jpg"
     },
     {
+      "title": "做题王，怎么听到时间的声音",
+      "author": "泽央zeyang",
+      "view": 1132506,
+      "like": 87436,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1gJSTz7Ez4",
+      "cover": "http://i2.hdslb.com/bfs/archive/1404b1da79a8bb76d981846c73e9fbb8f32ff7cd.jpg"
+    },
+    {
+      "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
+      "author": "食贫道",
+      "view": 455573,
+      "like": 27305,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1gMSGzFEBP",
+      "cover": "http://i2.hdslb.com/bfs/archive/dc495b4bc27b632234ea8c7e8244c39362231e7c.jpg"
+    },
+    {
       "title": "什么叫你拉着法国大使拍了个《大东北》？",
       "author": "法兰西小欣欣",
-      "view": 284996,
-      "like": 35551,
+      "view": 663299,
+      "like": 77406,
       "cat": "人文历史",
       "link": "https://www.bilibili.com/video/BV15eSMzdEfh",
       "cover": "http://i2.hdslb.com/bfs/archive/277f41383290fe936f89da13f17c7489d950eddc.jpg"
     },
     {
-      "title": "这里是天堂吗",
-      "author": "杨齐家_",
-      "view": 693531,
-      "like": 48113,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1bxSTzGE4n",
-      "cover": "http://i2.hdslb.com/bfs/archive/00d844f73d8885f3c6a905a9fd5e0d52566bf2c9.jpg"
-    },
-    {
-      "title": "【原神】女皇变成两个了？！",
-      "author": "嘻嘻nja",
-      "view": 1088996,
-      "like": 102286,
-      "cat": "同人·手书",
-      "link": "https://www.bilibili.com/video/BV1o1Sxz3EwF",
-      "cover": "http://i0.hdslb.com/bfs/archive/9e10c071697965409657669a60861d99f0d4a802.jpg"
-    },
-    {
-      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
-      "author": "老飞宇66",
-      "view": 610653,
-      "like": 85862,
-      "cat": "网络游戏",
-      "link": "https://www.bilibili.com/video/BV11PUXzcESH",
-      "cover": "http://i1.hdslb.com/bfs/archive/48a237ff1b6f51b4928398e6426d2a146c912227.jpg"
-    },
-    {
-      "title": "树 ？！",
-      "author": "这是烟树嘞",
-      "view": 1643111,
-      "like": 145976,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1ayUSzKE1b",
-      "cover": "http://i2.hdslb.com/bfs/archive/7214bd6c63efb1a2647dc1b7b9568c1534d181ec.jpg"
-    },
-    {
-      "title": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！",
-      "author": "唱唱反调呗",
-      "view": 351501,
-      "like": 13090,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1CrS3zmE94",
-      "cover": "http://i1.hdslb.com/bfs/archive/afcfb75bc9ee8c9318f55e5efbfaa618810f1f28.jpg"
-    },
-    {
-      "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
-      "author": "作弊者无夕",
-      "view": 1069450,
-      "like": 23760,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1MzSsz4EbM",
-      "cover": "http://i0.hdslb.com/bfs/archive/b6638667b8d53b2c25fe7405fb690c6dcbef17f9.jpg"
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "author": "影视飓风",
+      "view": 1949663,
+      "like": 157449,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1knSMzvEic",
+      "cover": "http://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg"
     }
   ],
   "weibo": [

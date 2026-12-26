@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-26T03:15:27.228Z",
+  "updated": "2026-12-26T11:10:48.236Z",
   "cities": {
     "重庆": {
       "name": "重庆",
-      "wind": 5.5,
-      "gust": 18,
+      "wind": 3.8,
+      "gust": 7.6,
       "rain": 0,
-      "hum": 59,
-      "temp": 8.4
+      "hum": 69,
+      "temp": 8.8
     },
     "宜昌": {
       "name": "宜昌",
-      "wind": 5.6,
-      "gust": 19.1,
+      "wind": 0.9,
+      "gust": 6.5,
       "rain": 0,
-      "hum": 35,
-      "temp": 4.8
+      "hum": 67,
+      "temp": 3
     },
     "武汉": {
       "name": "武汉",
-      "wind": 10.4,
-      "gust": 27.7,
+      "wind": 2.4,
+      "gust": 5,
       "rain": 0,
-      "hum": 30,
-      "temp": 2.5
+      "hum": 53,
+      "temp": 2.2
     },
     "城陵矶": {
       "name": "城陵矶",
-      "wind": 15.1,
-      "gust": 20.2,
+      "wind": 8.1,
+      "gust": 13.7,
       "rain": 0,
-      "hum": 41,
-      "temp": 4
+      "hum": 51,
+      "temp": 4.4
     },
     "九江": {
       "name": "九江",
-      "wind": 3.5,
-      "gust": 15.8,
+      "wind": 12.6,
+      "gust": 34.6,
       "rain": 0,
-      "hum": 44,
-      "temp": 3.5
+      "hum": 47,
+      "temp": 2.8
     },
     "南京": {
       "name": "南京",
-      "wind": 9,
-      "gust": 25.2,
+      "wind": 5.1,
+      "gust": 11.2,
       "rain": 0,
-      "hum": 40,
-      "temp": -0.3
+      "hum": 52,
+      "temp": -1.2
     },
     "南通": {
       "name": "南通",
-      "wind": 18.7,
-      "gust": 39.2,
+      "wind": 16,
+      "gust": 29.9,
       "rain": 0,
       "hum": 49,
-      "temp": -1
+      "temp": -0.9
     },
     "上海": {
       "name": "上海",
-      "wind": 13.9,
-      "gust": 36.4,
+      "wind": 10.7,
+      "gust": 22.7,
       "rain": 0,
-      "hum": 46,
-      "temp": 1
+      "hum": 44,
+      "temp": -1.8
     }
   }
 }
