@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 11:06:37 +08:00",
+  "generated_at": "2026-12-28 21:32:21 +08:00",
   "date": "2026-12-28",
   "weekday": "周一",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "不努力就只能听到别人的好消息。",
-      "from": "佚名 · 《网易云音乐热评》"
+      "text": "用什么来爱，用什么方式，用什么去对待。",
+      "from": "《精卫(史诗版)》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
+      "title": "《医闹失败》",
+      "author": "伤心欲茄222",
+      "view": 682834,
+      "like": 77382,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "cover": "http://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg"
+    },
+    {
+      "title": "高市早苗这下玩大了",
+      "author": "燕三嘤嘤嘤",
+      "view": 1022888,
+      "like": 41921,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV17B2jz5EYC",
+      "cover": "http://i2.hdslb.com/bfs/archive/103f1f0046a3a15180ff88e69b04602bbe2a005f.jpg"
+    },
+    {
       "title": "复联5这么拍！影院炸了我都夸它响！",
       "author": "特效小哥studio",
-      "view": 1430261,
-      "like": 94565,
+      "view": 3228479,
+      "like": 218952,
       "cat": "日常",
       "link": "https://www.bilibili.com/video/BV1qo2LzGE4X",
       "cover": "http://i1.hdslb.com/bfs/archive/ec9087e314b52121443dfc3b7501b2597a2ad704.jpg"
     },
     {
-      "title": "贝利亚奥特曼：第一集",
-      "author": "ZK旅丘",
-      "view": 497270,
-      "like": 44180,
-      "cat": "特摄",
-      "link": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-      "cover": "http://i2.hdslb.com/bfs/archive/cecdc7b5b99ad9a759cb4d7a45f10f6a1cee5d73.jpg"
-    },
-    {
-      "title": "千万人看过的动画短片《一对儿》，拉片视频",
-      "author": "编导昊",
-      "view": 676664,
-      "like": 53165,
-      "cat": "野生动物",
-      "link": "https://www.bilibili.com/video/BV1fvU6znEGX",
-      "cover": "http://i1.hdslb.com/bfs/archive/bf9dd9ae998c3cebd421bf92e6ad5c4bf758a04c.jpg"
-    },
-    {
-      "title": "【纪录片】守护大三巴 01 共处之城",
-      "author": "哔哩哔哩纪录片",
-      "view": 4522142,
-      "like": 12573,
-      "cat": "社会·美食·旅行",
-      "link": "https://www.bilibili.com/video/BV1pUSVzDEwa",
-      "cover": "http://i2.hdslb.com/bfs/archive/53e18aae2003bd6ef3997bf857f511df44d0becd.jpg"
-    },
-    {
-      "title": "普通人防呆指南",
-      "author": "波比-大学观察",
-      "view": 1617453,
-      "like": 187645,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV13RSjz5EmB",
-      "cover": "http://i1.hdslb.com/bfs/archive/4e3ef8e3485f87dc048d7960fb5af97c7154d50d.jpg"
-    },
-    {
-      "title": "鲸 叫 合 集 1-11",
-      "author": "小诚xcheng",
-      "view": 850303,
-      "like": 99067,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1ZX2VzTEEf",
-      "cover": "http://i0.hdslb.com/bfs/archive/7dfb33eef6bfef7e8a2609b4f596d02ccbab2751.jpg"
-    },
-    {
-      "title": "送的4个小弟，开局就被我整死了2个【剑与王国】",
-      "author": "磊哥游戏",
-      "view": 93886,
-      "like": 15734,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1uQ25zoEC6",
-      "cover": "http://i2.hdslb.com/bfs/archive/1ec7f247352d0488a7251c16b63e7a27f748f6bc.jpg"
-    },
-    {
-      "title": "一口气了解2026全球经济",
-      "author": "小Lin说",
-      "view": 634835,
-      "like": 44667,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-      "cover": "http://i1.hdslb.com/bfs/archive/5e53227f593175709eb3ca4b37d256ad1d66e5e6.jpg"
-    },
-    {
       "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
       "author": "李维刚的日常",
-      "view": 546667,
-      "like": 31264,
+      "view": 1300171,
+      "like": 68971,
       "cat": "美食侦探",
       "link": "https://www.bilibili.com/video/BV1512jzzEEQ",
       "cover": "http://i1.hdslb.com/bfs/archive/a6dee0954ef0abdb3bddc6de6a8a01855047d80a.jpg"
     },
     {
-      "title": "【独家】牧神记 第115集 率性所行",
-      "author": "哔哩哔哩国创",
-      "view": 1797537,
-      "like": 23436,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1jCSjzQE1w",
-      "cover": "http://i2.hdslb.com/bfs/archive/dde225437d1ff33be381dd98e49db3e60d9c54ae.png"
-    },
-    {
-      "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
-      "author": "光影记-",
-      "view": 2033197,
-      "like": 81042,
-      "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV1s7SYzCE4V",
-      "cover": "http://i0.hdslb.com/bfs/archive/5fd7b5d9156d2ccb7cfb1030000d60be6df37ea5.jpg"
-    },
-    {
-      "title": "偷名状",
-      "author": "京西动画",
-      "view": 599373,
-      "like": 30844,
+      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+      "author": "ReeUsage",
+      "view": 296471,
+      "like": 31230,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1oj2LzzEXg",
-      "cover": "http://i0.hdslb.com/bfs/archive/60ace634eaace44c19fc252ac3ce30b7b94366d1.jpg"
+      "link": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+      "cover": "http://i1.hdslb.com/bfs/archive/12fdf8a6499d6d12504aa0609cabb49eab56a5bd.jpg"
     },
     {
-      "title": "【绝区零】「艾尔妲，一起玩游戏吧！」",
-      "author": "Syoyo-",
-      "view": 221205,
-      "like": 46982,
+      "title": "取代人类后，AI发明了高级AI，普通AI怎么办？",
+      "author": "苗七也",
+      "view": 343284,
+      "like": 38482,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1x92GzmE4A",
-      "cover": "http://i1.hdslb.com/bfs/archive/425338cd3a9570913fcf91bcd1982dd768b733a1.jpg"
+      "link": "https://www.bilibili.com/video/BV1ab2LzaEat",
+      "cover": "http://i0.hdslb.com/bfs/archive/75af29b8da51200d95e346883856a58bc477eb9f.jpg"
     },
     {
-      "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
-      "author": "椰椰笔",
-      "view": 259051,
-      "like": 26556,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1p42jzQEK7",
-      "cover": "http://i2.hdslb.com/bfs/archive/ce62624f58100fbdf5c642c6f8b04d62d64912fc.jpg"
+      "title": "鱼换万物。弄哥烧烤",
+      "author": "平常心钓鱼_",
+      "view": 248489,
+      "like": 26550,
+      "cat": "运动综合",
+      "link": "https://www.bilibili.com/video/BV1yt2EzfE9r",
+      "cover": "http://i1.hdslb.com/bfs/archive/5f7ba76730bf312d64fb85102137b46331a6940c.jpg"
     },
     {
-      "title": "2026最强收官爽文！从楚门的世界全身而退 复盘许飞的【鸿门宴】之旅",
-      "author": "珊瑚草丛",
-      "view": 289442,
-      "like": 21501,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1JNSnzPEHx",
-      "cover": "http://i1.hdslb.com/bfs/archive/d50bd2286faf62a9b18b80b06b8c101b62b04d80.jpg"
+      "title": "贝利亚奥特曼：第一集",
+      "author": "ZK旅丘",
+      "view": 1451338,
+      "like": 99275,
+      "cat": "特摄",
+      "link": "https://www.bilibili.com/video/BV1ct25z5Eo2",
+      "cover": "http://i2.hdslb.com/bfs/archive/cecdc7b5b99ad9a759cb4d7a45f10f6a1cee5d73.jpg"
     },
     {
-      "title": "这些高端食材为啥满大街都是？背后有你不知道的农业逻辑！【主播说三农】",
-      "author": "央视农业",
-      "view": 1002063,
-      "like": 71259,
+      "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
+      "author": "HOPICO",
+      "view": 90610,
+      "like": 12514,
+      "cat": "乐评盘点",
+      "link": "https://www.bilibili.com/video/BV1zs1fzFEyT",
+      "cover": "http://i0.hdslb.com/bfs/archive/36a17258e9be00c4e18aa4a85788790d06e0ec82.jpg"
+    },
+    {
+      "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
+      "author": "迷影社",
+      "view": 254009,
+      "like": 596,
+      "cat": "海外剧",
+      "link": "https://www.bilibili.com/video/BV18ZUkz5Eth",
+      "cover": "http://i1.hdslb.com/bfs/archive/0c402afb8c3a47f403925de76da69fc7f2c3a2ea.jpg"
+    },
+    {
+      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "author": "绝区零",
+      "view": 832341,
+      "like": 92385,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1mDSJzCE8c",
-      "cover": "http://i0.hdslb.com/bfs/archive/15851d4d6fe5654fa09d1251fd35b2359e6d4572.jpg"
+      "link": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+      "cover": "http://i1.hdslb.com/bfs/archive/44791e2500077526d71fd521274cace34b3df489.jpg"
     },
     {
       "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
       "author": "斯改",
-      "view": 117008,
-      "like": 8809,
+      "view": 404758,
+      "like": 26044,
       "cat": "手机游戏",
       "link": "https://www.bilibili.com/video/BV1qc2Ez7E53",
       "cover": "http://i2.hdslb.com/bfs/archive/755b8886cbacff53ae79f61c82629d83afc1d778.jpg"
     },
     {
-      "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
-      "author": "暴风城老鼠",
-      "view": 1455310,
-      "like": 136164,
-      "cat": "特摄",
-      "link": "https://www.bilibili.com/video/BV1NpSGzSENj",
-      "cover": "http://i1.hdslb.com/bfs/archive/a6c6fd878419d9f468c24edb851c71aaa70bc239.jpg"
+      "title": "10元到1000元！在中国到底能吃什么样自助餐？",
+      "author": "HOLA小测佬",
+      "view": 4702859,
+      "like": 140850,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV12jSYz5Eis",
+      "cover": "http://i2.hdslb.com/bfs/archive/99bbb418c5330b6f7e2f21138661fc0f7fcc7bea.jpg"
     },
     {
-      "title": "熬过最窒息的部分就是爽文大结局！《后会友期》大结局解说",
-      "author": "开心嘴炮",
-      "view": 364478,
-      "like": 21734,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1ebSLzVET7",
-      "cover": "http://i2.hdslb.com/bfs/archive/0c229bc3673acf69f192a0ccc381aaf0060e972f.jpg"
+      "title": "隋坡的年度top10？！",
+      "author": "特厨隋坡",
+      "view": 467501,
+      "like": 50494,
+      "cat": "美食侦探",
+      "link": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+      "cover": "http://i0.hdslb.com/bfs/archive/abe82e740099a0378e55a840c295311cbce49efa.jpg"
     },
     {
-      "title": "《鸣潮》过场动画 | 旧日的黄昏",
-      "author": "鸣潮",
-      "view": 267220,
-      "like": 36904,
+      "title": "一口气了解2026全球经济",
+      "author": "小Lin说",
+      "view": 1059596,
+      "like": 66358,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1sdSJzgEy1",
-      "cover": "http://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg"
+      "link": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
+      "cover": "http://i1.hdslb.com/bfs/archive/5e53227f593175709eb3ca4b37d256ad1d66e5e6.jpg"
+    },
+    {
+      "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
+      "author": "椰椰笔",
+      "view": 815426,
+      "like": 71979,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1p42jzQEK7",
+      "cover": "http://i2.hdslb.com/bfs/archive/ce62624f58100fbdf5c642c6f8b04d62d64912fc.jpg"
+    },
+    {
+      "title": "番外篇：Lucius",
+      "author": "Foyege弗曳哥",
+      "view": 152875,
+      "like": 23382,
+      "cat": "财经商业",
+      "link": "https://www.bilibili.com/video/BV1B11ZzoErR",
+      "cover": "http://i1.hdslb.com/bfs/archive/b350da9c1f4dabc1f085dd454d1a83b9de2fc88b.jpg"
+    },
+    {
+      "title": "普通人防呆指南",
+      "author": "波比-大学观察",
+      "view": 2166067,
+      "like": 260066,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV13RSjz5EmB",
+      "cover": "http://i1.hdslb.com/bfs/archive/4e3ef8e3485f87dc048d7960fb5af97c7154d50d.jpg"
+    },
+    {
+      "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "author": "麻薯波比呀",
+      "view": 209524,
+      "like": 23458,
+      "cat": "社科·法律·心理",
+      "link": "https://www.bilibili.com/video/BV17y1ZztEJF",
+      "cover": "http://i1.hdslb.com/bfs/archive/31c8272bd0dcc829dc7040514850862c78a06780.jpg"
+    },
+    {
+      "title": "【你尽管转生，真人】",
+      "author": "客秋生",
+      "view": 367567,
+      "like": 27383,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1L22Ez2E56",
+      "cover": "http://i0.hdslb.com/bfs/archive/98ee792bc2554b6e68d118e7843ad6616079e4e8.jpg"
     }
   ],
   "weibo": [
