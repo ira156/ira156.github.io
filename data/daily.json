@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 12:48:48 +08:00",
+  "generated_at": "2026-12-29 20:54:33 +08:00",
   "date": "2026-12-29",
   "weekday": "周二",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "即使想放弃，也没法放弃最想要的东西，这就是人",
-      "from": "雨宫优子的哥哥 · 《悠久之翼》"
+      "text": "军人天生就舍弃了战斗的意义！",
+      "from": "格拉汉姆 · 《机动战士高达00》"
     },
     "angles": [
       {
@@ -435,181 +435,181 @@
   },
   "bilibili": [
     {
-      "title": "Молчание",
-      "author": "没劲做饭",
-      "view": 865265,
-      "like": 148261,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV16J1fzYEg1",
-      "cover": "http://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg"
-    },
-    {
-      "title": "我把千问大小姐做到了MC里",
-      "author": "老丹Daniel",
-      "view": 1098024,
-      "like": 100813,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
-      "cover": "http://i1.hdslb.com/bfs/archive/e7f3e6c7832bc0d6f582e208b4c5438fc63d7ef4.jpg"
-    },
-    {
-      "title": "假如耄耋每次哈气智力翻倍",
-      "author": "百年基米_Official",
-      "view": 601537,
-      "like": 29916,
-      "cat": "设计·创意",
-      "link": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
-      "cover": "http://i0.hdslb.com/bfs/archive/f15ffd7d70508e84fc75be444e8d4c060d06ab52.jpg"
-    },
-    {
-      "title": "《██████：████》——哀莫西什",
-      "author": "鸣潮",
-      "view": 391159,
-      "like": 42553,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV16e2Nz7EDm",
-      "cover": "http://i2.hdslb.com/bfs/archive/da22755a25549892c432ea0798bb469c91032a9c.jpg"
-    },
-    {
-      "title": "《动物迷惑行为大赏336》",
-      "author": "龙馍馍",
-      "view": 968652,
-      "like": 79934,
-      "cat": "动物二创",
-      "link": "https://www.bilibili.com/video/BV1E62EzDE83",
-      "cover": "http://i2.hdslb.com/bfs/archive/9f222704c6cc7d12852e9d411ef519a6d538cb3f.jpg"
-    },
-    {
-      "title": "这公司没了我可怎么办呐",
-      "author": "不凉少年派",
-      "view": 1229057,
-      "like": 167654,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1X827zBE2o",
-      "cover": "http://i0.hdslb.com/bfs/archive/c5cf398e130312a866f68e52b15ae4064df2f300.jpg"
-    },
-    {
-      "title": "利维坦：一场跨越十四年的深海重逢",
-      "author": "-小大象-",
-      "view": 1430337,
-      "like": 77583,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1vr25zeEBR",
-      "cover": "http://i0.hdslb.com/bfs/archive/67baba028d30b5b1191706d47ac5a102aee6d736.jpg"
-    },
-    {
-      "title": "100亿VS调动全球资源，你选哪个？",
-      "author": "迷茫的小王吖",
-      "view": 915112,
-      "like": 68901,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1dtS7zDETu",
-      "cover": "http://i0.hdslb.com/bfs/archive/96639f1d9c25f572a185a86f5a1009adc83dcf2b.jpg"
-    },
-    {
-      "title": "《小猴儿今天也想当一回齐天大圣》",
-      "author": "aaaaaaaud",
-      "view": 420070,
-      "like": 56519,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1iP2EzLELm",
-      "cover": "http://i0.hdslb.com/bfs/archive/d5aa7e65cc39b16fb42aab39202cdf3fdd927767.jpg"
-    },
-    {
-      "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
-      "author": "迷影社",
-      "view": 275133,
-      "like": 667,
-      "cat": "海外剧",
-      "link": "https://www.bilibili.com/video/BV18ZUkz5Eth",
-      "cover": "http://i1.hdslb.com/bfs/archive/0c402afb8c3a47f403925de76da69fc7f2c3a2ea.jpg"
-    },
-    {
-      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
-      "author": "苏星河牛通",
-      "view": 328166,
-      "like": 27683,
-      "cat": "数码",
-      "link": "https://www.bilibili.com/video/BV1b42FzmEsU",
-      "cover": "http://i1.hdslb.com/bfs/archive/21cbfa33ef6078e9ca5c677dceec563794a02509.jpg"
-    },
-    {
-      "title": "槟榔区域禁售！大果TV末日将至，没吃的赶紧戒！【神奇组织22】",
-      "author": "喵喵即正义",
-      "view": 744281,
-      "like": 43381,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1Ho1oz8EVR",
-      "cover": "http://i2.hdslb.com/bfs/archive/b81828f26ea2cbf4b7d8ebdc276c197132f68ee0.jpg"
-    },
-    {
-      "title": "《医闹失败》",
-      "author": "伤心欲茄222",
-      "view": 1860589,
-      "like": 165360,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
-      "cover": "http://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg"
-    },
-    {
-      "title": "抽象新闻：12月人类迷惑行为大赏（中）",
-      "author": "我是M菌",
-      "view": 547205,
-      "like": 33094,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1pe1ZzNE7b",
-      "cover": "http://i2.hdslb.com/bfs/archive/e266b885c6fb36ee678f72533a0aa95f32c470b0.jpg"
-    },
-    {
-      "title": "致 成 为 神 人 的 你",
-      "author": "小饼没有大问题",
-      "view": 216438,
-      "like": 37628,
-      "cat": "音乐综合",
-      "link": "https://www.bilibili.com/video/BV11u1fzgE7j",
-      "cover": "http://i0.hdslb.com/bfs/archive/e36b60cf74ca5f126cf53258acc9d5f8af4864ca.jpg"
-    },
-    {
-      "title": "假如孔乙己是2026年的程序员",
-      "author": "DdyIsThinking",
-      "view": 279605,
-      "like": 30940,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1Xa27zTEh9",
-      "cover": "http://i2.hdslb.com/bfs/archive/903beb5d7372d466a74fd64c878af86db52d15b2.jpg"
-    },
-    {
       "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
       "author": "原神",
-      "view": 244884,
-      "like": 52708,
+      "view": 1239530,
+      "like": 171804,
       "cat": "手机游戏",
       "link": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
       "cover": "http://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg"
     },
     {
-      "title": "我做了一副号令万物的眼镜",
-      "author": "小狮日记",
-      "view": 425229,
-      "like": 24476,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1NZ25zXEBE",
-      "cover": "http://i0.hdslb.com/bfs/archive/291d13c75f8b2b8fce6c7cd61adcc1a413533635.jpg"
+      "title": "Молчание",
+      "author": "没劲做饭",
+      "view": 1681055,
+      "like": 274887,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV16J1fzYEg1",
+      "cover": "http://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg"
     },
     {
-      "title": "给你无限枚游戏币，你能把这台推币机推空吗？【B站AI创造公开赛】",
-      "author": "会飞的脆薯条",
-      "view": 565869,
-      "like": 32590,
+      "title": "有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！",
+      "author": "大祥哥来了",
+      "view": 1771789,
+      "like": 66079,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV19oSEzSEM2",
+      "cover": "http://i0.hdslb.com/bfs/archive/bd59b205af835acb6d9c96a15079cec4f420590f.jpg"
+    },
+    {
+      "title": "《蓝色星原：旅谣》｜冬季特别 PV",
+      "author": "蓝色星原旅谣",
+      "view": 506736,
+      "like": 18588,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV18P2czpEvT",
+      "cover": "http://i2.hdslb.com/bfs/archive/2f0b1b1391653b64d5a98dc71796059814125351.jpg"
+    },
+    {
+      "title": "利维坦：一场跨越十四年的深海重逢",
+      "author": "-小大象-",
+      "view": 2263044,
+      "like": 125372,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1vr25zeEBR",
+      "cover": "http://i0.hdslb.com/bfs/archive/67baba028d30b5b1191706d47ac5a102aee6d736.jpg"
+    },
+    {
+      "title": "假如耄耋每次哈气智力翻倍",
+      "author": "百年基米_Official",
+      "view": 1243595,
+      "like": 72360,
+      "cat": "设计·创意",
+      "link": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
+      "cover": "http://i0.hdslb.com/bfs/archive/f15ffd7d70508e84fc75be444e8d4c060d06ab52.jpg"
+    },
+    {
+      "title": "2026,你会如何描述这一年？",
+      "author": "百万剪辑狮",
+      "view": 226334,
+      "like": 32917,
+      "cat": "竞技体育",
+      "link": "https://www.bilibili.com/video/BV1cv1ZzeER8",
+      "cover": "http://i1.hdslb.com/bfs/archive/6e047905f1d051332830ae18f1a954b0ed081d6b.jpg"
+    },
+    {
+      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
+      "author": "苏星河牛通",
+      "view": 711280,
+      "like": 58118,
+      "cat": "数码",
+      "link": "https://www.bilibili.com/video/BV1b42FzmEsU",
+      "cover": "http://i1.hdslb.com/bfs/archive/21cbfa33ef6078e9ca5c677dceec563794a02509.jpg"
+    },
+    {
+      "title": "老实拍卖 很枯燥吧",
+      "author": "仓鼠想要变成球",
+      "view": 460373,
+      "like": 83259,
+      "cat": "同人·手书",
+      "link": "https://www.bilibili.com/video/BV1ST2czJELz",
+      "cover": "http://i1.hdslb.com/bfs/archive/e34df5a90e4d3282e8578c158d4857332b3a16b8.jpg"
+    },
+    {
+      "title": "我把千问大小姐做到了MC里",
+      "author": "老丹Daniel",
+      "view": 2098736,
+      "like": 134727,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV18G2jzwEEb",
-      "cover": "http://i1.hdslb.com/bfs/archive/befee568f80e4bb6bead7ef9f36bb4a77da9567b.jpg"
+      "link": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+      "cover": "http://i1.hdslb.com/bfs/archive/e7f3e6c7832bc0d6f582e208b4c5438fc63d7ef4.jpg"
+    },
+    {
+      "title": "爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？",
+      "author": "咸鱼堡的医药海滩",
+      "view": 664739,
+      "like": 11529,
+      "cat": "财经商业",
+      "link": "https://www.bilibili.com/video/BV1qb1fz4EvQ",
+      "cover": "http://i2.hdslb.com/bfs/archive/2774100ebc46da09ad947ca5168bdb9ebfcc461e.jpg"
+    },
+    {
+      "title": "我是王八",
+      "author": "Z贤者",
+      "view": 697670,
+      "like": 38563,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1DP2czHE3V",
+      "cover": "http://i0.hdslb.com/bfs/archive/a6adf93f70855ed527a3ef7aa2274216beed04de.jpg"
+    },
+    {
+      "title": "《医闹失败》",
+      "author": "伤心欲茄222",
+      "view": 2613517,
+      "like": 224018,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "cover": "http://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg"
+    },
+    {
+      "title": "假如孔乙己是2026年的程序员",
+      "author": "DdyIsThinking",
+      "view": 547015,
+      "like": 63664,
+      "cat": "校园学习",
+      "link": "https://www.bilibili.com/video/BV1Xa27zTEh9",
+      "cover": "http://i2.hdslb.com/bfs/archive/903beb5d7372d466a74fd64c878af86db52d15b2.jpg"
+    },
+    {
+      "title": "童年国漫大乱斗【年度动画巡礼】",
+      "author": "AI小王子Jay",
+      "view": 312167,
+      "like": 42342,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1Es1fzcEb7",
+      "cover": "http://i2.hdslb.com/bfs/archive/c58ec3b1c30eb06f4c72247eee8ad6b27f3bac07.jpg"
+    },
+    {
+      "title": "《万家一巷》第四回 ｜就送到门口",
+      "author": "令狐本狐ovo",
+      "view": 839722,
+      "like": 38179,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1Ev2jzjEkb",
+      "cover": "http://i0.hdslb.com/bfs/archive/0cca37663a08485d84c50ae56564b427b757e14a.jpg"
+    },
+    {
+      "title": "今天体验：天天喊你大哥的小弟是你未来的岳父",
+      "author": "赛博司命-",
+      "view": 569438,
+      "like": 34609,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV11E25zJEsA",
+      "cover": "http://i1.hdslb.com/bfs/archive/b073166281a90c26e5bae7d5d00ec443e16ac3ce.jpg"
+    },
+    {
+      "title": "一个人去沈阳搓澡，再战洗浴文化～",
+      "author": "-欣小萌-",
+      "view": 123856,
+      "like": 17615,
+      "cat": "出行",
+      "link": "https://www.bilibili.com/video/BV1Ky2Kz8EAf",
+      "cover": "http://i2.hdslb.com/bfs/archive/9637b53891a325ddf42119e03a7da069d4b03891.jpg"
+    },
+    {
+      "title": "影视飓风2026相机颁奖！",
+      "author": "影视飓风",
+      "view": 221277,
+      "like": 23135,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1DG2NzaECJ",
+      "cover": "http://i1.hdslb.com/bfs/archive/c2e2372ed053fd60524852f8d8f54a8a748c3826.jpg"
     },
     {
       "title": "灭霸，你无法回去，也没人会再叫你扎啤",
       "author": "ReeUsage",
-      "view": 672986,
-      "like": 73237,
+      "view": 943384,
+      "like": 99696,
       "cat": "日常",
       "link": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
       "cover": "http://i1.hdslb.com/bfs/archive/12fdf8a6499d6d12504aa0609cabb49eab56a5bd.jpg"
