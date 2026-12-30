@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 02:58:19 +08:00",
+  "generated_at": "2026-12-30 11:39:00 +08:00",
   "date": "2026-12-30",
   "weekday": "周三",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "痛苦犹如一艘船，欲望是指南针。",
-      "from": "《暗黑》"
+      "text": "宽肩窄腰大长腿，爱上真源不后悔。",
+      "from": "《网络》"
     },
     "angles": [
       {
@@ -435,64 +435,127 @@
   },
   "bilibili": [
     {
-      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG",
+      "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
       "author": "明日方舟终末地",
-      "view": 765989,
-      "like": 37585,
+      "view": 480459,
+      "like": 68312,
       "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1wD2KzxEMY",
-      "cover": "http://i2.hdslb.com/bfs/archive/30c101d314bef06a6c11f004e3e4acd6147e12a7.jpg"
+      "link": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
+      "cover": "http://i0.hdslb.com/bfs/archive/1e2b291eb9c2af087d91e996f9633d98572c17ee.jpg"
     },
     {
-      "title": "Молчание",
-      "author": "没劲做饭",
-      "view": 2129555,
-      "like": 349484,
+      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
+      "author": "瞎通不设计了",
+      "view": 235519,
+      "like": 15550,
+      "cat": "家居房产",
+      "link": "https://www.bilibili.com/video/BV1AQ2MzYESY",
+      "cover": "http://i0.hdslb.com/bfs/archive/22eb66b05119c221641aae2d74796817305e8912.jpg"
+    },
+    {
+      "title": "个人原创志怪动画《成仙》开番了",
+      "author": "夏等魅树",
+      "view": 526799,
+      "like": 30942,
       "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV16J1fzYEg1",
-      "cover": "http://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg"
-    },
-    {
-      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-      "author": "原神",
-      "view": 1602342,
-      "like": 214447,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-      "cover": "http://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg"
+      "link": "https://www.bilibili.com/video/BV1je2WzcEtq",
+      "cover": "http://i1.hdslb.com/bfs/archive/5dbed569ab84ba081f28bef66bcdf3b795c198c0.jpg"
     },
     {
       "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
       "author": "六神磊磊",
-      "view": 452919,
-      "like": 25437,
+      "view": 849159,
+      "like": 41104,
       "cat": "人文历史",
       "link": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
       "cover": "http://i2.hdslb.com/bfs/archive/2cfd00d4b9e7bd8626cbe81f1a50284b487fe228.jpg"
     },
     {
-      "title": "利维坦：一场跨越十四年的深海重逢",
-      "author": "-小大象-",
-      "view": 2736397,
-      "like": 150998,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1vr25zeEBR",
-      "cover": "http://i0.hdslb.com/bfs/archive/67baba028d30b5b1191706d47ac5a102aee6d736.jpg"
+      "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+      "author": "卡曼来福",
+      "view": 226697,
+      "like": 20951,
+      "cat": "原创音乐",
+      "link": "https://www.bilibili.com/video/BV1JU2wz3Exb",
+      "cover": "http://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg"
     },
     {
       "title": "2026,你会如何描述这一年？",
       "author": "百万剪辑狮",
-      "view": 425157,
-      "like": 58155,
+      "view": 556446,
+      "like": 72699,
       "cat": "竞技体育",
       "link": "https://www.bilibili.com/video/BV1cv1ZzeER8",
       "cover": "http://i1.hdslb.com/bfs/archive/6e047905f1d051332830ae18f1a954b0ed081d6b.jpg"
     },
     {
+      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "author": "Xavier_白昼",
+      "view": 713265,
+      "like": 100030,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+      "cover": "http://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg"
+    },
+    {
+      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG",
+      "author": "明日方舟终末地",
+      "view": 1088613,
+      "like": 45644,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1wD2KzxEMY",
+      "cover": "http://i2.hdslb.com/bfs/archive/30c101d314bef06a6c11f004e3e4acd6147e12a7.jpg"
+    },
+    {
+      "title": "真正的埃及人怎么看《替法老疼的人》",
+      "author": "埃及南希",
+      "view": 330652,
+      "like": 16615,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1jT2uzpEqU",
+      "cover": "http://i2.hdslb.com/bfs/archive/7fb491bcf7217799f0a5bf9a31ca903d6e6d95e2.jpg"
+    },
+    {
+      "title": "我是王八",
+      "author": "Z贤者",
+      "view": 1263878,
+      "like": 68374,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV1DP2czHE3V",
+      "cover": "http://i0.hdslb.com/bfs/archive/a6adf93f70855ed527a3ef7aa2274216beed04de.jpg"
+    },
+    {
+      "title": "新三国up锐评神探狄仁杰34：对付皇帝，我还是有心得的！",
+      "author": "吃蛋挞的折棒",
+      "view": 67879,
+      "like": 5845,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1mW2uz6Efo",
+      "cover": "http://i2.hdslb.com/bfs/archive/741058217d56386744b944a4a11c01ca00df44e8.jpg"
+    },
+    {
+      "title": "原来卡芙卡是这么捡到流萤的？！【崩铁二创】",
+      "author": "云浪_",
+      "view": 527741,
+      "like": 46250,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV1gE1ZzLEV5",
+      "cover": "http://i0.hdslb.com/bfs/archive/80407c1eef6aec6781f69bf92ca14ca047252508.jpg"
+    },
+    {
+      "title": "我把千问大小姐做到了MC里",
+      "author": "老丹Daniel",
+      "view": 2680396,
+      "like": 157776,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+      "cover": "http://i1.hdslb.com/bfs/archive/e7f3e6c7832bc0d6f582e208b4c5438fc63d7ef4.jpg"
+    },
+    {
       "title": "童年国漫大乱斗【年度动画巡礼】",
       "author": "AI小王子Jay",
-      "view": 526232,
-      "like": 69282,
+      "view": 648949,
+      "like": 84733,
       "cat": "综合",
       "link": "https://www.bilibili.com/video/BV1Es1fzcEb7",
       "cover": "http://i2.hdslb.com/bfs/archive/c58ec3b1c30eb06f4c72247eee8ad6b27f3bac07.jpg"
@@ -500,119 +563,56 @@
     {
       "title": "洛圣都七星大佬完美复刻游戏里的神级操作",
       "author": "争取最后的自由",
-      "view": 590960,
-      "like": 28984,
+      "view": 886917,
+      "like": 34011,
       "cat": "日常",
       "link": "https://www.bilibili.com/video/BV14b2pzyE9z",
       "cover": "http://i1.hdslb.com/bfs/archive/de54715ad7168054646ef093704292a0522ce60f.jpg"
     },
     {
-      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-      "author": "ReeUsage",
-      "view": 1103078,
-      "like": 116696,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-      "cover": "http://i1.hdslb.com/bfs/archive/12fdf8a6499d6d12504aa0609cabb49eab56a5bd.jpg"
+      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+      "author": "原神",
+      "view": 1870889,
+      "like": 230545,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
+      "cover": "http://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg"
+    },
+    {
+      "title": "小克我能分期吗",
+      "author": "冬冰",
+      "view": 536369,
+      "like": 33936,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1Bz2TzQEw2",
+      "cover": "http://i1.hdslb.com/bfs/archive/95fd0fdc3613844edc64c306e8e6310ac7312a78.jpg"
     },
     {
       "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
       "author": "苏星河牛通",
-      "view": 895675,
-      "like": 72496,
+      "view": 987001,
+      "like": 78771,
       "cat": "数码",
       "link": "https://www.bilibili.com/video/BV1b42FzmEsU",
       "cover": "http://i1.hdslb.com/bfs/archive/21cbfa33ef6078e9ca5c677dceec563794a02509.jpg"
     },
     {
-      "title": "《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目回顾",
-      "author": "明日方舟终末地",
-      "view": 275978,
-      "like": 23529,
-      "cat": "GMV",
-      "link": "https://www.bilibili.com/video/BV1Xa2MzjEvH",
-      "cover": "http://i0.hdslb.com/bfs/archive/2b04da3488dda208f54b1d0f53454a95a6244d7c.jpg"
-    },
-    {
-      "title": "假如孔乙己是2026年的程序员",
-      "author": "DdyIsThinking",
-      "view": 714389,
-      "like": 86944,
-      "cat": "校园学习",
-      "link": "https://www.bilibili.com/video/BV1Xa27zTEh9",
-      "cover": "http://i2.hdslb.com/bfs/archive/903beb5d7372d466a74fd64c878af86db52d15b2.jpg"
+      "title": "假如每个人身边都会出现一只怪物",
+      "author": "烟墨JIMOJI",
+      "view": 262993,
+      "like": 22264,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1tP2MzvELx",
+      "cover": "http://i0.hdslb.com/bfs/archive/7c05ee00304a040caf34ad5dfce29d7b5890140a.jpg"
     },
     {
       "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本PV",
       "author": "明日方舟终末地",
-      "view": 1558745,
-      "like": 50985,
+      "view": 1689037,
+      "like": 54285,
       "cat": "GMV",
       "link": "https://www.bilibili.com/video/BV1FZ2MzbE1B",
       "cover": "http://i0.hdslb.com/bfs/archive/b930c2863ac6ac9b37fe24f176cc5964d3a14d77.jpg"
-    },
-    {
-      "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
-      "author": "明日方舟终末地",
-      "view": 316026,
-      "like": 50705,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
-      "cover": "http://i0.hdslb.com/bfs/archive/1e2b291eb9c2af087d91e996f9633d98572c17ee.jpg"
-    },
-    {
-      "title": "我是王八",
-      "author": "Z贤者",
-      "view": 1000979,
-      "like": 56531,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1DP2czHE3V",
-      "cover": "http://i0.hdslb.com/bfs/archive/a6adf93f70855ed527a3ef7aa2274216beed04de.jpg"
-    },
-    {
-      "title": "影视飓风2026相机颁奖！",
-      "author": "影视飓风",
-      "view": 475324,
-      "like": 47986,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1DG2NzaECJ",
-      "cover": "http://i1.hdslb.com/bfs/archive/c2e2372ed053fd60524852f8d8f54a8a748c3826.jpg"
-    },
-    {
-      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
-      "author": "Xavier_白昼",
-      "view": 443419,
-      "like": 68032,
-      "cat": "小剧场",
-      "link": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
-      "cover": "http://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg"
-    },
-    {
-      "title": "暖心小故事..",
-      "author": "鲨鱼酱Oo",
-      "view": 419081,
-      "like": 46942,
-      "cat": "MMD·3D",
-      "link": "https://www.bilibili.com/video/BV1j9UUz3Ed2",
-      "cover": "http://i1.hdslb.com/bfs/archive/a18d0f51eb573e66acb44612a7cb059efdd9db42.jpg"
-    },
-    {
-      "title": "我能做的虽然有限但这个世界上 还有千千万万个我",
-      "author": "一条蛆的使命",
-      "view": 490005,
-      "like": 70452,
-      "cat": "亲子",
-      "link": "https://www.bilibili.com/video/BV1t82Fz1EEY",
-      "cover": "http://i2.hdslb.com/bfs/archive/fde92eb8c1df5346141e80fc6b8926984067c25d.jpg"
-    },
-    {
-      "title": "原来卡芙卡是这么捡到流萤的？！【崩铁二创】",
-      "author": "云浪_",
-      "view": 293654,
-      "like": 30543,
-      "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV1gE1ZzLEV5",
-      "cover": "http://i0.hdslb.com/bfs/archive/80407c1eef6aec6781f69bf92ca14ca047252508.jpg"
     }
   ],
   "weibo": [
