@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 20:35:31 +08:00",
-  "date": "2026-12-31",
-  "weekday": "周四",
+  "generated_at": "2027-01-01 02:54:43 +08:00",
+  "date": "2027-01-01",
+  "weekday": "周五",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
   "xiaohongshu": [
     {
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "若以色见我，以音声求我，是人行邪道，不能见如来。",
-      "from": "鸠摩罗什 · 《金刚经》"
+      "text": "渔舟唱晚，响穷彭蠡之滨；雁阵惊寒，声断衡阳之浦。",
+      "from": "王勃 · 《滕王阁序》"
     },
     "angles": [
       {
@@ -435,19 +435,28 @@
   },
   "bilibili": [
     {
-      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
-      "author": "星可_xike",
-      "view": 1699784,
-      "like": 90341,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1s52gziE71",
-      "cover": "http://i0.hdslb.com/bfs/archive/1219953b4cc38b422065ce361d2a9313799af70e.jpg"
+      "title": "“出生那年，我80岁”——《如果人生反着过》",
+      "author": "纽毕斯",
+      "view": 1181593,
+      "like": 65714,
+      "cat": "人力VOCALOID",
+      "link": "https://www.bilibili.com/video/BV1rv2rzpEYd",
+      "cover": "http://i1.hdslb.com/bfs/archive/0c65b343d3469c3daac0ce20ea6359ff26b1fb98.jpg"
+    },
+    {
+      "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
+      "author": "BLG电子竞技俱乐部",
+      "view": 369702,
+      "like": 7224,
+      "cat": "综艺",
+      "link": "https://www.bilibili.com/video/BV1Af2yzeEkc",
+      "cover": "http://i2.hdslb.com/bfs/archive/849f7f5b0009cbb25ee81b1cacf0e1adadeca43c.jpg"
     },
     {
       "title": "《猫咪代码详解》",
       "author": "龙馍馍",
-      "view": 1397075,
-      "like": 99389,
+      "view": 2779001,
+      "like": 192680,
       "cat": "动物二创",
       "link": "https://www.bilibili.com/video/BV1xV2yzNEgS",
       "cover": "http://i2.hdslb.com/bfs/archive/e5432e19dc3f0da272ea9ed956a288e6e8bbed6d.jpg"
@@ -455,164 +464,155 @@
     {
       "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
       "author": "哔哩哔哩国创",
-      "view": 557630,
-      "like": 5087,
+      "view": 696069,
+      "like": 6617,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
       "cover": "http://i2.hdslb.com/bfs/archive/a3e7f404ff653dbfae342da505bd6a82dddf1bf8.png"
     },
     {
-      "title": "《明日方舟：终末地》2.0版本实机展示",
-      "author": "明日方舟终末地",
-      "view": 171539,
-      "like": 18587,
-      "cat": "GMV",
-      "link": "https://www.bilibili.com/video/BV1FM21zbExA",
-      "cover": "http://i2.hdslb.com/bfs/archive/aa94cf7569ef6e99c6ab2ff42120fc5e1a3a3a39.jpg"
-    },
-    {
-      "title": "“出生那年，我80岁”——《如果人生反着过》",
-      "author": "纽毕斯",
-      "view": 527326,
-      "like": 27558,
-      "cat": "人力VOCALOID",
-      "link": "https://www.bilibili.com/video/BV1rv2rzpEYd",
-      "cover": "http://i1.hdslb.com/bfs/archive/0c65b343d3469c3daac0ce20ea6359ff26b1fb98.jpg"
-    },
-    {
-      "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
-      "author": "光影记-",
-      "view": 1028930,
-      "like": 41567,
-      "cat": "影视杂谈",
-      "link": "https://www.bilibili.com/video/BV1eX2CzUEUu",
-      "cover": "http://i0.hdslb.com/bfs/archive/6a6d667bd2f79eb6b8fcb6ee73a32b04de90dc6c.jpg"
-    },
-    {
-      "title": "地球其实是蛋糕做的",
-      "author": "拧不动啊真拧不动",
-      "view": 1780397,
-      "like": 87989,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1pJ2yzcEjX",
-      "cover": "http://i1.hdslb.com/bfs/archive/42a7a532856ee3f24abbef8c5db10c30bdbde395.jpg"
-    },
-    {
-      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
-      "author": "小王Albert",
-      "view": 562395,
-      "like": 55778,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1aK2UzxEdd",
-      "cover": "http://i2.hdslb.com/bfs/archive/0016ddfe37574e6aa7e68d7d18a053a35956265e.jpg"
-    },
-    {
-      "title": "[UT]在这个世界上，不是杀人，就是被杀！Opus5.6",
-      "author": "可爱归归",
-      "view": 632972,
-      "like": 87563,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1iy2TzEERg",
-      "cover": "http://i0.hdslb.com/bfs/archive/2621f6313ed2777a71c834b5c8b1e58f6cf8221c.jpg"
+      "title": "爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？",
+      "author": "咸鱼堡的医药海滩",
+      "view": 2385215,
+      "like": 23923,
+      "cat": "财经商业",
+      "link": "https://www.bilibili.com/video/BV1qb1fz4EvQ",
+      "cover": "http://i2.hdslb.com/bfs/archive/2774100ebc46da09ad947ca5168bdb9ebfcc461e.jpg"
     },
     {
       "title": "《Fix you》",
       "author": "神龙士力架",
-      "view": 680925,
-      "like": 71740,
+      "view": 892892,
+      "like": 90211,
       "cat": "搞笑",
       "link": "https://www.bilibili.com/video/BV1DG2zz8Euw",
       "cover": "http://i0.hdslb.com/bfs/archive/d5f8cd4ff4029935a53a179ef3d6e30f511ecdc3.jpg"
     },
     {
-      "title": "终极预告！全体集合！共赴这场每年一次的宇宙级狂欢！【2026B站跨年晚会】",
-      "author": "哔哩哔哩晚会",
-      "view": 931527,
-      "like": 8167,
+      "title": "【4K 60帧】一开嗓进入索拉里斯！黄霄雲高燃唱响鸣潮玄方主题曲《定玄》【2026B站跨年晚会单品】",
+      "author": "鸣潮",
+      "view": 280246,
+      "like": 33482,
       "cat": "综艺",
-      "link": "https://www.bilibili.com/video/BV11T2MzYEUE",
-      "cover": "http://i2.hdslb.com/bfs/archive/26659add6fd7fda3bd00513dc34c914f313334a4.jpg"
+      "link": "https://www.bilibili.com/video/BV1mv2mz2Et5",
+      "cover": "http://i1.hdslb.com/bfs/archive/21d5552d552d0e9dc9fbbd3062cbf94496e49428.jpg"
     },
     {
-      "title": "在这个小镇上，每个人都必须串康神",
-      "author": "银色波奇酱",
-      "view": 1999304,
-      "like": 193310,
-      "cat": "同人·手书",
-      "link": "https://www.bilibili.com/video/BV1q22uzRE6V",
-      "cover": "http://i2.hdslb.com/bfs/archive/ccda59c2e25a00daccc5721c7745c7ac70661854.jpg"
+      "title": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
+      "author": "超绝可爱无邪酱",
+      "view": 49527,
+      "like": 22216,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV18h24zfEUV",
+      "cover": "http://i0.hdslb.com/bfs/archive/0f38106750f2822d0e88550c21b5b7b920fd64a3.jpg"
+    },
+    {
+      "title": "《蓝色星原：旅谣》1.1版本PV | 吹向未来的风",
+      "author": "蓝色星原旅谣",
+      "view": 554323,
+      "like": 24327,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1hA22zSEsG",
+      "cover": "http://i2.hdslb.com/bfs/archive/ac960a6ddb0081f50ad3212d7fd28b2c08eed7ea.jpg"
+    },
+    {
+      "title": "【4K 60帧】Chevy×于梓贝梦幻合唱启动的小曲，《______，启动！》【2026B站跨年晚会单品】",
+      "author": "chevyha",
+      "view": 312546,
+      "like": 26569,
+      "cat": "音乐现场",
+      "link": "https://www.bilibili.com/video/BV19E21zSETt",
+      "cover": "http://i0.hdslb.com/bfs/archive/82f25eedfcea8ed7a1799606dbf58c5c2eb7826b.jpg"
+    },
+    {
+      "title": "元旦快乐",
+      "author": "济公爷爷_游本昌",
+      "view": 343595,
+      "like": 35955,
+      "cat": "短片",
+      "link": "https://www.bilibili.com/video/BV1r92SzGEbi",
+      "cover": "http://i2.hdslb.com/bfs/archive/81f0f545e728c12d5c9e1deb86323d347b413dbf.jpg"
     },
     {
       "title": "这又是谁的高考对手",
       "author": "汤匙不是钥匙114514",
-      "view": 1311518,
-      "like": 102306,
+      "view": 1727780,
+      "like": 138540,
       "cat": "日常",
       "link": "https://www.bilibili.com/video/BV1yV2yzNEbe",
       "cover": "http://i1.hdslb.com/bfs/archive/9deb170553f1586d66583255b18b1b201f33d047.jpg"
     },
     {
-      "title": "《绝区零》世界观PV | 旧都重建计划",
-      "author": "绝区零",
-      "view": 1663037,
-      "like": 136138,
-      "cat": "MAD·AMV",
-      "link": "https://www.bilibili.com/video/BV14u2kzFEwL",
-      "cover": "http://i1.hdslb.com/bfs/archive/b0d188e11f9eb782a0374af81ec55c178ee77fe1.jpg"
+      "title": "海南，为什么没有变成第二个台湾？【历史调研室113】",
+      "author": "历史调研室",
+      "view": 263313,
+      "like": 20487,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1hx2szsE33",
+      "cover": "http://i2.hdslb.com/bfs/archive/8ea9ae7369d1f6d5fdfc316c8d55e5a016b2851c.jpg"
     },
     {
-      "title": "一起ROCO！「洛克王国：世界」x 洛天依联动上线！",
-      "author": "洛克王国世界",
-      "view": 439522,
-      "like": 7401,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV13H21zUEzr",
-      "cover": "http://i0.hdslb.com/bfs/archive/6cbb9eafc817dd07c94a2e77d1785b69fe5cdb66.jpg"
+      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+      "author": "星可_xike",
+      "view": 2431784,
+      "like": 128994,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1s52gziE71",
+      "cover": "http://i0.hdslb.com/bfs/archive/1219953b4cc38b422065ce361d2a9313799af70e.jpg"
     },
     {
-      "title": "刚听还是2024 在听就快2027了 提前祝大家新年快乐！",
-      "author": "_闲来美式_",
-      "view": 637783,
-      "like": 97336,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1NV2yzKEuD",
-      "cover": "http://i0.hdslb.com/bfs/archive/9046e34a80ed86ed3500b82dd94531fdbd513435.jpg"
+      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "author": "小王Albert",
+      "view": 751652,
+      "like": 70293,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1aK2UzxEdd",
+      "cover": "http://i2.hdslb.com/bfs/archive/0016ddfe37574e6aa7e68d7d18a053a35956265e.jpg"
     },
     {
-      "title": "羊村第六季（1）",
-      "author": "小潮院长",
-      "view": 2730674,
-      "like": 272552,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1Fr2rzJEni",
-      "cover": "http://i0.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg"
+      "title": "这个工作有点难度……",
+      "author": "洋子电摩",
+      "view": 1120124,
+      "like": 81549,
+      "cat": "摩托车",
+      "link": "https://www.bilibili.com/video/BV1Vu2TzVEoN",
+      "cover": "http://i1.hdslb.com/bfs/archive/889086f348305940b6ece17d180fc54cd5bc1b84.jpg"
     },
     {
-      "title": "【机械动力版】什么叫万丈高楼平地起?!!",
-      "author": "栗子爱mc",
-      "view": 1113692,
-      "like": 90667,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1p72yzaEvq",
-      "cover": "http://i1.hdslb.com/bfs/archive/ad31eb65313409821e05c53acba3f075e00f811e.jpg"
+      "title": "【4K 60帧】殿堂级视听盛宴！周深一人分饰多角高燃演绎《Satisfied》【2026B站跨年晚会单品】",
+      "author": "周深工作室",
+      "view": 187065,
+      "like": 27691,
+      "cat": "综艺",
+      "link": "https://www.bilibili.com/video/BV13m22zSEJ1",
+      "cover": "http://i0.hdslb.com/bfs/archive/e71b53a7d01f5e107be8b39e968f96ea25bac73e.jpg"
+    },
+    {
+      "title": "2026年度最令人讨厌歌曲TOP10！",
+      "author": "阿张RayZhang",
+      "view": 261187,
+      "like": 26471,
+      "cat": "乐评盘点",
+      "link": "https://www.bilibili.com/video/BV1k12szrExA",
+      "cover": "http://i0.hdslb.com/bfs/archive/f70a196d2137bebbd7337fdd797fbe80fa309db8.jpg"
+    },
+    {
+      "title": "卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~",
+      "author": "学长18号",
+      "view": 1288696,
+      "like": 86524,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1w621ziEeM",
+      "cover": "http://i2.hdslb.com/bfs/archive/1deb51e35323b6c2b8a2f4c75661ef7423c66013.jpg"
     },
     {
       "title": "【邓肯】“南大碎尸案”破了？关于近期传言的汇总和分析",
       "author": "勾手老大爷邓肯",
-      "view": 731459,
-      "like": 31184,
+      "view": 1055140,
+      "like": 41259,
       "cat": "人文历史",
       "link": "https://www.bilibili.com/video/BV1752mzwE7u",
       "cover": "http://i0.hdslb.com/bfs/archive/b9c78835d3d558476437e5517b226d361e865480.jpg"
-    },
-    {
-      "title": "真正的埃及人怎么看《替法老疼的人》",
-      "author": "埃及南希",
-      "view": 4112525,
-      "like": 103844,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1jT2uzpEqU",
-      "cover": "http://i2.hdslb.com/bfs/archive/7fb491bcf7217799f0a5bf9a31ca903d6e6d95e2.jpg"
     }
   ],
   "weibo": [
