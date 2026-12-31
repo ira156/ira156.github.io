@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 02:36:52 +08:00",
+  "generated_at": "2026-12-31 11:48:06 +08:00",
   "date": "2026-12-31",
   "weekday": "周四",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,7 +371,7 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "不听老人言，磕到甲沟炎。",
+      "text": "人总是希冀于用相片定格时间，可惜只是换回某个午后的恍惚罢了。",
       "from": "《网络》"
     },
     "angles": [
@@ -435,28 +435,28 @@
   },
   "bilibili": [
     {
-      "title": "羊村第六季（1）",
-      "author": "小潮院长",
-      "view": 1227950,
-      "like": 163673,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1Fr2rzJEni",
-      "cover": "http://i0.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg"
+      "title": "我的第一个视频",
+      "author": "老坛胡说",
+      "view": 543056,
+      "like": 35853,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV13H21zUESU",
+      "cover": "http://i2.hdslb.com/bfs/archive/97ca266a5c25d4a83c3ac11a859a094fdec74792.jpg"
     },
     {
-      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
-      "author": "瞎通不设计了",
-      "view": 1420529,
-      "like": 114443,
-      "cat": "家居房产",
-      "link": "https://www.bilibili.com/video/BV1AQ2MzYESY",
-      "cover": "http://i0.hdslb.com/bfs/archive/22eb66b05119c221641aae2d74796817305e8912.jpg"
+      "title": "地球其实是蛋糕做的",
+      "author": "拧不动啊真拧不动",
+      "view": 751745,
+      "like": 38117,
+      "cat": "单机游戏",
+      "link": "https://www.bilibili.com/video/BV1pJ2yzcEjX",
+      "cover": "http://i1.hdslb.com/bfs/archive/42a7a532856ee3f24abbef8c5db10c30bdbde395.jpg"
     },
     {
       "title": "在你首页上躺一会",
       "author": "逗比的雀巢",
-      "view": 546134,
-      "like": 89457,
+      "view": 1102505,
+      "like": 138672,
       "cat": "搞笑",
       "link": "https://www.bilibili.com/video/BV1Yw22znEgh",
       "cover": "http://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg"
@@ -464,152 +464,152 @@
     {
       "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
       "author": "哔哩哔哩国创",
-      "view": 941990,
-      "like": 7476,
+      "view": 1002505,
+      "like": 8069,
       "cat": "国产动画",
       "link": "https://www.bilibili.com/video/BV14PSKzBEpX",
       "cover": "http://i2.hdslb.com/bfs/archive/d0aedcf4d3a1efabea440f667f4750d0a519416e.png"
     },
     {
-      "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
-      "author": "卡曼来福",
-      "view": 1228117,
-      "like": 100375,
-      "cat": "原创音乐",
-      "link": "https://www.bilibili.com/video/BV1JU2wz3Exb",
-      "cover": "http://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg"
-    },
-    {
-      "title": "网上下的盗版复仇者联盟4",
-      "author": "小猪要吃好果子",
-      "view": 969627,
-      "like": 44206,
-      "cat": "鬼畜剧场",
-      "link": "https://www.bilibili.com/video/BV1Rg2uzJETB",
-      "cover": "http://i0.hdslb.com/bfs/archive/ffda01ff86ab203d6bf5b4aabd6cd6168f08d65b.jpg"
-    },
-    {
-      "title": "《绝区零》世界观PV | 旧都重建计划",
-      "author": "绝区零",
-      "view": 686502,
-      "like": 64680,
-      "cat": "MAD·AMV",
-      "link": "https://www.bilibili.com/video/BV14u2kzFEwL",
-      "cover": "http://i1.hdslb.com/bfs/archive/b0d188e11f9eb782a0374af81ec55c178ee77fe1.jpg"
-    },
-    {
-      "title": "《原神》特别EP -「雪落」MV",
-      "author": "原神",
-      "view": 1704834,
-      "like": 211088,
-      "cat": "MV",
-      "link": "https://www.bilibili.com/video/BV1jH2KzLEki",
-      "cover": "http://i0.hdslb.com/bfs/archive/cc28f7dfdded58c025af9b291f5e139fe026c208.jpg"
-    },
-    {
-      "title": "开华为乾崑智驾500KM后，我决定……",
-      "author": "白日梦实验室",
-      "view": 190229,
-      "like": 9130,
-      "cat": "汽车生活",
-      "link": "https://www.bilibili.com/video/BV1aZ2rzqEwM",
-      "cover": "http://i1.hdslb.com/bfs/archive/5deced416249e92a8293950a7a2659a699a3495e.jpg"
-    },
-    {
-      "title": "【奥德赛】马特·达蒙又要回家了",
-      "author": "哔哩哔哩电影",
-      "view": 2449913,
-      "like": 20595,
-      "cat": "欧美电影",
-      "link": "https://www.bilibili.com/video/BV1seU2zjE98",
-      "cover": "http://i2.hdslb.com/bfs/archive/1dddf529fc25b4e9156057b8d9be4c601c0ea98c.png"
+      "title": "《明日方舟》SideStory「再造霸迩萨」活动宣传PV",
+      "author": "明日方舟",
+      "view": 367154,
+      "like": 24333,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1bZ2DzbEPD",
+      "cover": "http://i0.hdslb.com/bfs/archive/195b4a76fc79fc96671af2d0cb0aaf6a253f8319.jpg"
     },
     {
       "title": "细品一下最近的评论区，完全绷不住",
       "author": "郭庆梓律师",
-      "view": 704235,
-      "like": 60395,
+      "view": 1825273,
+      "like": 135343,
       "cat": "社科·法律·心理",
       "link": "https://www.bilibili.com/video/BV14U2kzYEmc",
       "cover": "http://i2.hdslb.com/bfs/archive/b168bbaf3c1a91949a28caa9f542e301533e2208.jpg"
     },
     {
+      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "author": "小王Albert",
+      "view": 106834,
+      "like": 13545,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1aK2UzxEdd",
+      "cover": "http://i2.hdslb.com/bfs/archive/0016ddfe37574e6aa7e68d7d18a053a35956265e.jpg"
+    },
+    {
+      "title": "【卢锡安】最胡海克斯能挡住蒙多大军吗？",
+      "author": "河道蟹掌柜",
+      "view": 628960,
+      "like": 12279,
+      "cat": "电子竞技",
+      "link": "https://www.bilibili.com/video/BV1y32kzZE7h",
+      "cover": "http://i2.hdslb.com/bfs/archive/11d39250baba78f65444be860fec1bfec60e52a9.jpg"
+    },
+    {
+      "title": "羊村第六季（1）",
+      "author": "小潮院长",
+      "view": 1492168,
+      "like": 184545,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1Fr2rzJEni",
+      "cover": "http://i0.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg"
+    },
+    {
+      "title": "【奥德赛】马特·达蒙又要回家了",
+      "author": "哔哩哔哩电影",
+      "view": 2548502,
+      "like": 21704,
+      "cat": "欧美电影",
+      "link": "https://www.bilibili.com/video/BV1seU2zjE98",
+      "cover": "http://i2.hdslb.com/bfs/archive/1dddf529fc25b4e9156057b8d9be4c601c0ea98c.png"
+    },
+    {
+      "title": "网上下的盗版复仇者联盟4",
+      "author": "小猪要吃好果子",
+      "view": 1480369,
+      "like": 59772,
+      "cat": "鬼畜剧场",
+      "link": "https://www.bilibili.com/video/BV1Rg2uzJETB",
+      "cover": "http://i0.hdslb.com/bfs/archive/ffda01ff86ab203d6bf5b4aabd6cd6168f08d65b.jpg"
+    },
+    {
       "title": "在这个小镇上，每个人都必须串康神",
       "author": "银色波奇酱",
-      "view": 794952,
-      "like": 84468,
+      "view": 1139015,
+      "like": 115604,
       "cat": "同人·手书",
       "link": "https://www.bilibili.com/video/BV1q22uzRE6V",
       "cover": "http://i2.hdslb.com/bfs/archive/ccda59c2e25a00daccc5721c7745c7ac70661854.jpg"
     },
     {
+      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+      "author": "星可_xike",
+      "view": 250327,
+      "like": 14859,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1s52gziE71",
+      "cover": "http://i0.hdslb.com/bfs/archive/1219953b4cc38b422065ce361d2a9313799af70e.jpg"
+    },
+    {
       "title": "春晚小品《美队与钢铁侠》-复联5 加长篇",
       "author": "鲲局长",
-      "view": 591936,
-      "like": 19318,
+      "view": 929088,
+      "like": 29710,
       "cat": "鬼畜剧场",
       "link": "https://www.bilibili.com/video/BV1E72BzMEK1",
       "cover": "http://i0.hdslb.com/bfs/archive/a8ddb155891f41d162be71a6b1210a330c725195.jpg"
     },
     {
-      "title": "根本没有这样的超次元姐妹！！【绝区零×星穹铁道】",
-      "author": "沐鵠",
-      "view": 583592,
-      "like": 65167,
+      "title": "悬疑神剧，高分完结！两季剧情无缝衔接，10年伏笔回收续写！韩剧《信号》续作《第二个信号》第四期",
+      "author": "小片片说大片",
+      "view": 477326,
+      "like": 19708,
+      "cat": "影视杂谈",
+      "link": "https://www.bilibili.com/video/BV1mT2yzuEWK",
+      "cover": "http://i1.hdslb.com/bfs/archive/7c57d2474bead18028fde659f976863d2e6f693a.jpg"
+    },
+    {
+      "title": "[UT]在这个世界上，不是杀人，就是被杀！Opus5.6",
+      "author": "可爱归归",
+      "view": 305294,
+      "like": 41769,
       "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV17W2MzQEww",
-      "cover": "http://i1.hdslb.com/bfs/archive/8c12a2f40386836ac1f8e16fce9c40ca2b97c430.jpg"
+      "link": "https://www.bilibili.com/video/BV1iy2TzEERg",
+      "cover": "http://i0.hdslb.com/bfs/archive/2621f6313ed2777a71c834b5c8b1e58f6cf8221c.jpg"
     },
     {
-      "title": "还原一场没发生的车祸：智驾看见了，为什么还有可能会撞？",
-      "author": "老奇好好奇",
-      "view": 886926,
-      "like": 22538,
+      "title": "越来越接近源头了，不能让少部分人为了利益牺牲广大生态环境作为代价；地下水一旦污染治理很难",
+      "author": "渔猎齐哥",
+      "view": 821109,
+      "like": 123107,
+      "cat": "科学科普",
+      "link": "https://www.bilibili.com/video/BV1Ep2kznEVf",
+      "cover": "http://i1.hdslb.com/bfs/archive/c7c7cd74371e5a8f97c8515122054c758c2fd97a.jpg"
+    },
+    {
+      "title": "《原神》特别EP -「雪落」MV",
+      "author": "原神",
+      "view": 1844244,
+      "like": 218840,
+      "cat": "MV",
+      "link": "https://www.bilibili.com/video/BV1jH2KzLEki",
+      "cover": "http://i0.hdslb.com/bfs/archive/cc28f7dfdded58c025af9b291f5e139fe026c208.jpg"
+    },
+    {
+      "title": "这又是谁的高考对手",
+      "author": "汤匙不是钥匙114514",
+      "view": 403932,
+      "like": 30305,
       "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1sg2kzbErV",
-      "cover": "http://i2.hdslb.com/bfs/archive/eddac839752bc64534b89fa0b114fddca4380bf8.jpg"
-    },
-    {
-      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
-      "author": "Xavier_白昼",
-      "view": 1973236,
-      "like": 229313,
-      "cat": "小剧场",
-      "link": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
-      "cover": "http://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg"
-    },
-    {
-      "title": "爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？",
-      "author": "咸鱼堡的医药海滩",
-      "view": 1609234,
-      "like": 20100,
-      "cat": "财经商业",
-      "link": "https://www.bilibili.com/video/BV1qb1fz4EvQ",
-      "cover": "http://i2.hdslb.com/bfs/archive/2774100ebc46da09ad947ca5168bdb9ebfcc461e.jpg"
-    },
-    {
-      "title": "安娜｜既然无法改变这黑暗，那就先成为黑暗的一部分。",
-      "author": "丷涂山红红",
-      "view": 572991,
-      "like": 27300,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1eGSEzDEuW",
-      "cover": "http://i1.hdslb.com/bfs/archive/26ff7c7b1ac52a30adb0084244e48a30216cbef8.jpg"
-    },
-    {
-      "title": "网红零食避雷第一期来啦！！",
-      "author": "扫雷真实测评",
-      "view": 989131,
-      "like": 30115,
-      "cat": "美食测评",
-      "link": "https://www.bilibili.com/video/BV1zP2FzYE68",
-      "cover": "http://i1.hdslb.com/bfs/archive/4568004848810f35c333ccd15996be0f394bc1da.jpg"
+      "link": "https://www.bilibili.com/video/BV1yV2yzNEbe",
+      "cover": "http://i1.hdslb.com/bfs/archive/9deb170553f1586d66583255b18b1b201f33d047.jpg"
     },
     {
       "title": "【剧情】终极三国（2009）01【陈德修 / 胡宇威】",
       "author": "迷影社",
-      "view": 536036,
-      "like": 6207,
+      "view": 824945,
+      "like": 7059,
       "cat": "国产剧",
       "link": "https://www.bilibili.com/video/BV1AokQz5EeJ",
       "cover": "http://i2.hdslb.com/bfs/archive/0f6a73b55703883a60619ea96ca9bcffc89ce502.jpg"
