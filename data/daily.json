@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 02:57:03 +08:00",
+  "generated_at": "2027-01-02 11:37:15 +08:00",
   "date": "2027-01-02",
   "weekday": "周六",
   "note": "热榜/国际/金句由云端公开接口每日抓取；政策、AI Agent、小红书精选等需 LLM 精编的分区沿用各自最近快照（分区标签会标注日期）。",
@@ -371,8 +371,8 @@
   ],
   "inspiration": {
     "quote": {
-      "text": "我还能和你看多少次这样的烟花呢？",
-      "from": "《打上花火》"
+      "text": "碑是那么小，与其说是为了纪念，更像是为了忘却。",
+      "from": "《三体》"
     },
     "angles": [
       {
@@ -435,184 +435,184 @@
   },
   "bilibili": [
     {
-      "title": "千夏与哲的雪天奔现？？？",
-      "author": "是芙安呀",
-      "view": 1008347,
-      "like": 89032,
-      "cat": "MAD·AMV",
-      "link": "https://www.bilibili.com/video/BV1Qt2mzHEiT",
-      "cover": "http://i1.hdslb.com/bfs/archive/656631aa4aa8a6ae31f65f346099b3742f621972.jpg"
-    },
-    {
-      "title": "替法老疼的人，是怎么做出来的？设计思路分享",
-      "author": "微光丨Glimmer",
-      "view": 1561428,
-      "like": 113433,
-      "cat": "人文历史",
-      "link": "https://www.bilibili.com/video/BV1Mx2azBEcV",
-      "cover": "http://i2.hdslb.com/bfs/archive/6d5ec85b3935cd9dd1ff04b5644a179da782ce69.jpg"
-    },
-    {
-      "title": "普通人生活存档指南",
-      "author": "波比-新派观察",
-      "view": 1202530,
-      "like": 72471,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1ER24zVE2f",
-      "cover": "http://i1.hdslb.com/bfs/archive/1ea1aad9f7c338fc6c39a79940376c097e7c4bc1.jpg"
-    },
-    {
-      "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-      "author": "哔哩哔哩晚会",
-      "view": 1775157,
-      "like": 16611,
-      "cat": "综艺",
-      "link": "https://www.bilibili.com/video/BV1JpUozeEW2",
-      "cover": "http://i0.hdslb.com/bfs/archive/8a7b6575917f07d5af44ef944b0dde1dad9b26a0.jpg"
-    },
-    {
-      "title": "【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】",
-      "author": "ImagineDragons梦龙",
-      "view": 889838,
-      "like": 31030,
-      "cat": "音乐现场",
-      "link": "https://www.bilibili.com/video/BV11v2CzwELh",
-      "cover": "http://i1.hdslb.com/bfs/archive/eaf68c757d31fc2f6583db1915a16cebcdf6fe33.jpg"
-    },
-    {
-      "title": "替奶蛙唐的人【鬼畜星探】",
-      "author": "青时晚",
-      "view": 1096898,
-      "like": 63860,
-      "cat": "影视剪辑",
-      "link": "https://www.bilibili.com/video/BV1mZ2xzpEih",
-      "cover": "http://i1.hdslb.com/bfs/archive/c83488b92ff16ea78fe118311db966c7563b651a.jpg"
-    },
-    {
-      "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
-      "author": "头条号1960765322160",
-      "view": 2115221,
-      "like": 128631,
-      "cat": "搞笑",
-      "link": "https://www.bilibili.com/video/BV1GM2tzeECa",
-      "cover": "http://i0.hdslb.com/bfs/archive/f6a43d2d097f2b78956dcbb32b02103949726c8f.jpg"
-    },
-    {
-      "title": "[大电影]朋友说我的家像后室…",
-      "author": "小影大大是xy",
-      "view": 1090287,
-      "like": 50117,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1m52AzpEZ6",
-      "cover": "http://i2.hdslb.com/bfs/archive/3e72b2d47c73de0fb8166861b6f4f825c8b77f0b.jpg"
-    },
-    {
-      "title": "我有一个超能力，可以身体互换90秒",
-      "author": "呆毛王喵喵",
-      "view": 654049,
-      "like": 78381,
-      "cat": "综合",
-      "link": "https://www.bilibili.com/video/BV1cZ2kz4ErQ",
-      "cover": "http://i0.hdslb.com/bfs/archive/511787ef6140a1ca84bdee1f17d6a3c1e9f470c4.jpg"
-    },
-    {
-      "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
-      "author": "哔哩哔哩国创",
-      "view": 927987,
-      "like": 11139,
-      "cat": "国产动画",
-      "link": "https://www.bilibili.com/video/BV1yn2xzmEbX",
-      "cover": "http://i2.hdslb.com/bfs/archive/df22fe9f065696f9af5fc3d4dc1b9976b3db6c1f.jpg"
-    },
-    {
-      "title": "《真正の信息位》",
-      "author": "伤心欲茄222",
-      "view": 822756,
-      "like": 88370,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1w42tzHE9j",
-      "cover": "http://i2.hdslb.com/bfs/archive/3ce5d70f34041601c2f18be8e59eb27dacb79614.jpg"
-    },
-    {
-      "title": "这个工作有点难度……",
-      "author": "洋子电摩",
-      "view": 2194559,
-      "like": 171663,
-      "cat": "摩托车",
-      "link": "https://www.bilibili.com/video/BV1Vu2TzVEoN",
-      "cover": "http://i1.hdslb.com/bfs/archive/889086f348305940b6ece17d180fc54cd5bc1b84.jpg"
-    },
-    {
-      "title": "异世界万族风情录-第十年·上",
-      "author": "ka殿",
-      "view": 904393,
-      "like": 109821,
-      "cat": "小剧场",
-      "link": "https://www.bilibili.com/video/BV1NM2QzQELp",
-      "cover": "http://i1.hdslb.com/bfs/archive/4dd4ee68251cdf8d20808f14be468927aa272bca.jpg"
-    },
-    {
-      "title": "《蓝色星原：旅谣》丁香PV | 艺多当真不压身？",
-      "author": "蓝色星原旅谣",
-      "view": 1203171,
-      "like": 38480,
-      "cat": "手机游戏",
-      "link": "https://www.bilibili.com/video/BV1mx2CzTELE",
-      "cover": "http://i1.hdslb.com/bfs/archive/59c6445092b43cea18cc81363d6db279be2fbe76.jpg"
-    },
-    {
-      "title": "到了东北，就得找人看看",
-      "author": "食贫道",
-      "view": 1423565,
-      "like": 78163,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1jq2UzNEiQ",
-      "cover": "http://i0.hdslb.com/bfs/archive/e0d026b27fa6f85fd2e8cd289a59ebc374ac32b7.jpg"
-    },
-    {
-      "title": "我要和前男友去泡温泉了……",
-      "author": "ENX叉叉酱",
-      "view": 798068,
-      "like": 97194,
-      "cat": "日常",
-      "link": "https://www.bilibili.com/video/BV1z92SzGE9d",
-      "cover": "http://i1.hdslb.com/bfs/archive/0d3160a056332706bdc9b73f44129be0d9e0e0cc.jpg"
-    },
-    {
       "title": "我有一个超能力，按住这本书，我的声音就会变成字",
       "author": "呆毛王喵喵",
-      "view": 275097,
-      "like": 23697,
+      "view": 894348,
+      "like": 64032,
       "cat": "综合",
       "link": "https://www.bilibili.com/video/BV1fk2azdENe",
       "cover": "http://i2.hdslb.com/bfs/archive/6040a5e9376bccaf51e92374020e518e3aa6f9e8.jpg"
     },
     {
-      "title": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
-      "author": "麻子蹲",
-      "view": 497867,
-      "like": 40297,
-      "cat": "AI影像",
-      "link": "https://www.bilibili.com/video/BV1332tzaELy",
-      "cover": "http://i2.hdslb.com/bfs/archive/0ad817afa59915c998095499c52a3c3afb30ed47.jpg"
+      "title": "“姑娘你爸出轨了 为了你我没离婚”",
+      "author": "我爱吃派大星",
+      "view": 850375,
+      "like": 62621,
+      "cat": "音乐综合",
+      "link": "https://www.bilibili.com/video/BV1ok2tzgE5k",
+      "cover": "http://i1.hdslb.com/bfs/archive/aab07172ce8f292d0de200200975da751b5e5cb3.jpg"
     },
     {
-      "title": "乘坐本趟航班免费，但下飞机要钱！",
-      "author": "与山0v0",
-      "view": 585539,
-      "like": 48026,
-      "cat": "单机游戏",
-      "link": "https://www.bilibili.com/video/BV1W42tzHEdy",
-      "cover": "http://i1.hdslb.com/bfs/archive/bb16ba896308843cbd260dd6206e1cd0af2ed673.jpg"
+      "title": "舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】",
+      "author": "Xavier_白昼",
+      "view": 503963,
+      "like": 53105,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1rW2vzqEMp",
+      "cover": "http://i2.hdslb.com/bfs/archive/b2bea25e8e9ba254674f0be003e73b61cd83fa7b.jpg"
     },
     {
-      "title": "新年有喜",
-      "author": "俊俊和朗朗",
-      "view": 552839,
-      "like": 50954,
-      "cat": "喵星人",
-      "link": "https://www.bilibili.com/video/BV1Nb2aziEtW",
-      "cover": "http://i0.hdslb.com/bfs/archive/267d5514f9457911a3733dad83e8c68681938352.jpg"
+      "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
+      "author": "爱神北海",
+      "view": 412870,
+      "like": 19682,
+      "cat": "小剧场",
+      "link": "https://www.bilibili.com/video/BV1xn2xzmEG8",
+      "cover": "http://i2.hdslb.com/bfs/archive/84842c31f0f3f170deeecfd77be7aed9a29b77a1.jpg"
+    },
+    {
+      "title": "替法老疼的人，是怎么做出来的？设计思路分享",
+      "author": "微光丨Glimmer",
+      "view": 2303655,
+      "like": 155696,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1Mx2azBEcV",
+      "cover": "http://i2.hdslb.com/bfs/archive/6d5ec85b3935cd9dd1ff04b5644a179da782ce69.jpg"
+    },
+    {
+      "title": "替奶蛙唐的人【鬼畜星探】",
+      "author": "青时晚",
+      "view": 1784926,
+      "like": 94166,
+      "cat": "影视剪辑",
+      "link": "https://www.bilibili.com/video/BV1mZ2xzpEih",
+      "cover": "http://i1.hdslb.com/bfs/archive/c83488b92ff16ea78fe118311db966c7563b651a.jpg"
+    },
+    {
+      "title": "千夏与哲的雪天奔现？？？",
+      "author": "是芙安呀",
+      "view": 1819865,
+      "like": 136872,
+      "cat": "MAD·AMV",
+      "link": "https://www.bilibili.com/video/BV1Qt2mzHEiT",
+      "cover": "http://i1.hdslb.com/bfs/archive/656631aa4aa8a6ae31f65f346099b3742f621972.jpg"
+    },
+    {
+      "title": "当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】",
+      "author": "蔚蓝丶羽翼",
+      "view": 448295,
+      "like": 45792,
+      "cat": "鬼畜剧场",
+      "link": "https://www.bilibili.com/video/BV1fU2ez8E3r",
+      "cover": "http://i0.hdslb.com/bfs/archive/06e24fd88093e6426d3882a9bfb4698b338beb75.jpg"
+    },
+    {
+      "title": "《请勿折叠》",
+      "author": "凡间一幕",
+      "view": 328707,
+      "like": 36216,
+      "cat": "日常",
+      "link": "https://www.bilibili.com/video/BV17W2kzSEWj",
+      "cover": "http://i0.hdslb.com/bfs/archive/e51bbbdf09d1474c32d42ddb42a397ea8b169429.jpg"
+    },
+    {
+      "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
+      "author": "哔哩哔哩晚会",
+      "view": 1946961,
+      "like": 18080,
+      "cat": "综艺",
+      "link": "https://www.bilibili.com/video/BV1JpUozeEW2",
+      "cover": "http://i0.hdslb.com/bfs/archive/8a7b6575917f07d5af44ef944b0dde1dad9b26a0.jpg"
+    },
+    {
+      "title": "羿气风发啊，溪",
+      "author": "两只沈梦溪",
+      "view": 504636,
+      "like": 45516,
+      "cat": "电子竞技",
+      "link": "https://www.bilibili.com/video/BV1mQ2YzzEKF",
+      "cover": "http://i1.hdslb.com/bfs/archive/a7faeccb7942623957f0fbe99ca78d5f93f82c08.jpg"
+    },
+    {
+      "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+      "author": "兰斯的画室LanceStudio",
+      "view": 357295,
+      "like": 18662,
+      "cat": "鬼畜剧场",
+      "link": "https://www.bilibili.com/video/BV1hE2azVEAQ",
+      "cover": "http://i2.hdslb.com/bfs/archive/6b4d223d4f7a420923c4088b8ee3c4429a5f9778.jpg"
+    },
+    {
+      "title": "你能在最后一刀前猜出来吗？",
+      "author": "蜜雪冰城雪王",
+      "view": 1124231,
+      "like": 74336,
+      "cat": "手机游戏",
+      "link": "https://www.bilibili.com/video/BV1ND2kzwEFK",
+      "cover": "http://i0.hdslb.com/bfs/archive/b2e9533b73c7560a0a88ff03ad7e59fc132866c8.jpg"
+    },
+    {
+      "title": "跟B友汇报下，小漠已经上线了！",
+      "author": "大漠叔叔",
+      "view": 403925,
+      "like": 50754,
+      "cat": "三农",
+      "link": "https://www.bilibili.com/video/BV1uM2vzmEDz",
+      "cover": "http://i0.hdslb.com/bfs/archive/6b33600fb28352d6421dbc95a97f752b2611c844.jpg"
+    },
+    {
+      "title": "在这个世界，继承遗产全靠爆率",
+      "author": "海鲜大蘑菇",
+      "view": 500136,
+      "like": 46724,
+      "cat": "网络游戏",
+      "link": "https://www.bilibili.com/video/BV1Ea2xzgE7B",
+      "cover": "http://i2.hdslb.com/bfs/archive/7e2bfed0015e08c038f35610b2946d5939dd9d76.jpg"
+    },
+    {
+      "title": "🔔他予回声StarToU |「PH:X」实机舞台",
+      "author": "他予回声StarToU",
+      "view": 4274110,
+      "like": 66752,
+      "cat": "综合",
+      "link": "https://www.bilibili.com/video/BV18h2PzhEx9",
+      "cover": "http://i1.hdslb.com/bfs/archive/3e8f7052f9f3cfe9dba25eb7fe1f9c0cacac4eb7.jpg"
+    },
+    {
+      "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
+      "author": "头条号1960765322160",
+      "view": 2676289,
+      "like": 162922,
+      "cat": "搞笑",
+      "link": "https://www.bilibili.com/video/BV1GM2tzeECa",
+      "cover": "http://i0.hdslb.com/bfs/archive/f6a43d2d097f2b78956dcbb32b02103949726c8f.jpg"
+    },
+    {
+      "title": "【水浒】打死过老虎的武松，一条手巾，学了一整个冬天",
+      "author": "在学ai的芯芯",
+      "view": 1628919,
+      "like": 138158,
+      "cat": "人文历史",
+      "link": "https://www.bilibili.com/video/BV1rk2CzxEue",
+      "cover": "http://i0.hdslb.com/bfs/archive/db290d8d02b83dbd6c564b20a5fb70e4ec039be8.png"
+    },
+    {
+      "title": "【纪录片】守护解放西·传承季 第7集  非典型迷局",
+      "author": "哔哩哔哩纪录片",
+      "view": 846528,
+      "like": 3985,
+      "cat": "社会·美食·旅行",
+      "link": "https://www.bilibili.com/video/BV15F2xzwEs6",
+      "cover": "http://i1.hdslb.com/bfs/archive/fbd0b12ce69d01676b09bd3826f0ab3c77170102.jpg"
+    },
+    {
+      "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
+      "author": "哔哩哔哩国创",
+      "view": 1039614,
+      "like": 11698,
+      "cat": "国产动画",
+      "link": "https://www.bilibili.com/video/BV1yn2xzmEbX",
+      "cover": "http://i2.hdslb.com/bfs/archive/df22fe9f065696f9af5fc3d4dc1b9976b3db6c1f.jpg"
     }
   ],
   "weibo": [
